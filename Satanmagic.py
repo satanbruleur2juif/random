@@ -1,7 +1,2587 @@
-# SATAN MAGIC protected by @satan
-# SATANMAGIC-OBF-V2: self-describing reversible wrapper
-__satanmagic_format__ = 'SATANMAGIC-OBF-V2'
-import zlib as _z6debe8, base64 as _b6debe8
-_p6debe8 = _b6debe8.b85decode(b''.join([b'#b?>U`Vv{^FJlA3c)kf$ycMJe@tc(WJyn1%o74!^ZN_pLMo5R?M', b'B5nnyf`+-9>wyb`@xe}!a-PVqGv_+8u%nY*5`YW@(O`QmIOmbg4', b'O|eeu6`KQiempe!>H!T!Mg6!axXH;7lUq0~_`rY5qiNFH%GgYxF', b'8Y$dOEmSayO#ND_jAVtUvhLl&hfgJVNT5&}a?;zB_}cR)^}$bv9', b'-OKM<fbmB}$Y64T4HWZmcBEpzVC$2Jr;`YPhMtTApV&eT2LPKZ5', b'n0cOdZj5$9o<v%LLKdV}T!KT=Px8uI4YRB7fPL@B24|P)baVy@6', b'{LE_+w?V+knB0~*O7A|>JNO1`52^RlCsu~5OI<6%y&^rBaHAnR{', b';X#vyfzheC|LFIs+}pOf5`#1u{w<A$rcLkR=;hz?!fV#b$B9Yz=', b'#iFErf4BdhV;g)b|&2uw@>K>yO}iURmeG$aX7K8<~eQb-!fos5+', b'p>5?(=ATghdsUGbzZ!T~`{bl+l4p9VPhm(5oYq;uK*fI_uwMkxN', b'h>N5dJtH$}vhUj4KBUU^Czv8ji$W<=D=4b8S@;BGElKU$c-AkC+', b'uY&I?Md~4S^ijrh*RA10e{RX@kHU}=HA~)j1IW~jk9H3?7j~tW@', b'8tj2!(7kLn*WJsz8w&m;qU<Hv)>Gr=px(XHE?Uk(ndf`k<Jn#AP', b'SJ6KV}uy6YRH7}_Y)w4h#bE;8*4(i{ulxF*7{<b0n34qLn23q<)', b'BpmF7=bV_L23frFE@Y!zO=%xcBW#FWyGG6-1TwP%sMOhgH`5fKw', b'ehjY0>{iqEa^~>-IzGZ2Hp)SifbBF?@v~-;WvTJ%5LFxW9UKN6k', b'U9@soz=_c%G%f0R4HwoG~~(RV@gAGyHic0vV{@2nbAO16o5Ce{x', b'DHIrD!5=bJ-*Sk_`ajYr{E#qvILT8BKA=kgCgRo}Kfaoc41V8%E', b'hIibd4tsYCbVVEoN^Ps|8D$WQN8hx@l=kjNu?v_h1y;^<Rn;=wN', b'}8p4DT%_d}y*Q)6r#BOGznWs5*m+%XE9sBHb#sYh<l!xJkoQl{3', b'?YUCHncg_l!X5=W9(#KG!rDMh;c6-}6G~58_}CaX*J}y>>8-^io', b'S|<_BuWzb$&a4_0;0oQ8~L)#JPg6(^Z~<v03Wf{40o3CoiEUyG>', b'`!)V&p2JUK4(YfWdxB+DS2>D(?{*FnkqU{v1?Os6nMM`rGT;wxI', b'N3U;w&gn;|kbklV*kAflOqa!4`qT-Y5&ODhdx<hF86F%^hkftnG', b'>(_T^}Y8L}31BWNJr(5GDdhEVY0Iwx{gL3{w_fR89M3-lmR*JvU', b'(Hug7zL11Bx%B6Q=0JiNik~86Qt2z1hF^#y&NOY?R-v?KH7p6-F', b'^K6hMF+TtN5g`@OV-c$Y4@Mr#MF0@n}<`A5KO?Yvujm=VXgkrTT', b'B{>8w*_{>M4K;8{19QquXL7x$tp4oZoisvfLZmYpbT_Y;kb$J`2', b'zcPp=Vp)z;Nm>XOdi5`4@>!J%X-<TMdePl6a6JfZ>(eFVye<dkR', b'Q*mA3x_~(y$qK#Cxvg1>C+Aq1en}e+iEn;JYMj7~k$@aJI8Ufs&', b'$T$1O80sjo+ibwIKx!lVYu(G$H@Z_xO7vpN1V97b0k=5Dk4mmUH', b'-RsbvAWpAqnL#TqNVV(^^kq4>{{ccOKB*p>177i0^)#3#09!T8V', b'Q?91TDK8Cv$0v7RwAjh=`wWO*Veh2q|z_5<vK8`(Il;%?Q+6NaN', b'XFsZ=Q1cc$)9<Z?+~bWN$H(uoA@cKtDe7<}BrnbNm-y}V#)aKF5', b'86Su-g<3>#?j`nlf_wwLcr80d<R|T(ENDL@RXI$<roUk6tg_~6w', b'-u5I%aW^-A^jk`4@K{AsS_tT5d0{$rUHEVGe1v>apL=ovwpaZ>P', b'z7SQHLa!O{2c5ZpEONR#yrcMmdN1^OZeTe!ak3HW)uN{HDYGvfo', b'yJ03C1|gOvAxgL(4l|$zUnwBuir*dT`HLGiNf9kyD_L++6siEsA', b'B__mCoyI3d|hOm_eYOjZ-TKle~NM(zhi!L2ea9Q&dkU5KRw&KD!', b'!f<_HB;*xH}HR4EIjdD+R$T7sz8Y}5~@m^zUu9ecL6;U=U@u#QV', b'>)_lof&XfA!n*(AvcBZ1x-)Ga)mt@hjETm|68qO@=1#2`*~H8o?', b'+7imbn5Np3GP}Z?fNz)8wdMsIkF4F8Z#lN3h4p}o-^q~^3-Zc0E', b'1-XaSjZ68_l`|hG3>fZPZa-u3Ac>6WifB?_F;{VNGa<BiJTw_-t', b'E#X-M%N=ER5b@5?Q2)LU@<jpyCM^3Waz7z!DNw+q0a6j;jk*2iy', b'6M0u6+_x?Y?IlyBS$e|`D$LiE7WXGKjhr=MI7VSK(m%c{`YAt!X', b'V_b-r?ZO^?gX@lEd2_E3VT;jB2I#+;nkM(;hX8=8WwibfwglW(z', b'Vl<aTzt%J1K6idvzK^WIaK^N`xGMbO{Y_XVH~%3Yr^+hW9NkYT(', b'|GN410v(B)8k>WC^0s@=b0JdoPmzLjF|*%y!^uP-l>1=}2=Ok}y', b')u%jaVpp~Jg)2sRs4f%5DJL6ndWex6k>wR6}_49#(`qDh9fY^0p', b'Zlz370$Avk1w|dzTU24K1T?1%M>y(6}k?q?47vrZ^CdZLHWKL`M', b'GzH@<!uJldtcC^rkhPlivLiiv{%}5*X`UdSx=d)1fB6{hnBzCNT', b'sI3D_uP2Z#U8ZY0K36f0vs=t$H?mF+GxCgML|Yt>6l+sY}%-}i&', b'RtI4+qmdm5R#!C)IujhNap@#mT|EoD&fmqr2P>Pr$kp&eUKIS;5', b'{lO3hUlbi@rBT<Ca8X@^yceS4T{v9_1^>#1wX;#N3iwbG-iZyfu', b'0`Htn!8cOXX3MT!5*jcM70a^Obj1=I@s5^LTO4$J`6bJo$eQC00', b'Q;N&%<iv+Yb>=xZ<k^XMW^M)^=jjgy!o|uw0!B^@=^;!A<40DOC', b'ni!1lx$u0#d;x4RA|)-OI^9n)ht^1t>;Dz(8Bj_U`lm6^L<xuS6', b'V1l5^Am(<y9`wE#F%U*v6hS$+t_3u@_-s8i_7|V^wnuf)Lfrmn1', b'{OIbF^(P+4~co~iXx<ihu2$=Z&gn0&^1Om401!SAdc9*j~zI9Q_', b'i#~yIe4r@V#rJK=?vH@FGQ8d0df@^)KI9z#OB;})KRt{R|&Vded', b'MEs#fspImrM&pNyhtY`ifp=+zSN0}NeNtwWic{<3V^7cH5=Jz4e', b')9ny?j7gpXI0iHx(ilDI1jmT_P$IG-$NioNm3C?EZ!_3F?fJ|(5', b'by<Nyh0_7m&6`IF*431LLCay;rSUt#HN+2R!oY#j%n&WG%kMR-7', b'g9+^(uCu!A`_)R(11?#BZ5=e<(A8Lm!aRx&`tp42u1YJI~;@Q8f', b'VjYQZ=z*sO;0T(({NGyZ}<2L-!Njb-G5H-|!HGlqsjhVBmpY2CZ', b'^3*q)wm|;;e+I<+6LtmuO=;jyWJtq;u~@$2U3H_guKGpYHcst^f', b'Lk~vWksbY9YTLV$pd=@Yhc-?6FiWXo8WMw$vS12e7Y4JT;HOQ!d', b'oahT{OiWDLlXX3Hc;xMrcKf(w3Sx$(d99KiME%n6T`<)1IU%b=c', b'`;9x_33&*T!`?NiGB$%ZT)z*Vi_A~^`f{p+o|rjq20*iOaSi`-2', b'au`UQXPG}vYzFa#R>oE|bfz~d&;Ps<I!QDRsf}ADZw<BJ0`$O)>', b'84AnB2v}G69Qo}cAYfT=2c`ASP3>8cGL3VUwd2g3yDnP#;)BQ~4', b'vFm^N~7F}!cl-dRsX0h+kH);NWtSW!xC{(;8OcrW}h!zMRnEFi{', b'kWUca#Rf_+_GEn@p?831uFa*G8l^A7s>GO!yI`)0(D#bs>(xB@h', b'hB7<+L$A4#6(!tyYLX43%htCoLJD8`3|%x96Uje5j+aV&EjmHY%', b'j#{FA<v;EMT(s`QhXbK1D^Lx1bMz9oLeCUduo?zdBH7h~j0~yA(', b'D}RiLi}n&2-%Z<spzzECO6BcZIxJ0JRJu}Lg?U~Jh$G!~O<8MQK', b'VFg$L}Xr$gVpi^d)!mUYINMsl1ySL^p8bEpsCJDD_(C<{V-Me9T', b'aoITvD~l#EPopW4u}&R0DcA+?0u*Y!nhPaz+TaXP?nUT~^nV2y<', b'3>rUx*9_wYk06G5qb_J!(dvQ)xs*3n6hAq%M2Q`6`V$W<suHg|1', b'xgIU??=*;Bd;=~M3(KC^sj#o(}7qXw-g~t@*HGQ*xTwo$^tKz%S', b'dGnh%15h7MQ6{wD9Nm;5e`>|B*(g{8BE1}3ncWEKPD>TN869Bo)', b'=eU;N3_L;#ITT0to2D`N_oFxQ8M+0m_e=INjXJu?nM17E8RTInQ', b'{vcVhzbOA{h8#Tm@~;<aK`mUcq5~8GxOSI6q^%I+#-kPv3$d{0u', b'le!;9=r9zqfZhKEjKbstP3w?pK`xrtK>g;9T)i`}P`C>IUXj25I', b'wWjXXhD`1ZZ@M$pEFyrin%Al;Lo};weA6YG;(Q3;>XYQQ`*$*iE', b'2I@oQW@%0Li*waO@HNs@jhLh3&%_h3({be%=Lc5UYH(C2@Lm{il', b'gO3vI0zfRZ$(=yK#X*m-b0h3iK_0XZ0wP}b;9Nb(IO=lasYyk70', b'>Q3c8*V=Q~`dc&&GgWlDu-OY=6EwzyuE57Nm-d`wOb7$AO+E=5)', b'6qVA835Iw?`Xab@Sb0McPcpAYi*!BoqVh1Tmv(?!x(F#Au(uCu9', b'?FT;Q*6PKkZ`6^^<4ic^$18{9kZ6abV;-v4Z!yh=fEY64Xfsy!%', b'(zwOEyDHowAm$I$qxy4tBqiA0LDpX^g$fmS3&G}{WAFQXKF-3E6', b'k=Zqg(K2$1Wo43i|j)TV1{|W6tqt=h8skY2<uE(V<k#2_fL@=+r', b'eln&EzitARpS=IL6jCnna3Spk$UvYZfvzbEBekc`nsCT<(-A|3j', b'wTa#2So)_#tDOvv=ovj1N<o-u*6*2A!(%(b^#Jtc@}UNUqS5PLm', b'><Z+BW{3%rYl2{qT_|#?zRui1(BxMhd!uf|o!-ykliGPLyaT@EQ', b'2<1dgmq$nD8gQXMW29kSpP)(qggN=+P)d45`zALxiO-0DnpFhuX', b'a{@a7KpZOX6_N-M()RuUA|-?i9l_=K5-JE?h{}?3{5N;D8X<JCa', b'II3>0#lj_u7g!K2ar#`a3IoN}6*1=6ui<aqdCqlT>)X!Gf>D^(a', b'?ou!Jc^lpwJ#Qas`e{0?caq;cG~whqq6?RdG4{_O@+)gReeauYm', b'rYAcQecAME?To46#deEP*R9jvK?JaU5Z@SUAUef}G)CPrFpTM?!', b'Z9QSYjWi&ogyEIYSVZnhB*J-Om;M|_%_ejC|0TiCD@$vJVjSThe', b'x`f@#VX`7zDmP=Q9ul^fsihZ5aHEr8Z}-~;mmnXc(kC~HdiAPhW', b'!mCfr<EW>dqttwyM*4*do9k!b#<xQ>)E!Z3{8a2jL2p!T}6E(X<', b'N5aO5}2G9HJk_U&-%eB|RI`YTKqdYry*-6-%n3c6K8W{*`yj10S', b'}T_qOL;YwG<Z0bt71&MaV5}F7>WBW;yj~3t3I73w}0Cda-ZMYY5', b'mH+U?EMt>vw?94B9?niuKiiLMhLNatU?~2!bAJI7O=qRJjT2`O%', b'+fC7GY4YPiDa^IA!J4Ac7<rbXN(~h=dQAq%1G)4fx+$>^*$64Y>', b'8IZocu;}Aku;e?&d8y{+FICDTYbWQ}!!Ibm2}P^23rxOnibee=G', b'D0SXU!9S}QUEHpj(i$X%g_XF-dhzyHDX$K8;(KrOpQMf(Y#dhSk', b')0m1?pEVJyQHDD!bTY(cx0eONLV*K6CU@psa%8AyfcJaebO^#rA', b'fb4q9_gWVk`@&=tt0!I`xMomwXSF%-;M{7e7g_xtmi`b?(P9Pqo', b'CV4(dQv;Za<cL7-2(te8d+RFJik<bspTZPj$;tTLI!{td&hQle#', b'e12z`_YkX2fdS0%=z*Uy+>7&KKFcv1P#&$iG05?Mu>=KCo1|B4o', b'}1`<>{X>7z0Eyh%aH24(a_S6%*?aTC;Y4Tv?xol+kd1_Aq9y+TI', b'_+<8lNB3d@wjgkr%pzLu|ihXS%7Jh@q*Go@DZ^386Mcmn-kAix^', b'R2HzCS<X9;#0jB;(^{FTQjx@q&;tGxh<rE!q69_<z)&fUqO~5x^', b'nrR@ddr-5SgOerzl72np(EV?R<<dZu|df4Z;utELszfr3U?oojI', b'-J$`rjk1+=sXf>__G6j^+_!jS^kT(O?m$YU)NB36Fw3#pAPZ@Ck', b'|IXqCW#V<PV@K-!)J8lBKF?gWrv7k`FL+h(8c83pup?KUl|4sq-', b'VMNGq3v-`(wPAFQLz4n4*MRa{Gw-sH~G-TCNc;rT_Q1{C#Ta+3J', b'o)s(unGy8_MAp?s2l~2f?Cq#iVixO4OG?~hjNlB<SqTwA?P{<LC', b'L#}Qy5Qy1cA#qEN)wSj<$`pC6#6mR9~l#G-Z;cIqbyq9QvapG9N', b'(3FDKqz*P+?TJJbvWOv7{pw0$^?!J!Am`!b+z#pjDP2nMLc{Fev', b'65iuct#)}N(v6@4=@oY|E7<);xw(8pcTG)<+1FP_lei4p!h?6=c', b'_eFs6q?aRXbuTNpZuOBV8u<S`xW11_o<5R3CroXtKkh!zikD}@#', b'_tb9rX>c++R(I2fD=a`+NaJgVI*~O|C<xHIdDEx3tu4Z#^EE)l9', b';cl^D>$dDg?5+WaQg*$G!bl1ugx!g<TcEShfkU~5K2@RdEB%pt<', b'dpU31yCxakxHJtqaJA*`hZ-ec}GfZSsune_mLUMI%@4EprW#3x%', b'v#C@O(!d$n}3fd1p@5bq8adM1ICP)3+lICuq;oH8Ou0Do~;EYo)', b'jB|ldwDNifZKuw60-Djatd%douN&T1GVy>#y{(p8=x=@HDE2nN=', b'P|+skio--<jfau-*zlxFPqJ*mDG!Zt#%WW%eH<bg*828ATvqy2T', b'cKOf%yxm~tQ$&t)oCRGP(dNrPWBasD=R8}t3CVt`KG7Mu?6B~oK', b'7P>;i?8D16Y0Bm`d%y0?dJJVozdMnW)UPJ$4AII)*XQ#|H7UNkg', b'-bxrhuvzvI4&<a6=%uGLk~a{TxRT5{U#ki5q2XG0y>uyt8)A7BF', b'*DtZd78SO$Qig%Fcij>-L(<buF3?$xGyxCcaMG>en>KRd}tv!{O', b'!ofzWJbu^v2V+PqqGOb3KVZ8?yl6?-Brgmm?$JlSlt3p}(}i{kB', b'cd#)lS^-?U<W={c8M3%hvER!FH6@+-4=FwX{U0mia!+Q9=npf1(', b'G+stIc0zN4whHwfH1PuO1BlKurkFv|FL|b*3~CoxQ8}UCC5e9D^', b'a(yDW&(Ks*XfQ?9NA7YfG+(|L;Xo94}ZQKCCIeS9gz%<hJFl!@X', b'e;W1^x_bMTWl7};qP2-C>xy91Ic!c^kdnC9HD!`B3c?J84!Ot`2', b'V3T87t+kJ3br2xnQ&g)A@v~jD1-$8ykPYYM9^^y2<vB(&UF8;fU', b'WQ(lw*k3rmg0<0UB)PQ+NrI>K!5eb?Z=qJiZaik<kRw_&f-cmLo', b'gie=b~#$m^lq^Z5KF)k&8gHIg|0jm&)ve^Y0&DOB3dxNth(L5_@', b'n1W1r+JnzO+4Pcvq(JdcAqtZHgEkPc94&fJ_4DSb%5e`DV7lzRK', b'I3PMDWDC2ZLKN?PWg!Pr6awgB?Tb;}9-DYKWJ-Y#_qVmtO{Zh1{', b'oAI=~i~Go{he2M)|EIgbg^&7poUrN7K5)xy@(Imzdw+_Zq4hDU9', b'hIlw-mg%YU54s$yny+L-Wpq}z{V@TY&ieqeH!T`N$#ggTV~WUfb', b'e6tKZE=9@#6#Mx_>c4fNTyQb_~S=#W3YP$G{{78k|}M;1c!f^h!', b'*P%LKDMw5a)f+kow^=NLV>V38&Bo{BLmsCa6MH8rPQXA6WkT6Uq', b'rp#a+A_1pquyRhvnd(Z?&)J}?KM-CCq$XqC^ow<K|fTahDO*GHA', b'a9Cbu!Qur9-(haRnCOn~sH#V|s^d5$Y*j`YxwhCe*{*H)D$*GXJ', b'v+iU7Vq@<j)JRHbG*4^bSC}G!IA{$`Y!Mkc~E!^_DC<mPMoCYbB', b'Sag)++>zi5Jd6gh)cW+eb*3NAjiCS-lM6MzGCz1Wyv-u}@?J+GG', b'VN=>a8-=f!H(4CBF^^57xNo^H6{`LrBCM}vlTuQp*YplwQkK-my', b'`UiF^y-s>j{j{9z%RATa5b>YRysXAKcr4=og#&*s(FPhKFV$a9p', b'dBA>7POl4FhpyE4kSFLG#R(IEU6kxcG|X}x278YSZZ7eP6b0K|g', b'w}4Ky^;xMpZJ^c<IkpF0BI5PiW9%gF8y45!KU<63p-kX1lWs>*V', b'2Qsj7)7?E`8xmhOJ2}B~Iuem3Py}vBG-=I8BawX=aF{@_f{S>(J', b'iL4yfNbZzB4~x7VbZTh<G6D^CqpEdWc1^u#K*j@01OFTo|^?f@R', b'bwl^2s*Pr}Pxu<}uoSJ2wFN5_l27EXFRwF0P9Rm??@$iToZ*x@5', b'=B_gYC7gcpSnOd2*<IiAfK|MPGfm3=osI7V-RahLMh%WY$yjDg&', b'2dj~(f(v8{{m(%(+K#uiLvTkR9;7u!Dj_S*8{cbGynowl<cI=){', b'U7TbzTZ3UV<1vbdi?d{#{`pYFTXIe7?X1c4kbf^c7(^qJ@$;667', b'nW%1DF=q2k|`t@dT={k_C^@7X1*a&1;e`?eIrZDM=|!XNmia-MG', b'v<MS|<+e{8ypv9t2u?~=g>(h9EItz(R`h#^uO#74Q0ZoDK)Y%=8', b'ITROhZ)9V?clqD|kzG=lJ!EB6B5%QJV=!_zc7PE5G?rp!Di9)P8', b'~IJ3J){LEmGTrw9iyZO4q*n!8dhX}e4Y0(K3^Zk0&CBLMG4EKGk', b'VVv$DBygi{oas;5hAMU)ByCtB6`2@vgd*puRS#ZC2(}eA8jN`?a', b'6{$3mnV0}VPO=6dvq;in-GS5(g>aayP|6@Ln{2vGV$7A%24?fWQ', b'@pczt@mHP(xxE~|noG88=Hb)?2TeUvW#GsU=VBuzIhe=B+dJ}*j', b'a{%oBXeM%D<Wbg?elNqAcJju@r$2m?e{BI6^)vIZxS(PLrr@`7x', b'g`>(1FoOeR9DFFhRKukNmGCrBPFtf0cMn-1)9La92?13nhn}4#U', b'xCcO9sIalya7mdGaa4(=r}R3$|ZaNLHI`=4^?``Br6FDAMPKD5$', b'E&FSedT6ea+_%&W0G38jx}W_N4a*WM+l0IGzb!kvYZYW2iBkArD', b'%M#r-hWm!JlSrCu*r-%pV0It~i!m=8izz7t)9L@=H$ZZH{jSM0X', b'{On2dS5yoz8K;~7oCVr~g+$P%gq^#s!NkBfDIt(il$!LQvTlkh>', b'&OmKIJc28e7h^vGZIjrx%ysnr3L{yJY!Z(inedQMt$u^oxP3Y-Q', b'G!ttpS(;ot_n&n<>Qr)glk%$zFfmZku}9ib#=xU2~=(+1^F;Rba', b'^SzbuQjZ^BoktUHj!X(<DLVt5WYfl^7x5W;6J+JQF!yQe}#6K%4', b'dlMP>8K`KGX#oflcC7=`KA0SLzk`Yc6jRJ4ZP}V+Y)|z4<TXCO9', b'ZoK;Y+9ru3D_?opRhkIZJOUh;U9vM;3+x*0|43|g3Pr?R<8Y*dR', b'1K5J0bsHb*=Ni48Op*XsVk2T&RDg^-@9to^CH7ACH~%5<mN3MKu', b'SEJA_)~@X!xPgl=;~ZFKw=rYWVPcHG`CS!G^(`BJAgtmdU=&I*!', b'Pp!{qq7U(E<$4H-<`Vez91;f1OU5rjfLWHkKP?(20X!opxP!xUo', b'01k14TI65LWFN6U&#C6Ny20d5+mR|}0`*LwgadhKsgTH)t0tU)H', b'W^MtGPTnIM^36bh^k`4V-NgBR;)g)jhYo;8`2$s2#pCX917!Ow7', b'%c3vS;k>|DZ%`KU(dDvfyQKfBD#Dwc+d#=F${w>uxTcZ4xArDb>', b'IMyCr@M<R_pY`Y<j9S=B3>UIg5;u-TjLHl@u+{a%0YJXXuLd?_D', b'gKA)4l6-DM%IL~7i?HO)Nqwj}IOn`%-!>4r<i=MM)j-CdR(O4Be', b'w_TywOGwhjs`&nY)Sr|V(d#VcOmQs;djmH!^4jiv1#cBJZs19i6', b'LHRE{#u7fYAV^+Sp6YlBtcW05B3O|zYB{+NQ_Nooa*#PSiNu7oj', b'xt|RCSOW?q>)NtP83&~IkhMI!JjTwE7MD#=stUuLP)_<eiDFSdS', b'4`?wTECs6?xH+c-wb=5@_g=0eaf&qF8&}etBU%_E^Rw1sr>DWwG', b'+p#WvemxJ0k@H57EkwNg=sx$h!DVp#U7_=F956s@1i%s1uC^Sc_', b'!qzK~jS3$Ucn_Y|5&$=vQ`XZSM#phBaX8oJ;ESZ?FeU+-w+=I!f', b'i>0Z|ArPEXV)^>o9QxCqax#!WISwB;7#|!!Wh;P0Io1C#ka?qOG', b'*(?>SB+uQsV__+C5cx#WuOR*L=Arn&nZ;y@a(u*AzPxeM3d`OV@', b'2c@22J~CJlI4~j9HE~1SzBMq*`!H?QvZWzWfc|8QJ_sqf77e()d', b'o}evpI-No~>E00kv8(8=qVYXZ2Rf9O>bgcHG37MlWrt;=s*)P+4', b'd_Q<Oa5O6A#8M5I-l^xE7jc55?%Kha{c&XgS0vA@lJ|nhVDrAd!', b'&KzDIKs>mMw<X>RkYyA~NQkK4Xqb+*LA{d2AB<=fy)ZT+@U-grp', b'b9MKkRjYekVw?8<c5Os^xyRmrHO4j3fXMiWt><|D%bpMkm2mhg6', b'g!b9HfZPCj9cd#Y0%`@Yw^rOPj+A@8aLh#c6wIkOK;-YVN5qk!|', b'N$edb(-j!z|p%3=6{J?V8aLq@TmGP&-TdnyTuz3Wdw7>u8afoIK', b'7wJSG!vz2P?wPNwoZqq>PZC!2jQG_@4Z^9FefF>NkN%9x5U6{Nc', b'?yke3fN8LWAR9lh1u%$r*Dis}D&8%7)J%u%xh4c7#mtg!>?*e1C', b'_rz0hCyIW$!_ub2O9Dep(}i^%g<$8ZojQMaKraam#%Hx(8dL-IQ', b'yKu0!G_3NdBlXD8~y(o?|ipUf2I-BOV02=I05P>{VE8L6u@JaDT', b'd1s?VKLCQYw}L14*TVt4-vf{(YKKJbW~JHDa11*l}x9nfkD+FYj', b'zFL005<-I$c7r0-cJQCny&Bth<Md13N)f^E*6CEJ2((#L9OE>Qj', b'PW~6QGo-z%Y5tyoGbq{ip1`m+R}6r@b{I5U28gx&r=TP>o>-{hy', b'sNHh`M%`f-z4I3vj_A~fVJu+2%)w2{8Wzu8mnx>t>iw1fnn+V{!', b'j4+iZ1Rru%U!3Ys0o_AZ-=+JPD}?tMP&;o%!v!U9!`=*dGdsPf$', b'JelXFt^<Ni0TdO#}IjHxa9&8N#&pU+55??i2b@iTzDK6<JzxET}', b'`DooYb;>g*FAf&otwUD5*Y=kiNbN`qi;%o;$6}Ws3YIY&3YC){j', b'3Y53c{E3l(*H-PIpL%E&T>P>bj?+_tfD8j@mLwtsca*X6A{v}O<', b'hC$_Y+l!jv1a_+N^w;nuH6<=UA{E|L#3r#x7n<)k}bV^?O74&<%', b'EdUTgIi39aek!io<&HJ5E+6EQUUZp;4rG&2+r_7Js^L^KcEntiK', b'3SJB$|pMw~cPl8ydUVpv8Yg&lAIo)Y&c&M>zp9Z!&UmHbLj7gt9', b'%?mZJX_$GL*>O&h0EiYgn%Cgtj`Vy+Xfn^`u;=m*E9BvcCeQ_>Z', b'o`w$UyzwPxApGxMe`=a?@@q>kuLV|P!0L$7?*_bVT)|yPRbUyGq', b'OOI%$i}B~^3ENB$?_jTZC?2xC48^KN#eeA<EDILS=!DBnS<EJ<~', b'd6wq4~jpn<weYnpbZSn<5g$yRynYNmj{3wBZ?cvq{OP)6Q4ie)F', b'km_VHXVe7Z#P*;^lKg^BdYd<fGCTNOx6s>e%g!|rZ_f+Xckl?62', b'-7P0?E^tP%V^>PQWRqIJ;U*W}NRgAxv{9br_I-$hFIw?i;H5*UR', b'0|W6+bAKz&o-6~3KLsXvy}W_FgR#aY{hm+Sw8zi2{)+d5Ns8`)J', b'7~B6N%qif2IS_@<1xiM_fDoJYVkq^anmcy4X{B5z&b-M8Q$ehIh', b'jAXNwu2ml5}jf1gYU#VpWt+O&+*45)w~H2%=W!KQUIklWp+Oax$', b'r5YQF-cpvFTW#y6OxR8OW`NEm^V?m1$cAdg+RRu#I0f_+@F*V7?', b'kW3#0fJDqZzEqh+v|DRjGLEL;~UIahsggs#30R7*9S3q)i!8mQ%', b'^S$TxJ#0;q0$d##T)!RYk)_RCUt!wg>a2>LKPe;?hoy#>dj`ooq', b'0fY#Xbu<%KMCm%v&1jtQgoW{c0i=)&PyS3VNnXOGJW+W5^vG7D^', b'e9BV`{|;rL<)$tBY_>29CiOkoKZaGDLUtHLe08bu#`>cEF`qn8T', b'hm*h~h5S7Iq7nQzBxZtKCALtEpdX3D4NNS`%^kpq-*@qBEEusK2', b'BImoHqBU?lZUh4QLHt0FgqDr%ovx6ogix_j?cPz)WK<Oa>gCuK|', b'qn$gdcQ}zp*}ucO=`7m%@ckI_tR&E>JTuC%&gX)>J~;Z3!#qj~W', b'|!xm@siYN;r=sM`)UOu+NCWR;v*6*O!F}cC|-%1tF`(~JirRP2I', b'iI6t-7k{0E>3?+s&yfM}bm|h`3XPv7xdpd{f^#zm}sK=PX;%H;P', b'8RV!@gM@r^A?FABHJv4{YcKnHKVB0ju3DbG6tife!9w!wqXgCGq', b'A{bM@jRG4!7DX%&#5uECN^k#UEDO+u2z)^Rqf16{{i#HH^BF)cY', b'eFbWF6N8OO#D1*l8jF&8P6pDk9_)az*|n_lC%<6SydnLY!^q4eu', b'rTL?_JPHSn2#r!lf|{t%XzZmo>eCU{35gMmzz+>g<=~lZJ!c;4v', b'$2aO$Ke7oJJJ~q_G8V2KTgY*6n>&N3$Y+8se!y|MM_`L8_6%H+u', b'<|&p;T~4(I}}J=BA|v2#mZx9`x2F&eg>&x~%@VvD=SuWbmh@%DG', b'C5r)mA*?hGY(*aCH?Q5{n%?To%OF)%b_k`^P!a%7GV;HCVj9qjD', b'Z^@^u#^_N!aFjAT1d8)lZQAexFa4X$Y*)U#WbKWvb2Ez6`>&YdJ', b'n2}L;S16RuR1&rPjkNhS2{%T$%xMu?One4ISC1V6^ieJDybv-MN', b'!8mn3iBzl&Z1rX=)LgNjHei*GR}mj=IP(0!iXcay{K2PAje~m?=', b'42!tkiq+b_cSn7LKq(n<XxKy5)q=`lTqtbtf#GEdayDha?Ov#%4', b'-LsuUxm-Rd;_35(hCFy-d^j=wi19Dz&d6uHif(?D^3Oq*QWSM-Z', b'za%(!pUMWou}%p~sQMzJuf=c;HK2>_c&I~FJ--7buXTLny0Kr_T', b'CQyx*67FGXH=g8xt3whf~dL)5i_i|7w)l|@zgcDkXZ)eT;!3-&x', b'B5qaPYH-BiM?j0wvUsBa%HKtEY+-*mn3_q)C|U1>#s~&NjKc!=L', b'FABI*qhS>$y3D`)s6FT`IXmk1+3M<h;2FAAHVN<5$XJBkrLS~ds', b';f&UDx{JWQ8Dmip|(UPL8?7$sh;GSs?ngl?#I*KLx>i|eMJMB@l', b'NhmeK0#KOah0Pei!;=g+7d;<Q$A%){opU#O*GA{EWpd*e^Sv*$$', b'v_Wpvq7K6#@7VSS3+wegXY-q#HkfE8IMarZC%xvolk)$h}7Dbe{', b'`t@@N^eeJu%}%T6|0|KM|d9jn@g?Yv8e;1(}D&Cf?N0W;gbS2Lf', b'*gM1c$TD-x*yD8|6;Q3_&a1!U|6x@nwAUUzAe^NU;wK>vM!C2fx', b'8)5ESLxE9$@39VMRTDfeo-|HijEeAJ9+Sp_0kBhWr%ycbf+Ja&O', b'RymsNT{4`O3H4ssIGFVXYE>B%XJvGkg9|{fRZc_3y&So>%8E{aN', b'wPI`=O>kXJG~|BM$&g-rz_lE*baUQ7oiCSeD5o+F>d+gH0Uzqm3', b'qBfCJ32}Rb!p5R);=HWg@n&WP#p`U;%1ZM&-*Lz-}O@{rgWrFu%', b'&Xk09c36*19Mw_HeUXOseUKf$}*>{RdMo{dPvNs~?Y9!zN<z;cX', b'cg;I*FYt0Yy-G<TQ9Eucblt7$1p65DZ(fOJ6$a^lA1|zLK(*zD{', b'%uMJUNqfa-pDkAu2UVT!Ed4K5?Wn*nW}B>penI1j%~qY5BvVk~i', b'KoFsG7&#DrS`){kGbE|#W3uiu)iqYu}a4gHV1}K1}iO>R65usJ9', b'2;lhStcfBH2H1yu5I`*%PVXf?|D#!bawQ9g7aP^-Y5oKd8bVI2U', b'Lls^y1uaig<>hc(2weKK(l+1mUGrf+2}8R6KlXOZ0o_n>kI!fR&', b'9SlmD}{t){UDvul4nRf(uqIAlFymm)8g;hYHf_sY$=yjq?7l|O|', b'$CRfLJM_~fqEd;=%FRu4zy=_EL^dyi8pXWfxy7W~Tbs4bB{1lFJ', b'hR!?KHDEoG{ypCrHR*Z!7N~@(FeU|)_87H_uIyMz;A*<sIYXP#j', b'O~J%Pl5&e+3lrW5c2g;E3d^bilE~?v<(p@5I2hI=JqkJx?OljNC', b'e$FKp)Fvwm>)7VS>Txte5#q6B~^#g|j#9Uvknx5GeB{1P(Gv;yc', b'6o=-@NACqYhBW6tXXAE=H-pmea5I_vSmUO}9l7C*;j7(+ETtpq$', b'gEq1G?8;Y<b@jITUZ53~bsqy_z>k1;stpy(tU6f@!CX!zG~kKqL', b'_{!g7-tr0i$MkPP(3lhS%a}_^OEB;t9~gE-_|K}ME{88E$>#pS?', b'>f{PZ?hX+G-DVo7ld-)AiPqV9NXC=c|hS*CP3*yfT|XYr`I$;tS', b'YM>lYn@-9C%oTKhsJ7GJWb5`>zRCj)fNoMSVUc|NKwFdd<Dp?G)', b'v;6dDuJWcWZQA`WzzlMSZJD%lbLa}9elVbUjPM#N+I)nPURyIDT', b'%lCIgSjqF#5=4fZpD|zr#9GhFsK=dOxe`|{dPc3$`MKR{{AU1@H', b'5xZm{0+Dy!qkue{Y58zUwm(W_UnBQUA!Up@@1={l~CI$m0L)uo5', b'|!Qk)k~E1rqa<%`UG{cJ9g4#hiabKtw;?mD?O){McacLy<@1Zff', b'lcqB5FW;RBnl&yoS^Im@(<YpOrNiwM7;0H5m&*WWEFS!us?Az~5', b'2Ao1-6IiisSWeB5I!!g%~nf&t&qGo6mau&qS7WhjoM~|?BSJ(76', b'GYXuEBzY=*DA?jDxqsx52}^r(`jGzaBL)IIGrQ~DBuDsMj#6M8n', b'dS#T`4u)~!dw|Eogu3c7r(;KL#-c?T~bSKRvv4C3bOkjYEe^{Vf', b'~Cm!^F(o_{M{pleH6YCL-LT#7sU(3BaOo;~^*WIlWsoMNZ2gq_e', b'dw;e7j3V+Ln7$kdi9A%U^82kNG>RnN-j^mWRBeCrXf(wos^qgv3', b'#t<s@J1R6hu75%$Z`L^<bK0+S>Mh2Wyi;IKU1L8>IH;~t95=vI7', b'VLbDT<}o_2!b^TS67L}{3y+Ww4|627Uo3GUan?|F>)?J;N&TOuZ', b'>%GQ4}TRyE9YHppX%$jTGpidMGm|F4e-roO23a=8{9Ku7`6^Cq+', b'RrS=t$g<5>(;8Vtw^5>!pWw4PV!v3*@*)q|S0>Le+JWXRxl97Qm', b'hiy9Sh`32mH=9d0#8+njm?mRytM;hRgqbQY4Yu~pq@09>6X{Yp<', b'ZCa|B`wyR}MQ*8bxp={6Jbe2M1RTmYanC$Bx$BOhad_Vhj=SFe-', b'W6srD2XP4u=2IOn1pi}EM3z%gJzre9kbTaJT&QtBJp+|1WXIyBw', b'#DxBghiN;m04@sni?JnJYFXZSo1yIE-E}<4(0Vq$>acUO-Na{9?', b'_Nyv)G1gs9fyE7ULUV7OHc!C+PY`*IiD)EC>Y%Q?e9S4eDP6s-h', b'{d1rug6Mz?Q@vdAtCe?imz$|0D@$rDSUta(L5vC2UyfC9`OHJdB', b'8MB$TRi>)A2?|*I%px;}1LWH3@2re)eqiC%?RheDC-H3Ujv$)oy', b'vxE$R8^i0ANwhTxYJoS0JAH#YyG)MDO^+Q4DRU36Dpii<G=@;Yv', b'&;0UCW07P3}i`?K#=EAyECf(_iY6y5(Ym=2KK%M8=8T+)qf2?)4', b'Dbu$-8e&2d+hNE=uIxpFXf^T0}J(VDc^_s&`S%ULp_8lDV#)doQ', b'$Y>pp!#NdtEAe?}X0|FmxRqjTv)kTn{!cJc}dW8DnUJ;2Mt?=r6', b'|>p)1;17!yncNPH@(=>nbEkJ{N&Ws5#odO7O|Ed#_c{A*LqsDC8', b'qhN2I%ep@R&0Jd6p6ocyq_Fe8bL)l5V^MMtL8tE{Q{LG{`7ckH6', b'!q#s3W<|D!@nILX$u-*&~ZaJhcG=oXuyH(Q@es|qe->PJIkL=_h', b'**K+#+Rc>#M89TP=^1*nBIB_LD}xE91GB!#>z!B01IH!_70?F;W', b'Sn+NE$TN_A6Kp2B(3XPL3JWfFIzhrFmGD@M4VpnHt{b>ny4ntEQ', b'2;1CpU9U8!LyO}eyn30}QQZb~pls)ON_-8ab++Vp1p?%jVLF~6d', b'eaRcMoPAj1%Tf=WT@d=b<pS{AEs`&^zQE>XV^hbSlP$-e@hJ{co', b'8+z(MQp+{3TRNvH(KlL5yOSn0&mvq@r8{~Ju0Fy52yR=VGxM5<g', b'Cy}xGd;~x>K0t4_E!0F66xZdV*+9{NKx7JxH=!wnEh})#qpbouT', b'Id@{he7Nh%DCauoHuxsl5J4S;x5>Wvmhv}4r!gR2aoqxYw}(q1W', b'Twc|lB>4H}uyYQ4&og_h1{kdBj2f}}AATIi_{dUbT1`c>u6HpYj', b'f<{Sh{g4YjCGE3oO6|z*)xDD-WJg6cPmQ<h%>+T9=hjx`L@Rr7-', b'L2o`?|<@ZzcB<E(k1KQ3xj#%ssn}90k;IL<~RuP>h6~16X}x9#p', b'kO%iguR+xDC~D1DdVdd^gu)=dF0L>*J?u&DXDsJmLZhOd&zKbo4', b'0txlL-!>2ZQ_U#l`}mRa0Tn?K`tP#Nt>DR(h-tKFpj5g2dM>s-!', b'r7Y=gT68$-v%RhRLhKb>4^GUvZpKCs?;HGd3@)y|r_;qJL*|X)b', b'MB`{hIc|CgM$ZN~@PeljR2Z8ta!Jxw&6MUzRy1N)Z4e@kjMJk3?', b'Z5sNL{KVg$05V~^!N=sH?A~Yzj1g!HGC8hue|Sj4es;|g><Y;z#', b'!rVLCX-vDq=(}GP{Q@EYtl_U*_*41*pB5<{JN4X-V$P!2$6^3I*', b'm)?ded%CNgb7vnF>S)RYsQ;LSaB$IWSYeu<Oqma8GFsx{rBky}A', b'lFsUKoM013|!5mo`2iu%AM&`%@RE189SIc;}g>_pVdVI8E?Cq_+', b'wV|z9KBSO_lo7(aD=+uN7f{d0Vq^lEyH9{VT~03@<I&~T4pTaP$', b'g+l4!U60=)psOKl5eONNSLso%|)P6`75#^!0ElF0M`%VcMKZTYM', b'_b~gM5m39AS+k8n3~bKKPFf9-FrMNndn}mPOr#!_3}RT|Zf~0j6', b'=Co}@X!9$CoEq2^us$Gzsfs%6_{ysy;eS_C=yfIP$b;9j-{z4^j', b'*h4e;AT5bsCsyDm3Um>^0Lv!c<f=OM$$%gshk@?uLK`OFn>CUZo', b'd=cD(c(mLt)@-8Ozh*cRh`zaPX|{!DC|c59)<dNwWV6eESTf9P>', b'A3gHK+2u*+_384&d!1E>kvPfS;{P?0RI|x80@<%!@Y022CAJkJU', b'+!``pfi32scF(JN!~`rZK{KcO+zE9q1juen~*w`bnyG*)d?mu|i', b'|QO`y?bx>_(ZRur9c4TCUOA&j`$y3c6@A|eg5B3*41H9QSjkew2', b'5N`kX?T{7;L_8p6=L$<Et^Gx>Ee8X`~zI9e1W*CDaJxks)`oUG<', b'*-w3@ED92df^vM<f5}-6l4c>|07e1qPefTk>o(>L58-36>JIR>4', b'b-SRmW-CdQi`+bE-5feLe+;d*xC%4wSuj-0c@|D0lM_ny7k2}jb', b'Bs-Lv2tcCFICS`QdzA>FZl6E>dScmI8j|j?avmq1fO?z0tc38J>', b')<0?-rl;Hg1QIm8;a=1Pkw8u%G%H@wPa06;2eS}O^7A<{ucJy7^', b'u7BbNyFLtMbfhG&|Sk41azx3qG6%|3Zujx-qMAEokf2uW&o+d~t', b'GRHBYMEB$)o@QACHr#MZ@_gu$5$k1wAo9pvm&{hisb13Y5sW=9Y', b'&YF@pR5z&AR)s09vtxp24)TKB|+NH0;PGxZI15HjE4TfNeB!C_H', b'C1IC=L3>Kaz+?Ae__BHU>pe^pAzW&Enq7lRuAw^O>?+p~7c1cm}', b'CqzhhxRe+`un`>5J+3Xv>q2weKRfI7o7gK!?+II>cJD_z7x5A?s', b'e?g~WFf4h!H7q8=zH6|>q$Y;B`W>p2|xQQ~CPQR%=VZz^rnK>*$', b')>D>D*Km+wiAjaGE`g|=BBI+Go?9+NIIRW|zSf4@gs`#vJuu{-^', b'UG|q0jzoTaZ*evp#mQTX3zp{t-6<_XLiaBqT&`@vx|76%67a@Q4', b'VCK5>mi!c2mxZY67jF^k{0A!sE%Ri5zA`Koj^i-9c{XYAp7SL$i', b'cVvx?JOXHtGY;4Y*JX+IN7=Fc}vOKV3nZ2ub)3z{1^tF+x10vX-', b'bP$?<mt0pT}awrOU5Ey7>EdyM%`gz-_O8rL#t<i2e@X_!1B8ZH+', b'26q0$;Iu)vrW+<>VwQJLO7dD1Momj(Vm5Q@juAfN$^YSY$7^sFo', b'w{WjA`&xdfwu(q1vWtZQ{p0P5X1dba^**N0a_;_cuQeN%X8E2S9', b'ltRE!l^hwAxY=NN)Z?76fr`wk?PX_MnN3;ds){0)t2nkAWBk6nq', b'4+)NTTsu3w<87`9{{`t8YyRbN{_W+_n3qhk$>D)n$qNUcMjLYa9', b'HpAV_ksZ9ogg;-B-hl9uCK~hR5Yn+1CHQ|;v^0C@~4bI<%b5}?$', b'&ML_E!+d4^HN@^eJY$LYLq|Bp^Sw+ga`J700bB^Dov&9%1U9o5W', b')w1Z4W+ex{r+Q(Hd__%^%N}GD3lf0KnVc0@2yfJQ%zgD{{ehhwA', b'mgeCXb~r$gFlYPp*)=Nc|9F3H%wu>s$(J)#c~|mrHnGiqt`at;a', b'#z$)Tv2f;}ymKE9uHM7>#0E8WJZT;|-V4yDX)KYDfu&61H}2Eq?', b'(`rZP^5jd6uJpk+lf5+l0p3W^vo?`LkdngUa_U^F^JJDLFl$5As', b'$z5tYbi0+9Onn>8cA2EgAGiPY#B?Y^;a-Olf@2-h0hLB?#5@))8', b'SB*zzII|@cyC;w^EQ%Kmc6{i84f(IvU_lx0->!!iQxsuQpClwgS', b'vi}U`-R_yI=9yL%O$*?oqyqvH59YIzt7aYRoa%sIg+-QQ)2LBLJ', b'#!NaHVCOw=^jk+6xTtY9`pkTN$BYniPhg*MSNXPPsBc-Ut_l(u1', b'(U*}U8dft_*-<g?VcCid&uno4&ii1J@3M=NC3g!-P)ER!k2nHl@', b'cynvH$l9%RW;ad%yPlBR@XGlR%qv7Drkqc=uaCLJEw;g7YrLU<G', b'vnD#aB~(`q2CE_7r*9$i}h`m+kZ{x8aJ8y_Gterwy@csixU;-T;', b'R*1U=<r_N)SMR!5x*SC1JvVE7LmxG2mLo4a^m&1DnCQOkfm9v0K', b's@t#!Jy5)4L-0;gOJ#M?i5qxg1QG_hH9#LDMr&O9ybMwJNyMaU!', b'seyJsPn=%a)P)UX|;oEy{11A-o3akK#s)@M_H;R6qUc~eH&)v&x', b'b#sE$GaY}S2&`Phv<S@mE>ic6XibI^5}5{Atxy~;Y5qnYbF2)Go', b'N=BVPA9Aw`D)Sr43m0)H(r)V|Na^DA~7Xm98}lV+x_4Jl>6z`ru', b'7ZQd(PkrB7zh+F5eQ%%@;-iVy^&-@stsAi31_%8kk9L7d)Si9e%', b'THmt`w}pz$vEPfjqL-*(}ya0_X#-i5o~ld=PoC0iuBH$|p}6%Ip', b'{-NrfE2+2TU10h+nM#}&I)al4mXi5l50~Wk<Qx@dB5i1FbCrF}(', b'Y`C3%g+ck&ZWU{_e}$tGKi-C4ELTb>lw0NKaa)5r!Jj#f@CXn<u', b'rdLJVj}6gzBjF;FL|k!F>(4Cpf*GmEM3W(rFj1}>fO>dw|{VH70', b'P{nyD!f*l0Zg2Ie_BLQxP7O!8ph66}U|*(l!wBf6W$-5{ZMd@RM', b'0q(*@d__R3|No0IO%ZUlr15rAZB*_AZ6Ru_iI2DAhfs$4RSE=bf', b'dmo8{v-yNl3=%V7|%@N&E`*Wf#rwSj*Av|<(Evnn2lw0d327x=t', b'kqw^dABLGW1)y?i!kv<JF2V~0#z64h+szXBH=16R+kuAx63y~8=', b'fCm(3(f>}cx2{EQE#GgFVj4mFL?09d45b|l`j%fvEXnD7IxSz;$', b'OWsc(h4=OlShR5n_JZJk(znzhSd2q+P<ihx}>dUsBvs=wFInZ?I', b'*{b3Cmd@~4G{;iT3;fr2hiAcApPh8Pg^dk2-r^G<*8hDGq*hFT@', b'1rvq9}f3*n{@75%*^I&Xl)9Y#(h&#s7g86(?h|JAOJ+w~0u4a}9', b'GOgjlY-k=?GM9F`tjcSlt&;RPXo6^9l2L6wP$-_ee^F*8MYVOI)', b'3)179e}(c_Hqw0G%KSvAmLuqo)@t>b557m;OzIDRmq}T5p{u0%A', b'FBtu$2Q1+CmgAYVBUqA3fs$d6@*cIr(RuYF$ged{a2Xbeb`iTq!', b'hnRc>p>wp4aUyfN^>(BcT0cV-cohM@}(BvhZqpLsaTL(}pt8V@F', b'*^waM8{ZDv3`CM0#v8oOhb5}J8O2%pW+TsAI3+PftSZ}5$o9m_f', b'vCjxha;d3JX8KKjJ_0?4lqPQ{M*uL@RiQu(3p|oV_BdqLR=ma4W', b'~D;Wu*%wE2d?hE%Mn@#;Z%4@@p~oo-X+Yn8+`N9#pNS0J=>{h+H', b'Bg0c(SoW#{b&`J~jDumNt2QDlnh|eZ^m=1*oXI(h*G(%?u_n-Xu', b'NMXu;PvtFU2kCu8-v1JCVuds5@ObNEgG)@m@<1h)Q3_C$T_$?AA', b'8mI68%sbk#GErgicYBVcstkhh`8y&sW=1-(ne^{v<2o*td8R}R5', b'hp+Srrd5&(8^Lg?gyL%2Wc)cyTG_i{qw|<fJ#fn`@BkAC8Ea!A!', b'B3kcojv8X`Eh-bUr|jxNcdd=Q%U8(xd<N$96aEtfoF+x4>&rGNL', b'%#=`v$T{8eeHAzY17NIiE^u0<CBs!jfY^z~iWtfxK3Xc6kG{ht=', b'ew?dLyLiLa_WDUEwP<g+8u)@aa*mxSTs6-@b~<hnvY5S-`WRGGq', b'*g3o7%&&NuMT0U!#0H;sE0qpArRi`LCj!c7VZ>WVM2ee9j{K?}(', b'B=1T?77c9Ea-83CEI%|Ti3w~$Mjs-#yBDjrTt^apb<Ng{#5RA5P', b'++sOa6TJ1_7gwg4`bMZW;6}*cPY^zRe+o9-J;;$I+}SO$6OyQ)Q', b')vFwO{@~4*sc^Zs212L<eBx+LL+N;+bCrT*SCja6^>9smm3Zw$4', b';8nKSBWsl})X*gmf{63teiw4;3=*%clZux-U(Ckg;!XkfIayv#m', b'dJEcfDb}-mZ`o0-&(8ILoxS1qo-%YU`_vG`wLmuMDNtnQ!V<D?Y', b'>0c?=3X-AOkPVZCb3UCXR26%2?+B9$-}r+NgNU(&3^+q<e};H|S', b'a#PZ3{pp&>`9V$P!<a)2I8g-Y>X`Jhq?WA<4!v{u*ta@D{_WmuU', b'0F<)p=aPT1edp9kboHC9iMl&iS>RsZ3BveS<Dcd9BM^u?aUxDIE', b'`;djPK@lM1PyYNF2YB0-A3cK%y)*^>)8m3>VGG}k0U5kDdpMFDn', b'X4!X;o8o(mj!y2<Vf(D9#I!i~lCEkID=Pl-kCS8VEv20cS(No?A', b')v%vxN@hl-dq~zs*aMA8pNI63f&{B?X~mqxNd7PLy$F-a`=2OCC', b'eKR!TyZ$TYE=#)Nt@sgy(BuC*(%$pqkLJU42WI3xyn|4ZyTMN$=', b'qLyQdPC$!-t|4X$re7?IxIhRGTokKh|O1=~HJ`G`DIMV7X8hWAr', b'_U)RuX80HHm<Ex%e1dUrfDlgu_5m-`sChr!UTKab+#R7$$+-h>R', b'@)LQ(_0^nvGA5_Xt#lR3T;Y<XcV-s=E54+QZwZdvYc;GG+8&RDS', b'(=lnqLx59bA#IuL>e?Owr*{mFZqg>nWU%sxgLSH^pJ7eiN3DE7`', b')#c;9U9u6vl2J@gHr~KGYOC2vP(!UmdWxeE%2j>IOz95=r7Bg!g', b'J`Zy?h%WEF#tHO9<@sFmUgnS?EEhfQ5#Y;wru!eB6X%h=*YjOaV', b'l$ibZE#u|0`1XtcmDM-(>d4N(xu!kE9SgDL#63KVbx0>ct<z=oq', b'*)><<#zvz;8`sy5`cWrhcs-8!xjW35stD@#q9TTheO0Au-^>Mnb', b'WF+G^$<AIVe>o=Lj3)X6dcEb);6x^Ufwp+=7J_166SR6jj=tn{R', b'SD@;`iPM8Bcg9{sY-=ru9m_x_~(3B`sHGG5W0IjprkZxr%;nKaw', b'S`xmqiCrHB1KLnj7;|aA`lTj5i`W2a{)yXIXE|ix5elLWus2DRP', b'pdqkZ}@$CV*V=w)G}0~ao*#^|;P@Fd#Y)%iI2qDC0^+ClasN!;i', b'#EkblWcc;}dZ#|@`$ZfJ2v54#X<TVaHaI!oilFykF3{yp)9ef6n', b'Q$R3a*v{r;2pM1BooFpS;AOkCDT0T2s6~cKYGA~?E?IBtWIFD6-', b'E^aC_y%0^j5KYiqV!gfTGGJ<oWTIIbXt9-cLC}>MtLJ79b-K}nX', b'`nF4nQn>SR_D;q1Jg*1j<i?I#svJfk4aj<y))SBk1}7{{YoF^_A', b'kHZXgJm0;Go#G!65fL`W+SY5Khmhr098E0RpZ$%$H2>Q7R%Jl&t', b'_`D>_S--+zX+9$_iH9_9w_cFvJBLJq~;gw9x+I-AF>)lmc0M<<)', b'193%P5aw{`r%Y^~I9T^9K80NOS$a~mWX8qF65R`vAxCc&I6g&T=', b'!LI>Xi!*$fbZu-6K6@~@7fIOs-nC;eW3DwGVOrB0Xs8Egc!K$0o', b'KSbx6`DdO-53*ydrpw->-cwgCb?$Bgvz!n$2^qxj~PYgHY~vpHM', b'wvGrLYcHl9;PB^{&vqV})<C{J*hPgDb3sw*;nD^_xH^Z>)+$!Ny', b'oa{fKi8nK^)M`a7zN1f%-*&_#6`(H01$Ml2H{<d#ZNDK?yK?k3)', b'jP-)IUP0_5+X;`3eY?pg>ftcEZVN@mY&bCgo4pZ_kN{kPMhNv?`', b'WX8n!3Wy9e;_Ox?n}rPyH?lXF6Y#WbJ`<=8ZNl<wMKVfMMJTahX', b'F{;$mD#>m{?EJUBy;NK~I_mVTzPxaFdFM1btn?+S|W?b<|t_UrD', b'}3L?`H|U^uXYuu?cZT*Q0xnE(xhFo2x1{$a?idX?u$p_)Q2=ixs', b'VxyUPgDNO~QT6lJ&&q{&jbi>V04V+CI0BDvyO9PeBpVt_JAS&&?', b'?;+4!u`Xy#`S_ZTW}s7;J%km}LKFmoo+b5=hUSFmoCDl^(iWC_l', b'fx4?(6LIZeWOd|U+&?(Tljh!V0K)sybTIalY=YT$&AH@V)Reb)A', b'J=_)TZffFF=FB20v{4R50%#GoDzIOW!kETAl*7dj9gF0@raGEK+', b'gC?Y_Pl^n4$@RpbUtRsoL<`4x*i{yR#RBAkJNf}v10a#D0a&aH?', b'~rm-`=(H{&tf;WL|5|7qve>bkud5+^$g8U45RA);OR5%LV(gKmr', b'xmB18ujM44g1(vqQvDl1!y=H=Jvl>l!s<#YGGNh7j@Q~cs71D+z', b'j;2do;uyt^!ymCFQ>>57LS=PNoJd?xULNBETo^X>ZsE0U39?+N<', b'~&3ms^u*u&ajrP6j$Tt6Gaq!l9f)7^C!B6M_erg|du!H>)|nDD~', b'K+u)mN~(;|k1?Eb1ao|9nH7bQGmaRB3YOxuBAlctH}z_AS_!a-}', b'TR_F(qswOKdXMv&(@0hrkgAl9XWsU&IY1N=L=V1~6ykF3<Y>NYM', b'DsP$vnpy#7Ir^O^)=D{R7+gpcUV}>fZbb?^Rny2ZUS`>z(%=NW`', b'0$U-vT`lRAa0G<noUgWOUS-Y@LJ<xd6j!P$XePd8C*JeKLjmJ>0', b'ikfR%>%rIQ{Miur@=TXhzpeKz6W@)WF6#jv2^uehW_Vz^_xL9>$', b'=z&Q%KcD;te**~cfV_GeFd3>U7ot0styYSEf8%JlU4OUX^<K+b!', b'7V5&AyMJ&9_2)D)&*nTQEr>ef++Wt}r$RFXXM+0N$I_dx%{AUF%', b'pL~eicj=7>e$SIRmSJN%`dN#FMdR^FOU6aZG&ai43KRW%pi}?+t', b's)5tOrx!m=qws`Mtds=qs(Mza3)Cys~xidmcJGP(S~yHKu{k>!G', b'0N6wr*|*Q(iv<WnyN<FW(`&fm@S5)e@*&o4{&G;$g_5Z#Vm`y>q', b'J%zy9`&AcV0|teP20%#xBtsDN9oh2MHWkoB!Rs28=JK+aE?LowY', b'AssGHj#dGXr$mZqe7Y2F@R*ApEVwaG+g&NtuYNX+&(e5a-Y*W4}', b'5SA}_<P3V5I`13{<lR$BoO^vz@~-Vb0<vWz2jaU8F)l^9FB0ZFN', b'Z$6GmQ|kGpMziy+Qq*Rz|X@?7(a|Z3ATosj1c!uA~TdW`XGHT8}', b'FH}{PLfG5=gf_b|MeG^e+&B{YwqCdZ}c%tV?};W>`)7cCC=}-)2', b'KY7?sPmt{LE|gM8CtafV|FI+ZdRrG0ZcvfGSeL@3CF2h_Mk$~#?', b'8yXdk`?hfs_TJ3>^*W1cpI<J}M<9U%SgfPzqU0MI@6yoUonBi3+', b'7UUYWnmqF$RV=Zj@-C0aqFpbq5?Wpw;x=_~J(VClnegsW?ziR=R', b'QCfxHhsEPb|#>xE7P7AkQ><8I*oh!AF0F+u}z>S>$B6?>e`vqnl', b'TCl2!qas@Iy<+rZ&HO;-aX30m41>H-08n29$>0z3o*g6N<OJ%UO', b'7Ok?95E-QI%f?sOQ83UTh-`0_#>_{L{~=EOeVGa!j#d1ZjY0~)%', b'WhYR$uW$Wo$DC$Z<G^4v{FD{H18VUhKR{mR@^THGs7DO9xh^)?;', b'={xUH8QcMZ-oSVdO05a%n#!+D3HWG5<|FB>9S~KjJ4Zv?f^nn#>', b'4GucfTgAlZg%nfx#9k~zgoyB*Dk(X@vp8zrC7wRvV>7_$oxG4fU', b'vq5N3h08Y8VK^BV8J1AEY2je&*5SjF1l#Gg4?HwKW1f#l7J$9)?', b'9UNPeg#W9J@zQ=HIan?Lr9ppZH`MHY@;g#8GKp0*m6^(AytH=gx', b'SNO9}=;L6O1olxii`vdY%oV#YHjrLU<9y?CPqb%2Oq}&3%3t4pc', b'6+@hoTwl|3S^CRIr-fel$>KQ;rNd^!)HUNYPe8s#sxqE_l-#Xy1', b'`*ni{fDy8v3rj=Y|gJ@#oizDwNx9RqQ0<|nRQMe^<6rFI`qB1_w', b'2{jcUQ#E3%8s>!+TqETI0L)mfOEZzzhQXx=6;mz!ft{@V_)ElIV', b'q?*ZQzGnOm<}rhH%q_vR5HPytE=zCk-O-prn1M?3QoFXp2`8O-1', b'eT<4b4;8O-;%kHCLc%WqpvA>kdQQV~mqj0z|d-hj{0r49XDVR5U', b'B~Ht3H$ie=I!DS_Zbl7spkXMSbhNizQkJgu(V@Kjf)4`?9QW~oe', b'lx`TP}3&(a=^U6Q16u@&6kOTyC{=rADtGYkHGj=Pl)#ndDZQc=-', b'<6eS%jDpX~jWQY6)!IrGbGl$ks=MUE{%o8>F^~xYi8WM&D&Rv_`', b'ff2LU-PRsEL-^kn)iMGAMpkBPAQ%EO4h4WZD4jwR|VU;SJ}0FQu', b'C<Jjzj`tIV#;YA79y7!xqVRSgG2gPW!T`J6Iv=Xir1p9R{oE{(I', b')4hh*CP_`@3QCOPqCIiGG9Pw-H$hKMfRH8KdtI0Jm5C9apH=>Ke', b'wiQkfaK+-9s9_15wSn<EyPL5U$ZjfsPP&r{*QVdx^^TJ3Pw;ggr', b'f3#UR+k^4ULb(UIKPiv*A?qWn6|-{{jd+<<q@J>9O*@E%8HxMk*', b'wJ$eh8V!6;Wo*ZS8a&{Bm2v}e0<y3}L5a3o{XtbBq*YFm~-a->=', b'g&Yg}bb|o$svgnLrAL|&sVQ}ia@|)kD`{9hdn$Bs+E-AmdHH@>f', b'%E~uYhv_eA;3Cr`-|sBFbiGN(Hcv-TS^{g+zicUw1pjx)4da?*z', b'jAezEHbKtMt>myMZk(A7;F*ubye#CNnYbRjl-i`yLKbFi9mU_0w', b'XEAB7YexPwX#8k{wdaZkU1X5k6b2Bo1p;RO72nAapyB7mrRTXs9', b'LdIe?&48b&)CvReFaq`G&jgIX@B0XlxQo?}2PqQ7KI{3FORRdS+', b'Fm2UP<CpNU-_P7{bnMT1AO46&xrAP(j)nAyI#+n4WzJF4nF?Lys', b'yCq_3#m9HJyH@TpBCi)8nJ^NFmiz^tLFC=!UduOTYJSv8fk0>2U', b'^1kO5cq2<>~7aR=tP0^`@G_nY7V(=+`@B8o*V<NIm!zL#Zs0JNX', b'o-M^0VFhSihAs!u`#$W;n`7q@%j!0DZ#Kk`%ZtS*cAz?Fg(siX<', b'YFP9Aupg}2)T*=D0YcR5nS%M8KaZRD)+L(V*Xf+flo>dgwe7Dd2', b')A+wY*yNIN~bW}*lAYy&YICmjo`<9u#COf`rV7(T}H=3*e>176b', b'R;`es5os8}O<D-NQIFKG=IWmHok{$U_en<TI>sT(4D6m%S5c!S6', b'?=M}t^RB!A74rKkn~<5Ewo8$RVo8xJnps=)-&Gdehc;``B0EU#f', b'I6xa~r#R$04qGtU_sY%%|Iw<P)$=*hKYo2ra6}3i2cL#1dP^q}Z', b'X#wOGaw3xqH`^S+%O`GC#&x}F8-=E*l7fur7=iAz<__s{d2-U2K', b'MPHV_swAVi;pfr{9a&(T!(V-nZt*<GBjVS<vcJb#tnw&11Kb@`7', b'3?3UB>s3T#0xxgDoe<4;J-xL66K{r`NW${<>{AMt#Z@gvm|oOe^', b'oEsRa^nrvx9)vlTkr9@Hm_vV7Q8ZiPyO-8Ix+o$i$5P>)cBMd@T', b'%b;^4ph5;3v3yaPqQ5F(i*I`nY4NK@a~UMeQb+v^)nR1zjvR(nJ', b'u;rz3#Uri_C93)*J#3GyuUc_+EsEKWyguT(i$S*WL%8{_;A5LZJ', b'%oJ(tdqbU-!gw2)}Y3!#x5}<>-DPb}aXf@!-42ye!Ib8(ayNzQw', b'm1~mi*f|PbL=wNnQv|e)v~#ruS@bmfO4^%9YchIO8eD6?n!@#=6', b'%xO?oLyRo)g<x9<4&r{Q<*OY{Ia(d-cepy`m#f_n`eXl<LMDUfT', b'<{oU5pJ;E+8+g+9Lwk$|b=zameduGkfZeyv2wXJem9ffR<^t{b(', b'Mdyar~`HX3*)x0<VMzgv~0V5;xV0|)F2?GIdUd6J`Fh)q}qIa)^', b'w6~8IY_0!hPEFiE!4;|<6I)ANf0UAm-!nLhy>ZpHVRNFIqXa@*4', b'RsxJ+3xPprN9>K{9+Tl2kcE5zPUxKJzJ^<3q8X{;`Rq)}l7Te7=', b'Yi21Itk+DXMH67Qw?9}HhygnRH>d@FTN312>CTHTVmKX=bn)J22', b'Y|&`#ng0pjQZmUbB)yQV(r%SqR?};q~IEcbT%`6K@Kq7^`>{u3M', b'v}*+yu*Dn2q;R$D|N&5Znq9DjlUuKX0H!I<-;348YUPRhme#Fs0', b'>a>#iAHSdjxsGWS`0D+XR)Mn!W{wG?kj^6Qdps5?XpAVc$FJKn9', b'+=#_tjnfrG-PT02kejy`e=TlL3b?@uooYcetDAiyQdRDQP10}%o', b'?wJ?TQGL@6L$<Wey9lX_1=qODb->F@|b?L*2_cQV*)=SBED@BXA', b'*JoF-gP>jm7@RX|A+G)kz>s1sO0y$0+}VR^QR#vS=f+{cv?AqIm', b'D~{n|MpnT@3#WJYcW2hn1Nb~o1Y+Y*P7@Cn5no)R=a#?)hMC!}O', b'zOiAPsIu<X+x9nlKof%Y2za;9hx;<z&*KgDSYs99wQ*bu8AdWG@', b'OhmmSoJw#5?9HR7qH@Hi<!hdj|Fyp^l4UkRW{N*mPf)qeEMx9{h', b'4pfzU5%z24rkA<g$F+FOK71e*)?Q%48th@#xMA!PD-8FS)V9P9+', b'HLQpQSs*!N$mfOG->bSht%PbTdXZ1uVY^s^mM|@)$yu1d4<ba@F', b'5OxUqdQS=Z}>q_gTq@7t8N*n+W$EqRk!#~YtTHJq#&K42Y@dGpR', b'7Vwj~+>j&}wxJLitalroOQ9fvQL2@Y)Tk}l3Ga&m@UVU16=CYzK', b'&x1Nx7vIpZn|!O+aZ~j~Ta6`K@~L{fI&5>jB0}T_T=+y8azB-xn', b'<fo9swwi4Jobw(RXEa=kc;UwFyWS0h_P8dOGxMxkrLaA+S^gqMh', b'xyfop6%hB=4tFW-4Z8NW(f;>Zy{w{wgcu2eAePWNLDjIZb<p1np', b'=MkKsAHpM4df4`CrHuoQB>nP|Xx;iDDO-MU%=ZGXsQe_q`K1i&k', b'EX4}Gg?$$jiBfu!md(D#5NyA_T!=5OV|Nkni(S#SWjXcbuk?i0j', b'nEF!;E6*<cORdT&OPEo+h-hz$`mC%j>1<BVNOE#I?#fR{t$l1ZG', b'b&xLWoo8lfYev4A54fa%1l&ZlUP2>xzC9oWnd~1+6H()sl}hfM%', b'cXyEYwju?^8?Ltwz;pU{7j(T%X+^5Hb<rZpJo}R`xmL0vE)kUB>', b'@84!*0>^Z}b_igDOV%!Sf|^tvJ;_RX$+r?5>KC!@jYV-`j@_U6<', b'M>RZ~8wXNl;9PL9103f>-Hl<6?i}4_YGNib^z@~=f@Fp5A4b4g`', b'Wl7J-#zTkIrI8a9I(kzw-(9M%SF(e!QFo;DIO0)?L;n7KRy&?4X', b'46%em>@y6`8jU1J6m(1ImQm8`|%A`hjCg@7>B**osWr6>62|0<M', b'lu-$YU2V3Qb3~zokEbFkdoyau9e8wMkd}q#oLmK#^A5VYECbm2<', b'Ok=RHNSDJ)V|icv6)anx5aGr2E(t|jpt^;WRhyC4CE>5^s{N;C@', b'z1k&Q2>_HP#`yOGJQHM&Csl}(kfWyR7!8jO6Ef3lhcu2)Fq53L~', b'b$xOWS;|(eTQCO?MFiaMx@#QZZqFOpQ`T{|u;Zw{NRF!k=xS$^n', b'GurSw(E}#l=8H8s3bG<Hm2dg5nH5nnZ38rol{M;Veh9I<b0(0{p', b'f0tURAhPua1Gv)KtLI9b#6S3QSU5c2qk0SazW!Dm7tG497}WtYM', b'7J+GDhQ_51{+n9T9K&w##%zo}ZUpmpPIh26Y&5advc$+Zgz6HVv', b'P3-SmZ4N6k(4GgT-ca|=`Q4+6hm0DKjc418Pvzv;>H)`@)0)k+3', b'VqaL|@^4_HfE=(+q%SS?A%f?Zev*@55JAPEwh_bs`!`?$*h({W+', b'cW9EdCg4RImhjdQXFFE6j@U45Rjv`$Wdl;^UjecdN8+M@hpC@<q', b'H_?c?JEObhyhL(dKJA@z+UfOI*r<@Q2m0YVA1tg^D`!JdX!?tMt', b'e7duXDfYo?mVkAARkU8a8Vatg5PA#&aMWIBipi9_>`95%GccF05', b'+A-RRjz_>(E*h$eVu$xBnUB3JRgn#OQ-~+&@EAC24D3t|(yZxtS', b'>y1s7CAG2`hc`nkeBxu-qS3oYKQ9ZiCwJlY`Crul9Uw*O4<(_cO', b'7|-IEqf(S4V+3x>m@FPlqzH45U<Ag?W0M(GX2yUYSMPVGVzw=0+', b'Bc?W`6dAa!9J`A6gpl31FTU>fPYO(%$@G*_9w>WjVO|cMscGp04', b'Z=AYicH$qUT(2ngy6u>Z<trvH?MtWKZeUGTRa@_ZUTy18BUvS24', b'7yd^7r3%o$)M`k=I8EfinepRBr$ua}Af=E<0>uT3R`O^F~|6pM`', b'<($;zghrK?5)5p@99@K?^h~SmYTYHtwgpBb1gPyzPRK1=`Y(%>7', b'A2eYqmxatOq=YhLDT-Ga>NcUL>?qWX}(RKX8r_b<ar%pw$FS#W%', b'VyLxshQS@9`#_;u;^4+S=D**RqyPV%R*Eo6OhgVI^>h+LN{!D=i', b'XmlbnsDSF!V};G7AC5YW+%TvuvRv=wJMN6C=26dK*MH`!CPP~bD', b'o#2RW?;Yu3VLa~lOW<Q&`7c=9=XjbH^$m-J!AIE={hYHNj;nCI0', b'Ip2e2#z|)n@a!*QFxq!8kTcoZls&HpkD_$!ee!;dNecHJYE;UMo', b'_0jAGXPuY00>eX^PVhqwUeT3pl8#P&6%Ntpn{)rGrig?9!Sm+z3', b'K0Gjc47;+_PGGW^Sz(;#{V{D!Q)BI7nIovz?m(ArSECZ6>*{=M)', b'CLI9%my0I^HNJ}vp5JZ4`{Sg0$|D#I!{Q>5ZAfI*2_=ts)#Vjcj', b'3hT`toa0yB_L&HJQNv)Wf6J%DRY!2#kZ4PB~Q9c!wT_h{)^a=Z2', b'&BM}fx&z?>wYyZ5V_eAQUXAe}G^%5lc))9VSaYd3HNtE$!PQ3cj', b'NTmR5DzwEV`N#l$7AX;NgUGmp%sj#4uBFywu=pR?O0Jrx1I>M;o', b'bMv({A{-(~-~Ij7Yh&3I5K%E?j3=#6aOoB8ek_AGW<s(+Z{|cAn', b'sjM_LAV8*iA$M&Ia-yOfEE0^wtFq2S&VsAUC(<+BG26HB{%Yd;~', b'#Uc5azWO1i=yFRd-?E(TwoW}_;@YTb^Aj!_R4M50p+JrgUWB`ZU', b'q4k<*es9Ig?HRe+v5lWRwBf*(2V^6$jr~wmv&HMBPJKg<{W(K_(', b'Oy#cy2=lq2WWLVQ}z?l-$$M8QFlK~aH49R5z?L_9D#}*Pg>^>zl', b'5484ga!8aT)zGq>rYLGojw>Zp4;^gcsqj`Xhpvh1y^qy>Do#mJS', b'j~(sIT<Al1Tvf22UOF|h!yxK2$Ug`Kt>9Q9DUovPqi*+-!@#6R+', b'r*Ds2YWUE0Q)6l+G)j~j2YB>5}@W)kY!(E%@v7&mkab3yHeTf}w', b'EpOe2NY1PsT*TpTJcpTU;O-q5o(b__1uhrKDmtJ0l^DSdBW;k~P', b'a<Jr0>>==&vnktc!DB+THo(cwmr&t7fghy((M||4uefAc}_F3r9', b'>EkUN8VtcK7`abuUol_DZj;)?GwUflZzfy2zg60x*fCqfooo?I?', b'~5baGD%wUOsdyay;Yvu`$OUvUAkJ0N<G_3jk@boUV`FU|lP^!j6', b'9O%-)UQ6h}OOe1pI^8NELv_tLh_jLWytAs3g3fEYxBqtWAmd$rY', b'e<JsR`|3E<pLIz+_8qBGE603AIxaqXx$$tG5wO%W?P0Cq>wb)~7', b'O82DPi{nMIz;as6_DsIAV&l4&Y^*d^*&)fwNP~iCW(?!hWi;u+d', b'p`s?uQbYb1eEbYQ&`x2(6k5v|XbCVb3U`6H=xhdIAaz?4pz$Gio', b'|b9~Fcu;s!#SofRDlkI7G?4YZTiRcPQS1uPq-M;Vg<L0La%&Vp_', b'8C`YU4zVfgw@x9`Z91+sq`DaAH*i(*4^ab?L{FU%Pe=^Mbgu6-G', b'v1ut^&Zf(PRarW`p-5nas08ay>ap3})dZ;|NL_yYOxD3Fcd_(+I', b'sCTHwBTX_3aq;zTB!UpK@hz6a(+mqvBptP1=%KQcwz+HHNRT!N5', b't1{M~g@D2nh|326)ZPYguJoJ~=Adb@0h=_$9s7ku>8$MyZXmyvO', b'1(7*Ln45t4?GU>_RVwfw`T<@&myM%~kG;ooVIxa4jOcTu4dDOw;', b'pn^$se97<4b*t^~MXq6H6s^9%U#zLNj-`%SPk_I)#($*z^c1X+c', b'4wmX3eiZ}7I;7#$;`N`?qN_j!tX`FhMgZPYE#UP6rKo_<E*WuK%', b'r_*xQT(mPZQ|7d9#Aw|CUW?qY0U(WkyDe5E%RzeKeA)djJtFd()', b'pAXxC^KaC95)8iJlS&M#-KDsa1!)lM`~ae+c-8{}dkG6Mu388;f', b'eSDz`?s2Nk?YHf|gjz}0eIn}9rnv>Ui&&t=U2rYDQMnU<=$Npbf', b'wb9@eqXV!>pt@U?vOT33%Zg}pM7sM~ZImsStMIQuX*^Pmey3O^o', b'^?jAd(zF<w!B(-dbw_Pd?NhH@l0QFKwWNL!pW77LW4~;?Qhjrp=', b'1OvTRZ?G*(5^;q5>C-swh}l{Cw1=|y|7eoTYy2zvv~-m5$=82eN', b'ny_cW^32lP9cos!%D%*kAnc)(R7Hc1MU-(|~@tr__EP%Ku|Upz{', b'59Lpw!ScxUl*Y3dt+5>z)g9}krBkLzB^HKf!j;@H#V`}D7K%<_A', b'FTs9J@@K0WwKX#R<+T19#U$3*;nUZ2&N{(lE!GX&S5rHW=Ibo^h', b'r)|O@b*|Ajz{GKeVJ7MJ$m`Ym$D_Sek&B1X+{?K+1bhS>LFEJ8%', b't_C75W9Q_AD_!D0-)tq0w<cX;C6v&6gey{+!E7Y+C`p}|Md*AWx', b'|}Id)m{5#Y7#4BMHlXRkw$^4PvL;!1nxJ*U_rV3j7>loGMA~u)@', b';bx?71oRKHW9ftPWx*YB$cK7O?~$`Sx$J!HK?1+=+>&>QUbuo7j', b'Nv#q<nOZy_g63_R2m(DrW1hxIZ<@X43!Nfyt!lZ&RgNe||e1~<d', b'VxEcRmY(geX~B!<(pEq4KxjYAp|lJ|)OvI#g?ZSz3)&_WC;kIrz', b'RQk%9sLZqW=9FRruayPM1Nf$T-}~iBdLI{M!zk>^&y3)T2CCHGK', b'N>qSfjXms(%NMv}M&`EJ{WQ^mIE@0~bS!oM!TX*@eJ{bv(UxeqK', b'tV{sNqnmPwP@vuQQvs=v+TWLlV*eSkVJrU6$GHOU(D{VvTQ;_3$', b'Wb8`RQEpyGe6*no+b?E&dM7EjRTfSHUgh%^+REmoK-W4_daDjXa', b'y1irQT@?zgQL69NGrNDlv&6Mq&fxal)qwFzfp1vFmDb?DvL<SKd', b'WZ$gmZ#&{Wr&W`J8AmtgCF8;zc}IfqMD-#Acn(*{WDPf(t}bq&2', b'DI&yTqi%LiiKs$8a%ff6798j;hM#Ho_B0p|EzruNq4GCo^R;$YY', b'{knm}F@AB4(IQ9-kd>AK#2qtK*q1q+*%U67R;@ksEGZ>&#7wEZ+', b'&1iH(HeBZQprt;{R^G*28Aj|;BS+K=2U3%R|coV|Dx)Mb4QpT<i', b'9;vaRgw><4&=0qAZTg)&&QrZ)^znH*TOhg^VXS0po6&!B<RMvms', b'xjzRSkb2wRMYb<^dj0Az|jKT;Z-@MNNM8jF^O4-2#ReIfYTPtK-', b'IOg)EkRAObTGjuAliG)IRyxzSF}!2AsVlm+pXk3{;HktK*R3k#v', b'R|W28@7vgG@OXH4XSSsPqTHXh}#?(4d6#lb=G!PbW><`R__f|;W', b'^M;wMn(+?6Qe2Ty7eEhfSprkWFyWctO>RQOQdH8W+r+*AspV3eU', b'*5rySJgU~BR0g_ZSw`{L650g^d|4$Y5u6`=*ARUUTY7DPv0dvy4', b'g#jKM1`iU&t$T|6O`EwyP*)mKFP=4r`-I{VT7E%V_!;&quA~^31', b'!Df9NV2OY0?3xr2OET3K?8xpuEfBiUMK`lh{>&<-G#Fh%yZwULn', b'ZF4!>*F!e*JnO@u?oXbPrg&nb=K$TS`89MkuexjzB!RkBJa#8T3', b'y*B~VQRs+zRT#lGw)!{OsPzRLDmkAPuE9Hjs7}6wz!*{<(ry!K-', b'kQeZ-DGz;y-Nsug!$##&{`j;%D62;l93JFE&F-NiWY`j(+&=hOK', b'6lmpS@a+s7wQ1>y*}WXRm$i@YVsfnyj}SM6x|M!mXSrZTR`K*m!', b'%MiEF-#I5YxAX%I-bMu~x<S8p%8Br1h)5j2WRQC=k3Ea2L4=75j', b'|sTurvZ)6qtPFk^0O%Gi%RB~_r-|L=lvJlsjJAE*&6{(UFIE4qa', b'BV@lGrB`opDP~m`Etmkq*J&po^-IF{->9q2yCf1)A0U}gW%)u<Q', b'SjHAdfyMuuuA?~VQ1{_QQ|5|qE|a%>?1N5!{w|{>#2<$P1fA~De', b'TZ)4YlvdDc|r|(&@`;^$LZ*Ii%e4P9SM0%n`}?u7_!OC#26{)=E', b'VLV!#&L|8UbQ?9kLK!ZE40TOt9KbiuW08s4r`A8EjRw9q_WRzNe', b'|yI=<5+U_u4jn2DI;@6x?F%9{P~4{av&nNaM1-y$Tow-*a!K1Ji', b'K*8_Zy&5tWwJK!A3r5L751^#%S!TFE$J9jz0q$uXcoG4045;{JV', b'lg9tunGJ}DdhE<eOlviYeFvxOpEe;E^@I7C%L%CcFg*CBDbVMKi', b'@(qfbl&D&iaplv@#+q?`-=1%$;CiB1{lAo+&ur=hv3~!aTpS)h9', b'#XlX84EFkEp*x20JgC#?nHt3%zWH5OY_2ad1&pRW=)PxBcVX{lc', b'dx!eGKz6i9+-0KEI*-y9G{2Me)lsLzL244ijf#TNaX#~jy{-8a3', b'7dfH7?is<srm!lIPeW_?RdpUq%>6LH^*?ChJNlTlwzHY<vb$q?n', b'LbvE9yGj0!9YO^CRwC*hz9uQCt}3~?GHQDk!9x$%r}OPMgb~is1', b'>*!7?y4-BqlqmyZe{81kWfxll>|T#YHd-+V;$g1G|wgV`yfJZzG', b'ZdbU4x^<EjaN|q$9No-+mI4aQK*pHtGGKzB<rF&nPbhbCta{E0;', b'h~ok|8PW=F`vA2<d;mh{Yw*hU{<voYbcTiJ9|GbSi}>bxl!Z9a!', b'l3vc=(IcB5zH#$5<Gf}$g&mbDqQW1!noS54lItNx1UQC<}f@7}e', b'H6^tzs4dP@oIh#<^an2MjL{`5In&`ioB|$5&w9{ic@n=-TA*xK)', b'*H;losyqE1hoIOd30ZRf7_)ezt&d@73T~yb{+erfAc|Jh4v;MnV', b'LO_6$ue8DV%d%{KAO#j#-WQ-HMQTbVj-i6OEeK(=!zlM`#8-<a<', b'nU0cg4MTEALyu7M7hZLlAzsbW`cl16C0XRu>1q)07sZ_7+8{|S<', b'xAhK=s%)9IIfmDLQxmhFHE=XoJskArf1CVYhms!@8%{@5+c0Z1!', b'T?t8ufZ15Zf(nYs!mLv2<ohLbMM3LY@$vSmRcfZ!DX$V^E&@eru', b'uq;3uIPb7Yg8>;sgVAwGEG%_8x848u8?Quse1r_vIInZ1L`_0Zj', b'zbX5x_eOA|11h`vb5Aor`cf(&I>!OKG6DZcfw`#$5Q<h~>uFGMh', b'W?C8}%>dS&tqV#ly|6zF~FMBb(U<PgQ61QOgWvTY<2vrSfDVFqF', b'?UtGRdiP6>JHIS8ahLkOSQfsSV9oa@OQ83M@dfrTtF!H}c`NM<g', b'ThNch0C%)mt9#9G4~BRvp(^6!_*-x4lYk;~Q<VpuZ=t|zjhmf&*', b'oY#otl;IkGlZS<7q5oZ(~N=o1uokLlR>$_IYpo6<inPr4cU}y#c', b'iG&V(@XTcZG=t+ROnR-9}%K_(S-Yuve*Piq~<=pe<b~p2Sd$Jen', b'kA*jcXqDz06msRly4=u>%Ko1~i9?5G$aQlt(QzM%)TL)Eni*>ez', b'b@y)#)_O>*6T^CU<&$?e<>0#aSk^Fw0*>>~`x1Lag{MHp309pe_', b'P}p%X_*-QbgMq)7<@*f(R(si1O@w*;+qQ*U@hoiCJk#IJ6dV<N-', b'mFz4n^%K!f(q3+|4HFA!6)xAN}glqA^|-&LEd}B&%V}_Yg)-wo4', b'Vn1IN*0j2k{R|A(aDTkRHYGIrMaPFbM6|6=!NTZhmN?b31S=$Mv', b'ydV~$~{2I1A^ZF8kZ3Ka)<7!qumGW)V*M)PPugC_CRh+Yqpr3$7', b'x7J?<~5{Cm-BHH*VQ>Lj`ab{tG1OH<9kSr=`kgeUZYQ~cCM#H6A', b'@_0<tPqzbMufTDnA~-h~6Ht?q{Ns<`LkQfotUMuCYjdG$J3!#N(', b'58u}O}5k=MmIR-OFWVzYVKZ0bpl-*br2eELMUH5s-5jry<ma8uF', b'TD`f~!RaRe`^VI{|vSI{kIFJ#fsz96OX$jvc=(ZPvhSqM|~f?^?', b'4^t;l*cKf@l<SjIk%REj(>HoR7dSGfs9pp0S0gZ%dHVWW$hFj7+', b'_U%&WY;8ZrZ!0>{URm<>$1I<acS+yr79A~b)cscWBF0IBR1>on)', b'MBtjDaa!#D`JcR-jhV+?Sa_DKD=a{c8-q%-*XfM-^BsR57xX0TM', b'c`;jy75;nwm(n|Df0?bt=WAeB5fzlQkPf=Us_V%E0kSf=3>e3m}', b'UVd8HDbbuhE1>ujS{Lk$not{!B31^AxXC3+szIC}o`ky!C*t@S|', b'p(tk`mN1X<^IJqyoDFlJJ;jD9DH50<0_O<)KkUTtMvhbvP7R?cx', b'3rA->Sa7+~0UXCWQ-2XhM)EiEP7t?FxvTO(Uc={nfz%|lms=vgv', b'4nUX&{Q1OlW|i%rqx>fZqTWUO!ZS2B1fd~vD-&(3mx49PIgo;Bs', b'TFHLu(*74W&yh;F|jUU{F25tW4O$=5s*sH{7Mx9b5mD<9bw)r$e', b'26FS*1WlTTU$+=jLo>jGRWtFKli(Q(+R2M*V2KNk6#<I@Ez#fIX', b'k}q|w#}PaE>;^d=g%&0Yehb78xucZDF=pEX@L?t6Q0v@83WD-6B', b'eu-m6$LV+i)&J}tceM4V3$91h=byY0lyd~HzY!jp-;ux+ghoCID', b'vf4#J5cZWkXwVh|)iqpgtsk0-2UKDnyZ!IR1h_z+-R0OcBD`<Wt', b'*D7S{(oJ#Kh#0l3(0{?Dj-Z>a9Q;``c~w7e&j<?*tKUnbLw&)j<', b'dM6PqY>dLn*I}xX}OG8cRG>)qD|RgY{YSAlzDBl5J0snCaPI{dl', b'i2I(KqC+loqEor6lIWVga}Q~UyeKeDvtRXuoCuxojlLCt7WsVls', b'V9)y`{8*E&ZK8D1*AztZHgTHCgNotaC(uWoEZ(2PptIkKvR?gmQ', b'O$qKpOE9akTkXqK2I`sZY^D`--Ey!U8^`P;MwMO5KUU2c%9AUO;', b'anPb-MAUr4SizMA+f;n5s+S)yDcQ0HBuG9Ug=y)O_T|{;Vw4G0>', b'+|&jZ$)^V8jHAwyURcqMH1Y)6}O$8Y95pAyBLfhCb<yONE<qWeF', b'nwaR-{s2bB3&5*UWN_vk>p4P)=T3Wx*7gYk|3qO4hd1IuB-eV+5', b'>G6DO13!#FW#)EXN?GN+5rlE#^Tj_2=K~K+;6@f9fO%;1G0~mjC', b'z=-oj#6LcxXl`bek>%runzxrtoerkBsmEG*hy@Ah#?rV+8%3sKD', b'c(&|%U32i`hxhk=GLrc_3RfpS#;93vmg`riKcwg)4>8q<Pp5EmF', b'0*HnQU!Vj8!Uj;88<y<K4l~_$k__R{Sntnskx}$*=-AbMlIyFTi', b'*A0lKOYQ}PVNm`JEIQ#C&`a$-yg{_$-_qhgAE>5^?lz&Q7hTHAG', b'DU}OCflAr#Nb6%d0?f&njyoLh^s8JF|1u&@`!{7=&vH}&Pm`fl%', b'XC{p-OlmUI!`Zao@vYjwo%eO>V%$^l>+a+T73J$$e2mVv_qKHex', b'V<mReSb*F5&*XqadZDCupkm{IB+&FgJ-%V@LX^pqfEwZ{5~BcUA', b'6?8wONuG(V&YkI?ibTnzFSY*C|x<FZ+g(@>V@EUTAuN#59wy0C-', b'6#n{8LO&5X&c9CbgELl||A1V%xr4nHHIc7Kb_s#~Z_huQ~QNC@x', b')i4#%X4+S#t^Z;arV{VZ$17`tobPwZ}+MS=by&n;TW~1OOyiz*G', b'dYeURuV7-GAax;-(_`>Cl>vE*fPFbf30~ajqGN{loUw8Ps$mY6<', b'$~>Sk00;YfgCaLpL!fGuCHKMI0+PU0^_n<4uN0YQ*~kq_Gz=db8', b'95%qfG@$Bs~rgDnVA<XuLFLW_YCOz`r0)*4d#Ol?iiXQ{tnQe0>', b'O06BON}AhY417PR!K8pdM`f<WT@=UENn74IKoYS&K-!zlNrjq=v', b'xxS_UyN@(6niF3JaVk4xk$1If8npzX$W4@bC9JeS5$GR4^753B)', b'hBtY}z7<Gfa<z8}#?D!cTb^z{^%Jy3OVXICpuqBppdFxHYPG04y', b'LowdfIJ0fVU;5~doWjZW_ak+U7HO`Qnl0fcP-Yv4B2GT>b)p53n', b'y~fZFjlw>RL+2l9j|a2q1mymBL1E?SXgrYw3g*KHFl3LFmeP=he', b'G$9&AhWd;dLnCW!!Adgzr1ZoZR!($4Dq#ZlRU*L<P03I1yZtP}Y', b'**v}zN_AE7D4ePKyf%#K{D|6m-=#VrYqItcZIix>LWAz0jxwWnH', b'#ZE|)Qtq&ZA70DID7jkMQvhqD5`jFmGF&%^UkSld;Xab$QIp}Dz', b'*y`)*)H{zM#T@}0upg$YPwisrfrk|9IDCUCab|)(R!cMx?z)sy@', b')?IB39OI^su<ucv_v(3-7t`fGrmXd&fr6r%x`@W-dRe+8e%gOG@', b'%akv@qvOgmMPtDpmBb^R4PaQsBKj^JdRDb*;;<^uRLWsF>mPV%9', b'2U#B;%uIU-Ch1VYp(|jCO38>spR#_yqdNPL8!cT?|6qU$|h8dO{', b'0KQ=J8CVx1J&&zb*lNoUtXoSHV_~`5wo&Nda~l;35*x;movZ%)G', b'i@pbVOfE1#v3xfg``7ARbkfPm1@MmIx@up0<6YP2PjSAaR}YEbF', b'bO1#Sme1X+#4F_YXSf8mH!2{oE5<N%ju$0pb<Fb_YsFUzC7eeg8', b'{p1O^-v4UtCel5*7!D!=2AZB5<?TgT>cdM9moKrRxR&5d2{Z$E0', b'!3%WgF#%+(r5M4o?#1NeNUQ72mi}@KkDY<1*kj}*6@z@8Yy^bgx', b'T^|CUGLd|4EOK)ofM^W**9nke?IJiGId=siBvSD~QHjhv(s%vyX', b'UpEwt)e+5s)&C$;IP|U%0Tk*M7WSz02OS3>@Tc>!O3`0*8sEmK>', b'dt-{X{+j)s6RqoSEW%)G{lgrRThYsx%8W86tJF)c#ON1pyb;#V0', b'I78X!FmnSDsK1^A$S)Td%>3eCi9NSSaKpJRbdB$}C>25L>>or?j', b'8{(6U7%H4J{gB-6qkvoSl1yw}!>2d>rXpx{yVqSDNcwsqPZE29#', b'S7U}tHhdI=;e19{3Q&-u#h|?osEpGuJlH?85z0VIP_~X5AALR*+', b'vg$@M7Da_HG81t-grSSMW(^uCr@e9`q0#r{g{~M#4+N|yKSn8tJ', b'EV$qmIs0zI*fnjD>M_&CsbHeq({|8h3T+e^x{?)`kq3bU(1&OKb', b'#Y!i(q!I412?%N!+=EdL4?(5m#I%AntIdb`%_rqv(!@#IGQf_<5', b'X?C_23HU(B?SlgLahe~~Aw=Ti_3eCXu<j#R;B0LoxW!x9g8#!HB', b'xEEU=(H3@;&2KmyqA~`l1VRRa;I_rI8NB_=M^q3vxQzR;g)1_AB', b'S>2AJzQ{nvaC1Yoa8|0!~QlC*wTpY)c7dFhvov*btd+pTDF|hck', b'e{9?MkLOP*$A57+jFt5sEs27o#ueQP#yuKRQt)XwY5HA_|tSD!h', b'P%Qi8Wp9K}1EH;xSnm}DH}zwT_!PVnCdfZ+F+U6*<sz7KVy1AvR', b'yisAqgiq&!oda$Rdi$J{_%-sSGW_7U3r5_g-Loab{`NL&X#Lv>M', b'LouKSiBRjTcSysdbXE=HoV9=o8SU}9)mmN~rczOLQ&F%-dg_w|D', b'5mJg;Ky_$(ah3FbiJtG3_$!O1O3$pf*|b|6GiF2$%je+HkgKrC5', b'2uQGDciUOHxv&IG83s={&DR&qS;YQp1W>Yp>>ZxY9YV8$H-_!RG', b'{BVnCW<oF8b05KFaAw$E_Pxu4h)NcitBuvwz3V4H*(%NF}ds+_H', b'b(flc}DlI0rg%a9@KcN>P+hD+9WswEi&P#aTul4K#s-?N^Ws}Np', b'hDEErfPkLzSw-9H`vkI+l84DAj<h;?Xx~SNi1`Si{;|u!hOtgZ=', b'd=~2T7e1mHOQ%EHnE9RO%-ZV83$j<n!;=-(=@V|)lpiUz<i2@6q', b'~a^U|y4sgz9*)sikICQJP}Jj;Yx>c4|d?0ew_mh>pJEZ54wgjzo', b'd=)PE;L5NdfI`61@O2xF4u6SBS|)A`lF7yh=C5YL6tSm6@9cpL3', b'IcK}T_^208^m7d_*&fAexdAx9OIyQcN8T#g%L6e1YVuG;$pP*p2', b'k=Tx)4H!r7tJMH}EjD|~UcLpXMJAN<7693kgJTL!oHNkAh$Q7^o', b'7pX{YL8uaDSa+d9%Nl$$qVR}!@j`6YQf&o|5IBmK=F9e=FU7tjD', b'k)6T+l|Ph{EI)ieamK3`Y?iFTvQ0Jmcy0z`ZeFi-ys0t^^-<Oi+', b'<rzQodZ0`yIjKLkDL2*Wy6%U)+czn)EviuU+94B*MrzpSfZy&^X', b'DCrN$t0G01OHFDgXoZ+l<6s7H1Ue@Q2gaDoya4bOuLulz_+dV`4', b'poQ|(N~mMT03s`p23W+{>2MQuypS)|3tTjyQl@{IIpLmq@mjOpe', b'h+aj)pI-{0lUXbZ)ycFlN@ABde`jb_h{ol-W0hgg6&^Bs4_4L@u', b'vr~wn&BJ56(5PSxT1mxzsa@j#tG5Kdg$lOXLM$BH{<S{Vpg)_UR', b'E@cpB(jO8YV`Qh+-o9{{A`^Z+QwvD0Gc1G`1^TctZbX|e&0sKXi', b'p)2OeF3us)X7C5TSxW3sIDBKQfAVW&SmD=~QYMX@8NK(qst0(2j', b'qOg+Xxr}B+BQ(K{$Q9ZL)NM1=s>B^Iir8Djx({0Z>U{mX>zlBBg', b'DjQ@<hqvm7LdqHC4SUR4KmD0R3eKc?jsGtI0B^Q*RQr8Aw50XOc', b'&9I_T~7L#7{DslrglSw{RBDs@*5B!NR;e2iWsQJ59wmi?PeoXx6', b'w-0iojB@IfFF8X<&x9$pwf{XgD*+%o&$)~P+zVHzcr{N7d(r*8L', b'+?GtWR58!~=#l`d}GkJvhsih{7^}9&@*5n7@qKqY|jRIQ8xGoY2', b'U%CPFE*K*ah*jJDAK#=b<GA3tnD*pMQU<?sShF+kEQ7eE$Se1FP', b'i?~3lN7Z$Q`}{BGFRfr97S&+IYDEOjtvK*Nlv{Zq|v_Iy_6(_2@', b'Bf+Fa?Oh2Zk2iZoCWOPQyOcrnhJpCBR-~o^WHO09gCYZ}NOOG}b', b'HLzm*n$BhJGpxCLRSnf=>D8Cq#paIS?eM!RKQmB6-mc}B{V8oPT', b'Az1PKm&T(j&1MdzN1$btfaiYlP!xGDx#@$u{O}z3<RD%3!QZQpx', b'eLM1@;+oPlN6^yK$hF9AicLE|TmRoX=+7smg$!E;znB(@BL)ovl', b'51m9>DhruXd68x*1wX_ly@8sgRFZ)Lov@&ee_n?oIk?EKS9z*19', b'7G5@o>6!=%zCYjKFriK+*iu(@PIFPW-m7Shf@1?X8VjyreItA*k', b'_gt+iHH{ET41K>J>3XrEzUZ&hYRQXc~V6l}ssU-cSsd@o;Q9+@q', b'j!Ti<akLqRi7GRwGZWW5q+CUmfV-nm^fT`G!s<4{@s9nHY#!bq#', b'yIRcI%2J!1Yhjh$OW@*(1%uOY>w$NQ%kL)`BG~6?SD2)By;I$Af', b'1qV4{u%8ml&dCz6tkJKnfrWy`j^4Y!r*TSxn$GG7_>&`d}&KgkT', b'4<ef2QnjYEDcnwaJ%CTE-*qx<8}+Kh&N~Cw3&P!79tGP`#4A<)&', b'h@2~HDDL-H0J$V2tY|LAqpr5@3}W-eO3mqOm7^@R~KGQqz&E{@!', b'HTK5zjvBpGC7n5^%*2iA-{e(=vo{{_p;=ls~@EE_<FA?i5d_|yO', b'f-<_rejrA{!o5RYPQ;)<nwt6e=+o$^Iu9(slD|BqY6*q?B1zTmW', b'3x2m7Y#E%eh&gw>cH|Mc%|qS#(Q>+=$=k?fWYL&z>B6_L_oh3z2', b'VVvVT?>ZuE)K6N@RXBL5PZcG*kv!@WsEM-MwqFaV9YYUYg%Olg%', b'sE1q8z&M3agWx{`ci5S`UsSr?;0I?%{V09AA#DsQ;4Ng}8H<@2f', b'19o3*o)=HtkpuSj^+JswJ^n0{#d>uy^tAVH}IJauK>ji!UF3gg9', b'(xqx>U%vUCWLm!QDfzYBF0dP=47j`N`zHNk0sbHVUVZXUgK%$Bu', b'Y^vlNt+eYXBF^-3l*!LCX+BAt{k0FHMkOzOU65S<x2;GJn&;0(C', b'Aj5%YKgHxei$6;y*Zm>=KQM=54JfoFm8aA^PMfCgs0}pi+3=aJ^', b'H7NjH~on>d4@#arE<ME)6Qrn@o;O>sdr#($l2IK{9YJrdI{rum?', b'9T%a8jw>&=#{&z+ND3aoag~xg@tSC@%11O_o^}j;X97gMm0T3Qo', b'L?#rs8~DUVps(SIP=o7$<)P5N^>q482nz~Kt7nA%o$*meC=cSmJ', b'3whFrm3ogl|+kQn=-V{*Qw5emH59!!IsQo2}Cdm9Y;qyr|`-mm7', b'>RW{bsJ0>E69s%ylOn=5WZ7TUSQ8zjoPQXPcb&so_SD#{$xWvu;', b'tjD050c{>b>v#6q?;Z{|ma6l?B({FF2XC~mIz4Pr}t_Q4IJGH}y', b'!ROIDw<DMZYNMJ0#F_nQI87mC>dtaAO{}`^KuTR#E?Vyj=<@d5l', b'i;F-~BJ;?J7Q{&WY7z_8TV_#Le{PI}8@l)w&^_}=u!d+Dtf~3iH', b'@lM~pV9w1XM_UT8Sy)7xLc-WecwKYUF}(T$1DY6uo1+euNMMVv%', b'NQG4Y|Foc@oPu#wzVgzc^UGNap66wZJAJe}V<d7}k2kJZ#8e;!P', b'bmZKa*2{Es=FLfc@CG0Ij@^00I_2t_gd%Y%JM?bC&7!VlC$4C!}', b'8sj&x#kiCew8ojUDl0PPU2RxwVJHHJ%p!WFREw4WT0|%XKw&lbb', b'm4TUAN?GoJ6?U!~qM;J1i6ge4S`0+w22K|L=duP7Xc55>I01ziH', b'z&T$Z^umqE*x*`0Jt<F3c|*ddO6gsXCFKd>O?e5dTW<8JKxneM=', b'y|9u)b{bwYY#&Yl!eP39<45RS4rzS!Oml+Dn<E@YnT_idU+}^7(', b'dN%stFMVunJyMVeNbv9Lc=D(*0y>Y7`DN#}+ZOoG2C=n{Jx)DU*', b'B!~y=LpYFy`k=S7~U5$*qw6!~Hl_F;`v2nP-p!c=XaJqWD>^wr_', b'E~-g-!;Wa>-vC*2iHqSV4n1e6tg5xG!#<g=7X10Q$}48H7?yoNm', b'()Kk2DA@Pi??Sxc+Jtk$5h4gJzI`io>Oa{Rd>yrM4+1FJAoq;Bu', b'6MTera|!dC6<$Ehz47I!^e>X8qQ>G9c9CdAyfozbPJiwz&6*DR;', b'<KDHnZWZ8wmp*1c&^{yWGEM>c&wm`qRGt+~64eSEr`r#FOcRAfj', b'11Uw7SJw3Dap9nL8GWCs(q(uOkf&WXEm21erI%iB@Puo}hO{(KP', b'F_NefD?*U+MQ@2Kbv5HW)=FD`LA~wSs~Apx0n&dcv~)^J?EU0aS', b'm9HIRK@CSwmIeys6o1C@_;n1F71es&B_eCIgW;U8Hqx6xf+ysRK', b'pAo3W+MI3cy77R)<DQGnNi<1TW#^{uN`K!ruN8aqJ*rr|bn~5%b', b'udv~gc{t|9ML2j`2K5`#*UDIBUy=BC>J{SI}wM%74(m49VUN@k=', b'?=DlgwhvP=Q9o{Na^VGHX8FSR(WhuMaXiHn!V>U;Kv{NPjwZo2j', b'O;d=gGum2WI@0)@|7AN-xR8IGMiqwLR*t)oAnRttPDfJd_{um=2', b'l%bv1in7W$HF&~QPl0;Qmp2c<JS-4;Iqv|Mx5E1yMvHR%0R+~)Y', b'=nBIRzj{=cKAx@S7qi;J5S~I<)e`F=_tW$$1~SwgroTeK5CIlg_', b'Pqp|MPq<8X~-oovTPi%Py8r0;_h0)BtJNa0Mox}kz@oe|E6P_Hv', b'LJ|{@r77F>?!{)B-^glQrGMbeI;>#LD&?`Sp+mN|Kg=*L5*bRFD', b'qmrzs0FsP6;zlx=FqmPXIh6UdjG>oy7^aD^okQL2$R;RE@9!9nt', b'_?F!0A9zSt!OnU8b2ehE09#0B+dmJP?CRtUI)&#0iT6eveH@H!C', b'C%ku(PnDcObDS{JpJax5UoW9Ri5@;HKXsa%qo#aUl5XEGDbXJ@^', b'Ms(|reIP&F;L-f!nS<c3;d1G=paM)nBlJG;xww_}V~{?l*2nU4R', b'&ZOihyew&dKv1V66%#sB1E|0zJ#a#*Q2cEYM${v@wP+n!*%;1<%', b'_~xD1!+V5BW-sfOK)n0z?1H?jQ7ZmcrW3FXy4c?K2!q)bX}nCt5', b'*$e&laxqw7LXwsJ2{ewcCjN#yG?(r;^^cR6j?jJ++(i>;)D4(Pz', b'C|6exMa@Xv#5Uyes;VHPG9&yxUMg{cCq7pOPPs5>urgN@0x`HX4', b'Y)J)Y|b%bkvD=W#98dY0928<B*!0=Bv_G}s)!Li@jCi&@}|jp4i', b'%4xP&4pJ;;pM89Wuln}|M*RUyFUbct2v6_!0MDM)-T+1S6SkAZ<', b'h1`4E!UIiB&P2$CFQ*32<us?_J^HV98v-=*7&=TGf_IwE4rk$Qv', b'GO3NW*s>SJD4=eqBG73bIoy|qCcQw?`}2*0!oK~ZxU@)Q)JTY=q', b'xY8e#XC;G?F$oDyFA`srs@{1P9iM3g(poCc88uW2fah8!nH05|0', b'AX9n3?0CFYwwGs8Yactz#<&)NQV!{AI}Ari77BOFkU8Qp{Ju)e;', b'ZD7s&dM9wR5m{#BVz{l<Ht(69kCaL4Wt_jH>H$O!w49<t|Ttoo`', b'Btadvr(2<-G{H9lD{@YInFD`CMAdN7=~7ytcxtOjueY^yJjCVUM', b'yx*ac`E>iArl1zA`jY#=(j_K$<674+$-e2<1WrB?Edpj4e^RrO6', b'@qejw=A-lV!a7tqxKLNYj!8?2_I~rJ#t$AJ}VDk}0Lx&G~9jyDA', b'igTE9gQ^@<+FAPJoLjIrH;EhHf=*@jm(N6J8YRHsDGsam6fbTwj', b'|k{mGJa_SuRh^43xbx52338nt14`R{K4r(&##-bx~ZbObdSfI?I', b'C3;G2m+1&ByAoWQMS$r#ZvftkxJ@M;01q4i9jVS~z7MV!n{v6wl', b'vkm?pCGw}8vvX6*TJx78eT4}4>`VkDttvnj@UT(?`m?({!xe^l}', b'FNvL&M)9l=PCWB`}(LWv|()&^FRNjd1QDpw1SEw5o8%)iHK6#<K', b'iV`%PWl>K-FyAzH`<Yt?FDs~+5+k)m;jMv%A~S(efs%@92F{jK!', b'scI0(FRx|f=cH_&^AGpD=&aTt1yd<HcmqAN^Q9||mze7EMvNbQ_', b'g{j?wE9?Eg3Z`mMFG2GcY8P>^rZE4dU%R}0-B;EP%^~-n8_zhR!', b'^GrDV;*B~bOU<<#ejA-4aPH;M!M)tXub1UrolX;Vhdy7{=I%~K=', b'4BEkeBw#ryx|XkGuykZ8~zcq4zzWUhYI2Q<xkK&Bs5QVN72Ij-i', b'v_hp0~=1=j5&HAsf-1)O;qe`VrFfzRLIz=J}LYQI50^mB%}J?-5', b')uV*F}rRFF+e<KbuSfqRV%KNal4ARvFeZ)QeeKaPiq~T8LGx(dU', b'm1QHsa-V0u*uVAWHp-Mjo3<3f!dsEdnXVk3I|Q5hOyy)OJ^DppR', b'c!h9OR*<g*Ki_zNS6P~XolSa0ljl!l6;)%rD`RUF|AshBh3zTtb', b'vmkg6-`Lppu1Ra};;Gj#Zc+ZUvMai&OZmyb7q--IF0I{p7zgB!0', b'S}<@$O~LC;2cls7NW#n}nL9_s>|!v+IMLtm}}cA%Yq>VnS2V`h@', b'EU-NX|J|)*LUi3ZyOJ8T?*V%?a+T6T#aM!T4uo!N$f@gLue$W8v', b'bmd!1Zq%*Nj2+Fp;4fBE%J4_Vll^dUC|P>G-wB&6iV)j9<2IfuR', b'2XcsEdyCn)9k@^9hEFIXh;>0QF&O@^5X7vYJBeGqWLur_!DoAZ_', b'-tg$*O-?ja%}KgVpf(#Q=dnAK(?etgtAQqe)wCTkV>$Mqqm?>P0', b'8=S?Jdr4R?Mf#ca9e1Oq%#bp3@6*66Sy^@G9f!YYP2o_g7})X6U', b'sgmD9xIV9q392zY$eshk$qC822zW>7#hn;?^B{<`+Z3R*x8zsXy', b'87htXX7v84e`1FRPtlA)D6OP7iJHBtq;>k0H%F&{K6j~RgQcqJO', b'`1?^1PzXWz&%P4J!l}cG`T%VZVB)2QZ*H8&qD7P1_|L@bhjR&F<', b'7Kh3aL4q<O^Y-cEclyYAc*^jjJMF^^bC76h2RdvsF0<xOV>P0X-', b'+USM>ib#vP2pb!nhdKC|iav4?lYP%cFk$W|PU0t0d6u?q+_wv_H', b'8WMR`fk%J$k4JK+|ct<MTs{|5pUOTh&@Xkp}5WFLCpmclZ%1=h^', b'&u_KG8;zfMu=LC@yE)<QLfi7kZtN|ju6^#s!D5;Zr3@rdn5{k#E', b'yCS*4+nMGm2#9$cU!-zj{l`(av(H!>C?A+PLjkqWw5lOZpy)zI@', b'F)7FhNkao%R2QD!TdE9s5#(ZE`?h5}u{rR_*z>p-=406=&s=r0h', b'JC7GHEqdiJb+kOA#R?9XY<q~M=!p*P5(>D;ah-NNF@^uB4S4dcu', b'63<o)_7pnq(ZV)`3N;ACAZXkVBo~f>}vW}ng5c?(*>PNn`Sx?`P', b'{7O9EkX>tX9H{6t#c67}_X7e>Nch!9n#?v&l^Cm<v;fv5H1rj;L', b'|Y*#sgjk*%ujA#qk!RcTr|)LuN7^byN-RD-e_JDKFs;@IaG)0IV', b'AO0rtLBUoQ_4v>rNgZB~JJSHa^f&UBBst`u$o-K*7ha4$A6mgCq', b'aMAZIbL#BPnF3&FBGLBzWL9eR2F_Dtq!k`L30daf}$0!>0Js&%;', b'X<C3|{BaUd`T^vAYDuGD5wh3UOko-lmA%_7rI=f|YF(x&G_v<Mc', b'^uZBY%9>p_l69{JScK=nsEw4zQ{tiDI5pCJTEnGYI}pEsV%*_)F', b'y74b9!Y^L{l1ULu`D@Ja06{I_DI<sj<8i;Dv+@wn{8<mvoSgTv8', b'{a#UZIi-Vtg@mntj2zR<VKGyp_7$N;^@A*?e~0{C<31H-IX*i3$', b'EMhkgA)OuFMmNq-*T=Ihu5@?wRvv>;BJisoG40RF2cL{NRBYBf6', b'v87XS14gC5_X@|4Ds`qq1=@3@2*~Y+ZN*8}f*bUbx{61`s<f|V5', b'IY_K&*x3yI<Q?C;V5%v%8mL{gXCgzlM1!4e_BI=ds8hjjy_JL?%', b'4Xtr@(t@tZC*vrKm$`pdah@;z;T?R+oY7eki@o%u}Eg=D+E4auk', b'@~?X=@?a0K&3pSUo=vM9ealJ&zgnM*E#=+;XhP9nv+@JJ1wpz#5', b'gP$N&+)A@uRumJ&5}Yn5^9+x1l(YOOaG(?E2BGS2&EVJE}lNva!', b'x>!U3*zV+EcF!^*)1)XikAZ(t%!_t*3;(}t5hnifc0*?Ac-D&<D', b'mPb73(l?BvyWXqKFN0lH%hdX;Zwd-W$|2GHP^t{2<q)J`$$3L)B', b'=HE7P42^iAuZUroQl4xX==9nz?P+ztIb(=;#fT<qC|zpZE`fWhG', b'7KuVu<jj=KXv{=0x2|M#vOPYWD)Y3$tSt-h?jHckXf0T!ywOSs2', b'C`>Lzu8iXdUNAygy~J(2ToDp|S7|JYL~K~gUPE8RJgdr(Ww!U8R', b'v{{NFIoVwy)i{&UOS^tYNYV9s03KH1Y&CltbZAcI)lwdkkI~y2$', b'l#iMMoqMpS_?_j353<tNROGH^ElV6zuEM4>AH;(tzAZg_*ui33g', b'x7^2KCrY!;q7gRq6bdV1?B>F6868o#q;EH@Mg`XIy0>NKHr)?IK', b'%pPco~h^{kEqO(ZX7-543=|`@Tv<xufpHfha@9>T$5En3CW_QOy', b'tSW&16~y<AqzA^(WMyhWL5N>x0GkqBsB;Go~JG?TwgMaQ~*&jQ>', b'bX8O`*Q}@3OqDlL+_ss)k&`=%iCHK*F-`q7u)FBH!`RuXNl)E`U', b'z`C7+OQVrcDom!(c!qa^TC)q(RQw9C;zAdNSBQhE_d?3f#wUtGd', b';DYI%nrs6h<n4jm9+A|7OHX$8M}c2hAQP6Gh5-bpg?DT4-pnaxI', b'$$fzWQcf?6-}DB$5K+wRsQoziMJG;VNh$-}q)Jny2h;1AqGQy5(', b'wf3pNJj%T<O!leBTX$r0==nc&Qm6Vx7c7Z|?&wYG6DZ{fr2Qi9&', b'0BR3d?!8OfWGO3l`6hHy4yxQQYyq?&D!M;DUGd=x0^GfD{FHnot', b'CQ|@eVLxiJzh3qG8UuZX#iAt)yK*)oRbJ9_N>|otBO?sHgl>%(M', b'it}LmmI$6f+xQdf4nbMfdoI(17LKrOpz+6l@Nw{gxIkBdeK~glA', b'_Bq2Y}r|PH2?n<!}PkN`P2v(4&+6Iz7*(yj$>``6RcMd17-Y*q4', b'((MG)cI^MD`^srCq1Qq9}jw@eFR11E8^h&d)=IM+x$mwi!>n`uu', b'<2D_buvz!R5&b&-8^QBaA!RrZg5yR~+xNUMaWR`Ll7fH{?Qq)+!', b'(&d%;zwO#pQww~|bkM=NC`2f}N)G`6YE&yiXc92FJ~u)rAJW}Sq', b'+GoEB4V`vF2m0n|HxOULFBU%uu*RVtEOfQ9W^)s?&~;jSj#zU<~', b'kCXg|E)N`8bEO@Bu(ZsxMncmi?B#-Qv9TqQ?wX2Nly`AK1Y?H!R', b'3gx={@hiO+1=$bO8jf5Mp!^Z$9NsD%U9bhjWClD9HFplfyz#Per', b')Ld;+g_BZIo=?CymoHl6O(Ik@b`}^v-p&ZT7jGY78wB|`av~}xv', b'2NJJ;i>hh*RpVa`_o2+aZr=a{>4aaL|Mu?!s->0&;J6ew#yUR#$', b'vC5K@SP=o$!tc%CV>ku?Iy_1)0s|~H6kkVRDS0@lXuz1E*&qh<8', b'pR}ZFT(%t@|+iz~rfZ5=)6~yG{cl^0`jlyiRS1NX8AQu5QC1;dy', b'#S3^@&w&F-J9SCBZqVga@t<ejDb&_jM%af)xJs$j3tUj)A+JeHE', b'6Oy<kdWK7U%K}^X17{yLkXn_eei-%okfppK-&a>~Wx^e=q&{Y2$', b'prHZQXX7x1Z#_87O4r9g-QDdODNXqj<M!bwa)OF^h`u^n@ggFS5', b'ox^__vHJc2@DdbyYx;P7y|q9>bqPg17EWcgB|kluQ-{d4FQzut>', b'M&=>0fa;K0WeD1ohH>lf(KU)^)(${k;MRs1m8hwHG-38+DE6ic%', b'1|FzB+?5yJcRT%ril^@TrJ>#*^A06OmK){C6HHZ%pRfFu{4WTse', b'P!9;k$qcS>C?7G5_?}h+R@`z!}s&4VS^~56gb<%^FQ#R1n?6AJj', b'PHt~yvzV?SR`t~~d}%l@=O+uK3#EU!6+({D{8{1`m_OXYxQS>+G', b's%!L7wVqvoQ!`*wJoIWJf95hxcw}->rraIU;3TbvCR<r7hJPig-', b'pvdlnwm-@cy7{r^7+5)nUShjUod~=_`VtD!gC4J^KBIf`dkU+`O', b';JxviR4Zq^o4WU#WXM!hsQRaJu&(alJ~&848h5i;0b^yUg3W5kS', b'gkmN>Uj@bh>1F7?uL?tS^`1c>S5rB!Hr@{GoZoe4h_Ncvbo@uE;', b'DYW-2(r*drh8g)<H*f=8Acm#gccZ#(Czu|G|Klg(W<?<o{;3DI&', b'u8+-!vZ!oo)GdLzC+WlT1TeGHl|sjBPvj%=nM<<?a~X!bzP53_a', b'%zyzlTEuyl9^wwyr-aNSviZk}JfBU}zGHsPDZkMI=U;5h%izmcY', b'k8_G<*rCD8mV9o2@Oy3YNmUE?__qFVEkp|G|~Hbko*QMTka->FZ', b'Lfh|)%K(n^E)N{?P3X)1*ECGk(S&kLItt6D-<1&?R@9l5d5BHWm', b'6p(lzu;wA-&2=Q5kCuj<*;gS_Mmy3?;C#_rx&6=^9|8*u0;2$$>', b'ztH6a~k)2U&M#i=za;+*n#BODWfxlJG?obL;Ie5KD)Vsa8th*e@', b'ed8Dr30~Pn-*SRO|#qhskY{L(nc`n3b41eU(XWW|6T~=hF2Wu-~', b'p^&LA6MnmbG~U}w^;1@Z;{VLxTBOBLQtTUc2x>cRAy90xPd-KRx', b'(KZ>zN4g$cQi&~W>XHPouDZKzf=V|%k88N=Ek_D8xMzdFx6jLKW', b'Z_THLnH+xWO|`VxANONfKcrgkS6r9X>`NKbzu8+00+I9h6kAFg)', b'<q{`=MzcDnnQ7NtOShdW*=fFBUZiE-Gb31*pJ}2v7rz*SbbT{`|', b'JgM!>1$4)}vT`sc0DYkdZ8&Koy!3#YCw^b&CoLYPv^;2G>I%7~a', b'e<?<`+3u^Q)R8C2T2x-$NAd-AH`tq6K?Qi14KMk6czY&Aay&UC<', b'7=qtar?muEJ#D%bRDx!5-kC4f7tYxZ=roILfyu9l;C&0^nN*ShB', b'K-sIp7bV@&X+!x_NT<IPEimyp?=gIsC!4K7YL*bF6F~5*&s2fgt', b'GgL4F%7osJqvSILDs!!rJ5fMIn&Rs&^Vg4uD}5^{PW2~mz7ffu1', b'|}HcTTleen+QG#?Xnc4kysevrdY#{F|D^1toa?zX%Xo*MSKv9OI', b'HzzQTZM!Fu}CO|Jp$w=|Fc&-2I)T}Qr+x7(r8VlmhBfJAr;nieC', b'R!>(S!#6beep3}<DF5+CuJtjp!@DYxHu-y$W4amPqU3V06j)<Sh', b')C{g2qntqm!B(H~v1C+bVZpMm9w48tCuU>)&yOFVibJ43++plU!', b'+Ve$G!~aNgIY<(QquA&+3UD1np(6at}Ayu70GNNtShIAwMxkUd{', b'1V$d$F?tUv~IvvCUA(A|KRKjMZtwPOW{l(ETQ+)@H06R&Tf&nS2', b'dFE!yTjX#9FqTTtxNFjo}HynzDEoT?0%Qg+(2NJ2|{_+LcbT>eu', b'U6(!-Wv&Q4XPFAJ;Sx^49vx?p>dAPpVs-WtWkm`3E93XKTqB-gc', b'NfW;C8#=Y@Y>viY&upHLL5g{5gW{sX_41r{j<w=`9vws#b7ESD!', b'En*1w+Pyzx=n*Qx=S(RJBH%VVM*nsb88WOxsjg!4ZCH}!wGx?F#', b'_;P!~;Z)cq*ta#}gf95kMG#y>w2a!hQv;csiA$bO(8(hX=twSIH', b'YI;AuMFBXWQ=W}pJc&1+lUJv0}lU3fcz<1wrmmhIM@)L`FSL^8=', b'`>LiM?E%^HDK|@p#RDuO8$=34omrd6=#WUiq*Zg!<z26b<ol92E', b'o~{@(1eICPuCq_dt!l7@qw4BPpa3e%yduAu+Q%0!s%xkKN>b>}6', b'@kUC9f7|<n?%p4S+Qg&NHnpU9c{HTN9~Sv!kwQ1aKE;k{g0a_H-', b'wj=(otS8eq$)RnWmCbT1pNFN6o;{I(R@t*y-+KovJhpPR7G04M1', b'Jcv1aHOx1_h_(@jT+J3eslfp<p99ReN5I6)h@*tlI*z}=<^xmb?', b'gT`!1uOkS9Z)lb&`F|6y&ZE4e84^)Y1X%M9vv7c~u_8&YNP1nkY', b'n0+*9oFb<L!Fa0KF(Yp~w(1AJlsZq-#P&9{=g_Wd(YA1($U_R4F', b'dwB0QeEnwy7f!j{4;+NKYiUM+42R?(yUF{f(H)k<bxCu)(r~&N0', b'b84f-l;4q^lc~N&dcNxZ~m4-*re>WftN;H9FS0-h{O;z|yj(jM}', b'0PnV9Ku{g@eG?Q#W5Q$|F4f<v_u>E?d%m<#?XO(29x)o7W`4W}&', b'r36@^UV;EDvU<y`JBEu)@7r~3D{kUGg)esnz*{Nkf8(PRT;w#<>', b'u{6*kfDE7;>RiG8`gnu%46|B5?q4}Qpt*9}vk)HEy`lmmY;R%1B', b'CWmqvy0;ic5w4<kZyI=+qs>u{C8JNq+N{;_1d$P+cbH+I|KaWo5', b'h0tKPGr$PSg!DPptes?Nt-ZUTQ6<G+bWOLRcd=CMbm~Vl-{Wbf)', b'-9mss%^YSuMxd_6icuC5b!d{wKX=<fxoXrnGyu<SX}4utzXr>ui', b'o6Q1KN45>Q}W%8gxP`6czOO@>yDR)pcDAJ{$iU7KOm42){Qrw5<', b'?%UgC8GUojqcqNKvJm-HI1Rn7<vnq7MIO7+7P)enKR}v&rY8SK&', b'@NM2dEBb2YW|r;Gtvo!CJ2iXedFm1bCc6ydO&KR<wx$<_kU*I7>', b'nY6#gXOCd0=>O(AvSjSlG_6_@rp3pY5qmhPh5kC)?hN;ej~ANMj', b'ntwU7an#Mw-enLlUCZ52#j7r6+UEwA0xKFOLrdOw0&KU(rrITDD', b'0*p<WI9ep3ez*&5x0>WpT>qDQy$jGk-nx!{BQ|3BrOdmBBS9)4r', b'KVdqgS2P^wic+kgDWD6@nw|d~q-Ey1Qh$wKne;92#BP@JIELBRk', b'^%~GShh;HSzP<8EnBroD51)cFXVanpjea7%*|TC_ywKjWJ-)tU0', b'l97%kSF&xi8ci@%LlFWv7bz)J;e{^Z{63ZbfQ4^*Uy#wv?jJz+2', b'N8T3>$UI0qLUYdJC}c}HTe7H!wPLQ~t}d=B;Wcn^X=RRp3)&02J', b'-->s+`+Nv$JgvM{-TR|$uKPte0R(#kT0v-TU4u#wp%EjlYz9Y2G', b'(RbnC?Tt}Tu-_v)tZa7fyVFEJq%bmp%FvSgEq{^yM!J96;*~u=X', b'G2Gi_D!pZF&SE`0kE1Yl<nLs(!qmPbnN;#)w|ibbQ~<EWb3VOv6', b'-jhnec$flQI&owdFfIY_uuos`Tp-zun2b^GIT>dh))fpUBdyP11', b'Ub8;T#!TN>gr3;?6tjx`;eyG*J^8{OwrbqjP<WvBMz!3DN+MYq|', b'rvufX>E5YgeH08;=C1c|CXCLNxYf&~Nv9EEt`ALAks(N*pvTYjM', b'Z93c_P&*@mKA+$HX5*ANyZKoz2Xm<A5t^;C2kQ}8w(`!w6j}+W=', b'>p(9t`?Bl7>_NnPS^Gb;s{mh{V%`LX==Dv-ztzm*h&Dqp_l~$<h', b'6JZ5PZsyteumF))jjXQb4SA4R<-cqq!iNyhH$|avOiXR;OBzO(q', b'eUd^Uu{I(EpNJjGR^p0UE$Lr;Tw87S6>@&#%NQE6W%SC)a(Gw_F', b'!LoEtOAE%?Kag6An#zBe#L*+ojn$Qf9jjeqYW0Ytq|7Lw_JK>>d', b'7NYedWSG5PH>xoXICfU|qbwT_?d)8ap#iB>_)n+dIA9h_g?5oJ^', b'WAqtOI7`5O`IY>{@xjx`8I^=b)kV^4HS~fo8xC6Bh6xGo_+krt>', b'jW#rGwcsdRo|py#zjrx|O0md&qirmMZ*;W4d=sQuo(+BS<^0<Er', b'L-njAq+qOT&G)2jP|ft~nOX8KB+<H{1=dwcx<0)kR<OZl|Us{De', b'cp9$Hr5=#i@hL?Qfg_yp^ME+A@pZ{;zHGQN&Q0r4YbyV@Vs-(9T', b'8#eZ_zxkTHkE2+}(81l-l-Xh&eS#me>WQ7#ic^5S5?>foQg=fX8', b'!avZ0+I)osc*^cLpkPplaBAS&x+4kGk@(qc~aaH`Xc?j>H6ydGo', b'j52_r(;>B`Hi=a2CF~Z*}2*K}K|IWxE(KHQ}9oL-y9J@|6ux4iu', b';mQ&ur)TuRyEnrJeXwX24~Vt$h^fUgr_H>@dE&5D`0Euiyj4TtH', b'S>wnNd#cswV)AW<=p?LLFQZ};-0cP;29}^Sil4u!)3(cFcofA#i', b'Tz#nP)o*WJzXrUm5n$wHE}u7&>@WJ#jSB~vLximj6*82{wlS{>t', b'o<^X!j$=7b7Z6Wp6wL7L7^$@{DY8uEtw}=Uf<V2{=F<ZBhGDsS?', b'@v2!rP?M;2BOfzpznGk!<FX1luB877AYwoBkFFZo@jbs>pa98AI', b'G+&n!}?eJyt4=E3}6v_F8Qh%-%vym4r1$aN2GbYN}$>&T0Fw?O(', b'Ni-NEf>|H#~xK4jazJ`{qg}MT~?88Q{3J<~P^EcFqu@qcw#I%A?', b'8^E=qF|Sfrq!*oC9-vUUX*a$U_FZHUS-Ol2y^2M+o#PcfKR(jz0', b'EHgyrH&T@K4hwhp7U<?rEB0l&%t~ZKQEf9wdU&i6agF)0g%>c(2', b'7c2Af+X$1|~1>2aP;Qy+0cL%-QDzX_#VHu5(SByvZzr!XD4CiE#', b'WldMbX|U{laxe&cPQOkXQF=q!bMl>|gxpr<;S=8YEWtHd!hJfRc', b'7jTU&R9X>PIvUpQ%zb=8`t!z|E?#k%A`3ag|OV_8Nc8k=*5q)Mc', b'_-U47BvNj-VC!^F(%;uvjfw5FUGL0N``NQ<FbRmP+VYFG;&>qFe', b'fwk)e^5^LRVwuLaP5n@m1w%N|D7qbFvfA!dazAbhrKxjQkgagj$', b'z8;9t^#~T8O87Z2?mOs=3(Owb#$}Gb1cPk4;OKp2tQSv>(3Yc`9', b'iY)y$jNs9%~pHw0VJef`u(MKFrTMMF4pdL!;~t{)PelsJ;sMg)Y', b'N<4k)<Rk3!1R=ywBf$n1(rG35vpk@BkUaPlq43H-YVF<(k#S;Vw', b'y+7tw9>SjrW_F1jgwJpbTEQ2+L_71LM>*&qDx>0WFC<Y-8%su98', b'eDePz9B3~g0K1}ML0MMmAs2SsIzmZ%o1r*#M*fvVs1_R(3!gyj*', b'T8YC{B^}xtRw0wVz?~z9o<3`}JuS9vZ)me8P%4uzmVjk^}2B3_|', b'Vo()}Jj0Y+g_1h3o)1ztFO-MC=9lIh<xgKCECbJH1)gQoMljgNk', b'de;5QTx6kZA^4&<{Lp>m6fNdaD%8mXDrj8eF&ZVmb_I%xW#G<XJ', b'huzrmjzRCuTo`m0_+Q3)dlGpK;&W=_%~Fj%J9ZOFDC1}?r%il=(', b'1Eg0Kc!uF1wrU>j~$v9ek00+a@9qcd}Q{H_xi*;Cv0VW(*i$=rE', b'}|*B|L*w#rp~0;gWRi=Kq6C25sRpxtCk6fVERIT?EuZTrl786lt', b'~QvzBZL5YRkENgea&Ff@!D=)(Z9(vi8GhVheQJczzL>+|rS0*he', b'S?#xeA!-5?gvNMT<nVvrX_#AG+<8M(wVNs(>ObL6WpWiift0iH_', b'>BkzcaIN@!3iS)e5;>oy9D!GM^~30ix;8X6DRou6A+S{!>-$H@8', b'uIgMhzWVZa@IE41*cwlLp*`89Lm(4tpZ(zuf$Pa9O{=AATRTK^)', b'mh@2G5nz&PljIiY-nW=gn;rZtb42!QLamMx<F!1c^#b3OxuQb)l', b'0@ym%;$#DqhLzZ;{=A{@JgpIK?Az!^EQq&CnPQzKd}lO6xmm$z<', b'BwqwVXbh`DLBoZLRo_!w@br5f9VmN;Dl9)cex}|GjF_i_sOz_X=', b'0lfWD-{-9X%OM47k=1PXr{-Io3G;^0n2#-#$$cZe#DJ|naIACrp', b'DE@bU*||JO@>a$wyTQjBtFKwk$e1_&0zRBDPNMM+|%txc6&%9OS', b'<s|iL%t@+2N7UWT(aBghLTJDa<Co3N@J5FzBT&YE5KmZ2~9Pw-8', b'Wyi$Pp|gLznxqc5>;Il5)aki~bv0!4pwyhjKgw)tJ>4$Br5c7Wv', b'xzCS5CWCQ{is&#-_RRv?JbIK#+K}7(jF!^zvQ_%!?biUNiJ$#Wk', b'SPBX9p9Rm);W~FKlG?N)-jBzM?CiGyhJ$c>k^Q*V%9s*`bu-6j?', b'TC8dVu<f9#6!Q1Fz&R#8QwjIFgq5E`!ZC!kjrf-VZ?tX6ssArvr', b'b9<XbzNC>a}hXOmF(^<%l}<7B|F6-%*ciB+wd?RgNii)=v_YCFq', b'@rSTmNtq0(WVGzyPlba~ki)b2H8(mc{(uu7;|ca}=zgpd<aGosw', b';SCjp4@lVbzYjhsj9Sv74(Spp;K}O+982)Jh71u$FPfB$~@gWQ2', b'JQo)1^;`C(iD2LAgn3U+*!Mcr(*X{$?fEK5QzR$~Sd;6jl^~V<w', b'sr7FGsCc+ibBT*o!MRbj?5hGD4f7NPDVkyp+t&in~ZlV8uR|4p=', b'(<{NS(+O*jcQokDR!l)DDsAUT}bYYmBu+KtpNfEes>7IYDp|8n!', b'wq;`V4n2^lb46gkO<8f)?WuemJ_BWw|2lfpZHaC?+W*eJbgSIWa', b'5E^tpv8Z+z~hxdK{F;5HZs_B6)B|}~mZ|9ciVEQ~9A&}n@P8=;r', b'hFS*#qIdq8;?;pOldbOD5%s*|x@%6xe23^j=vOKW_xw@%tksKg_', b'|Xw@sIA{+31T7)zyvvW`*uLR<hrKAEy0_`a_TlfB(t_nHl1r#f?', b'I%9B;A#7SgiLdbMgELZ2-E0n0G-1hC=Nk%3e7r@zkg?7)C%70v9', b';%I)bbp#I9~plxhSEQAV@vtQFq#-U|QsmH$~-d=34&p#WEVKCQY', b'#;;n5LUj`w&bnZGRXSwB|N9TCdD;&aA0#aJRx7R=iCtZ!4nMGCF', b'FN!W0q%?}dZI;kTV5S@qPkOM->6$74x-hhYXP4^yV#w6Vf$~%CM', b'GtIoTcT=~%5cJ7=dUBmMl}Hwi2S`wjl&`enaAUNLP5WVNVvO1^!', b'*K;jdxONfXKexHNjbB5+z5ycBV;hmU{UTHN<|>vdvI+04$cm62E', b'0nnHQGYnHQftxOwI^tJ(5l2$#Jy$Lr<5O5~i4>y0y-GxkPyK#%i', b'|+@ZeDHIo@0YjqK}pSG)<X${@yJUbLYi1Njyks7!L;RU-t8#?Z~', b'igO-4GDq8u>c#PKZq3{J98Ai6XG~iPZTB(_XAP-F%t?1+bW?N9&', b'2d`@E-EGH2Z3v%K2<veUxqh*S62tiO!<_pw=SWt0F)WAW2%!-8t', b'Ew<nYp-4`jA-AN$k?s>~-SfyzmzvC(H32g{4A)Wx(Kv+_SV(>aw', b')Ba)ND!2qW}6VB9uF5qdE+wX0bM_Ub<zR=nF-Mz84R>l0y_+m0O', b'B&5Nk=_uB*3u@isiWK!Y97}2ihxSH3X0=toNRoXu)LkpST`oSAg', b'>+TB1whjw@IrrXa80n>B7Iw7&@;!DRHw68!HRqhHS$~}qq1^S{_', b'U%oY;Ea^TiJmg;s6$IIpPPyK#ayVx7iZ0o;_o6Qrt62IS4IHa1d', b';%?<yGVF0xL89XGmC2;IEl?748$ycM6SxXCW!X@Bc5PRpC@lQn(', b'B6k&zDfv4uzjaJ+SlgW05&^H~IRG98Tgoe#)SuU+2qI&nk0`5x%', b'J8lvrWG_SWTUi!U<H0@$8-B0(NO7#Fke4O}|1YSO}C+<J9gb;?#', b'{J9nR0U>qnlH;(Y$|F1swA+oR)w+y4U#{jP0W^-<tRK!F96ut2Z', b'(&zPS|vDTHjRfzkQbxdwaQE^zzs!^0xz{BObLHBT$LzViT}R*ZJ', b'(PHq(p}RjFy*yl?gDUH`>NE+El3n0?Hm<>b~XaxX96<EuS7kiff', b'm$@|6WrW}4qY2k=`(gS?3#P>oep{zd)Ele<V7&B5bfhSXeFXHU$', b'(G;x#W0tu#T4dBGFcU?%?Z-mKoNW(hJ0`GQeM`gc6(Fc&{UQcf}', b'i~4LdqSs}$TyU6w<9NFHKew4PZE`nA67r)Sdd{)DO&s36u0L}20', b'M3h&O}tw)>z!tmKnBfe^tX<G;BVmL=n_sGuvR*wy^7e-yN+&>fe', b'PsSo`LlF$-}^HTtH8B;Nf}P%qiJ(H*nq9Dy3562F2AQEnDD$Ny<', b'Qay;ix?qN{QI&2gvQTvMamun{F$#UYTS*~6GW88zvGO9C;-GtRk', b'92nw&FNf9|nUhQfM__$?>L<D;)mAQk<;=-IW?h$sTt7WjYyqn#5', b'-PtBaQOuTE9wJe1NB1W9ev$gZ;1umU+r@f5&aFisZ|B!i5e1AGQ', b'D$sm{>D+rfW3E+{J28OTdoYFg+GDl<Tc1fnw6MGyFC+yGA3rfHM', b'QcpyijOyr)s?F7B0o*rYrWRnK&SP-8{Tt{RuGRXN|F0P?K*EwhQ', b'9Ys>Ub;**|w?DAF&tTJtJiGD8pw%A(hUnY&2U%;RCHc<`~wxSJi', b'g1xo5cIq<YI8wRVocQAI~qkw|V7I;meCDCOPx*IW8zWs?Sa9Lg0', b'D~E0BVwhWHIXR8$PEk^jG?kbyCMzjmVk1T^lVq#@HHbM;u*nTUm', b'_0r)U&7Dj%G%hsX<X_<Mid~D3<A)jl_yOebZ16cW#=785QNf<J+', b'TrZAKpj`8qwZ|)k>;m_q#sE!<(3Y2<j}2Ka%)_IH<e_+0*mx?Q@', b'%JVtJ9{<yU3WC$jb>ycz#inmT1fw$vRP(x4qR_2B}5b}xQh(wUJ', b'Jf;7_Y9t~Sg(H_`7h9Iys<Qjxc1=cL*Ox=6LLtC66+RRUby&-^;', b'wYaN+``!^rY6E=*8fDMBw4~koH_2mf2qUX4Lp)5vJ4j($iyML9+', b'k*2PcI?frIp*=bUp!^&Lf}&qO#3HO08yGr&*qwug>_90<qW~eA+', b'+TEb>lt4`iuEC7Eo;EQv{05XDIjVqUxy(EK{TLn+MPkVfi~A>_W', b'VRP_h-T)qm-1wRHb!XrB9hYo^LfA4_DEz1#8Dt>FwKZtIBWiUjV', b'hQj(?M8A_@me1p1y-$iOi+oX%m9r(G=P#z-<iA9L=kq#edrhK^)', b'b{}m_ym<a_!U7MiBP!BK?Oei0#r_expijQh&!_67{zj<2@w~33P', b'dKeoG+R3HIE_c|^RjVPs#{Wjyc0W2K0YwN0lDJk>X`}*7SQPiIl', b'Lo;6B>`u!~mBRFklU8kU0jTk}thlctH8zNb-GyK%E^Ha{AiuWq@', b'dK1#m@D8awholmHjz-0EtBy5bFJfAk&KkzG{DuGKr-JC^5|4Tbq', b'^lB4obV2e6kMv?eZ6LKRr*PX0U4~mOD)>)O~Y$)u*7V$Mzd@v!a', b'KZ<dmp08J(aFbk}lDn+P)E8a`RXTA$P>gD8J;7L0M)sBr%fR*dr', b'TKaHF8aRrc92Xxu;5u^>sxE$iu58J36-U7wr%!T{O8+2FYz6Jyt', b'DN=w1o{nD#dQ64WxYeB^SpSo9Aq!i)|aP9(LL-PV7FLAUuNy0gp', b'BBR$cr;hPi&0t@+OtHTsIiY+d2ZmzB#4_^4-f-T;@9xE^$^PbkW', b'&lX(uSfHl1z6>M-4{lSOYe3qsmaxS=4vn?YcUaN}^OPXN}u3f5I', b';WZ2`D6^7cvQY&*N?rcDH`$LPWbuWBn`%skaPnOZBdguneBEh37', b'KS_=(2>GYGn;CYp~0~&-+X!@MPR1JkL@K3@E}nr;snW2#b!FI8a', b'zJb-q?Pq`|Uorn#sMavsb+3g&Yg36NM&DmUb$z&v{U}dY7rk`EZ', b'Cu!@v?&3S#l78pleLixbwxT~qCoKjb}>?@Ya5wU#Qf#9=~KRB+4', b'T=mv;zP60Q-3(hw0Y^UB751GfYr9QkqEEn%d5L8AM5{zyv$Vv9@', b')_8*IIlcqZF-pLrQqPWqRk+=H<uS>OmtO2ZH%fNKFLov&)DsHMS', b'u{V?%|75eqPjp>DhchqD@{>6IF)oV&S)#pf}V|4HC4pGrq)$uBF', b'%r8mz)Y8xoV@U0Zt3sH!`)OlU|@{KEfbjryd}DX7>-jEKeBW!eE', b'(5*3wD*5UR_}&(l0d33LHmZcrMEV<p%&F~-Fnsc^{bawopf_7aU', b'ywqIFS&%GEng`Um!_E}c5+TUK2uJfpwB4R2FoDCw0xDV0HkUk;X', b'fdl)w;PRb95h~YsJUMZxFhKEt$P_1G8~RX9zoNOS)lSkOrI{87s', b'(!>69S>%pB|D~gOSY?J>DvTt>N860GtX&uw10!=b<=<op)G{-2v', b'nZ2odWC7>u`b=W?|qo71eN6WE}4_i+l*VN{8))ITt#S@>;%GP|9', b'20j`zJMEPMqGfjS|X)rEF8{*=C-fBS=>R9v(eg9TEDBe@@F=e(M', b'nIi>#`$gP?KB$QtU5E7`pFKq(4EmMgr-onHKCZyB9fW*slrC}O9', b'0<I~LQBeKOe{G&h!LNC%l{&tm>{f4}ftHZ~O|Y!JgjdO3Qq?tQu', b'(v$I1~=9qTkdYe)OuoVUq77%^DM^lyr(X7STE(gmyLSitFA>ucr', b'pe;4LINKd|0f7!NE>>jv$mVu;d`%4y@-~_pj}~pIu6H7h+2fKvO', b'V<jrWt%BKN6os)8A<Jn9qJD3Y-EYf7`(SL$|Q38uk5G*ZfxK&U}', b'gP(x50L^CakPNA2TQ8|$TRr09$sb5T~17T9mU@VEPe#^Ih&sLzl', b'aIOs(PN30PB3cpqJx9m!TvYSwst2~*<p#8u{xzX55DhnknQ)+2%', b'+;+q2LnC|af1{o5*BunTh6+8_q)2zrIKZVN^Fov!8)v(PsoesF$', b'wR;goDsW5mbuV3Z+b7ei8^xOhKrtvl?}H3URC`y{Vz2v*aeGI~0', b'pb#;74?@YjM6wj2(djTZ#C;UX6e7zXv~mXo=)lLTeBX4q=3$7(6', b'e^15l$)LfAPH@pf^(ce=nnjylSShvIHaZ~)dN(OcTwM4*XszkqV', b';rLI0F1SFUjee$y?hlq(1sbE5+y%K{TRMf!R$h~sqjW}hT(8Cdo', b'ba#zS(5zl5B#!M*u6ygMIaKMt}#6>A{!i$V`+Wllop=noUL@wls', b'!D_TS{TWeEG?pnVc+3IVFgSxj^Rb-VUWUt5?EQaIh-Vy)~)IF~t', b'nif~())$R!6haSLvKELh^xXLO`syrj0Z+YQ}O>Iz(#_`!CH+fuq', b'+P79C`v{Lmsy5ZY8lLd3`-jFb?nZ?(W8^1Bt!>UxdJae$O64X2i', b'LH)L(?Ora~Ub_&tWQxt*L&Pdkf979%VjR&}fHx<*5g*MHzZEzsA', b'sG#F5Y|O6&j#ujAElLWW#T$sARaIP#94al-X|0+U-g@BIJLJ1xG', b'#R<#ihv{$PNSDO;KcsVblqF78CS5mY|Zd06o9B#ccfmwWY#0V#K', b'CJ{=;5pwn%XO-MNsJT(c<SD2R^+aoJsQ0<FEJd_srmqF?;j0&lI', b'4Pc<1H;0yyiOPpaFsxQDD1$~~aB#`rEOns+gexrg-IZBAA>o}kS', b'AS}1f96h!6{D2q=8724h1<_5l`IJ@DJFM_pf|e*I^S0Q@{N1gS0', b'UT;~i?_RJTTkI7=X39rlR^Z+eefONvwjs?#8>ND{-Q^>h~5#w0m', b'hY9|4gG(>8BfE#!~ytlJ^F+k+)nk;o}>lp<6a&cKslx@ezOSKf!', b'Gvy+1o*jZ?2IcxGl0i*jS<WE&&a&HuX8lmn~s_*N#K{F3D%&*Te', b'&U)1Z~ePcfchk`)T6AGX1kFNIuxx$K+u~UrrXVn6Yl*fR6HA#nI', b'M2hjl-a)-(L<zbfQ6DF-z+PQrDj%4rSC1mkh8@uCXP-h07^8B12', b'%?cSC6w4wuEJ<jzTg44lvl#~O6<OEAGVimxcmp(Q=gY8tk~v~Zd', b'<M5y#_9O@HXm781+4LSzSH{;fvByOfo*_m<Edd!A2F{TlXZ1Z!N', b'*(H`m}oouX7e3uDb(i|^OSBie~IvJ+FJv)MG4mGxwpb|r_d^|Q&', b'xC{<!?mS~1Dy^^ATz#Hj6c~QzU0coCNe@0+Wm|H}~fykD9j2tT{', b'!s%es)2_39Y;hYLG3Jm)X}+1SX<A|ML!r=*00ySjpY9F0B8oN@-', b'!*=CZ>-{3idv4By@Z6XhO8Sz(DZsgELTQ2PDF~xKG;;P&0^WhRG', b'4)JwDj__(XMn_rWX6kZG$lgUThJ`o2Q+e1vtJYkLL~@7qddIF+&', b'@Pge*~zLhwJ%HD{}cPLu|q)vW-Xp<=G8L3RxLmmykwS(l69|A7n', b'2Bruu<K9Z@pTbjh7fLnPNU&8=gV=I+&T%IEnd{p&DFngln|DQY<', b';~jMcuD$Pmi<&?GlX!}XX~)+s)mraXh10tr!?`7Pe$vR-t1YKYj', b'>Z3B?=2N$hYBtN70<=_6rMnUM4m2_<jw@+O26=e?9Qv6@hi*?_W', b'cRC;sYzfeW-%H#Je2qpGM1$7@?XI!GM94o8`P8#96~e4U5H$r+v', b'&su*A-TL$dIX<x<D@pbzNcIwaTHhF~x@Yx#hoRosC=p<Gbrc#N6', b'4eFDJ3(lxVeIWNGna@`MYiiz#sMc8G%qG*AGWuI+%wlu@4vsH03', b'tUd(yu%L!p%jD+w_|Z0~c7{bsy-)Ns`H4Az+uU-R5~cv2$D0s2u', b'e}Y{wee9w2x|QZSv$wYRH!^7(Ema~<f{=}7<DAUmxo=4{zZm0kO', b'NJ;dVE?~KZh<ScucU2KWF=$0*&?1kv-YE%IFCy7#v8zS})jM0cE', b'OtOP}MBN`hgI;3fvA(q5)j3!sb%1$SLQ8llXcUz)u;nUrYJb;?&', b'2j@kSsOx9%GJrK31`bwmixozgQ;auf!y84j&k%@6OM;0XzEpceq', b'gTlP(uSxViO`w*IEZBfjP8~)Gi&~qmO}CFCKG?>soG}ovz+Zpnj', b'!pU-Bri~+p7(mKhK%~3IO6H^Ps8BvBGC{8i$~x9)@gw~$l1FP0O', b'!!U*=M5Mo-vPNTBmgTL*~X#t2w?cich=+jkh=lQs(~f#Uk^HMYO', b'kT&b^teNzKCU%C%THtgU6D2Fd0=w(KBc2I~%eX<1yO@i{Dj7`2$', b'2k4D9cg<@_JiO^@3gA<R<34JBug9qkUo8UW<K+T?2;KynL^{BZn', b'DUZVaQ;OX?hF&bH_4#62o>85lXkp2?eiFQQJlEX=JXB2=v>W9kA', b'3HhZ&^m;kt>K$}w%gpyQ90_W(OschN@s8c?2x(%#-UTwZeZ>QKO', b')4u%+$(QM8W4*(#mJ7XSHp_KMBLbDSAq_&C*yfc2Ww@Jm)W%-L}', b'q@Q7_vX)`)*yL`r7>hX>e)+5RXSD4f#e6-1xAlkG(q3nm>c<Bw7', b'E4j2zfSBN2q2K>l7p32yEqr>;PVnFu3r(yNu=%cGU*y3BktHYjo', b'FKyrTsgwxQJV)%Lt_(tdC)_|GZB(6dHVAQcz8q!UHZM)Achj$@;', b'6$T#&G%?>Uwi%C1%gaSY3@?K&5^7D2zAozNF*R<5N4r^_q9V=0x', b'-Ya+mCG-Ou`H`nc!_THX{q+XL%Cz7{rfYtdT9*cE;<Wj{k#VsW%', b'1#pS<enVNh-4PfTX@iZEMNy1Uay{2gaQJk?6DTd`w~KMeY0Gk|-', b'}WNUb=>6Sp{7q8WsA<GWXu4%s-qo>AB2v#+Sw^L#~*Au-p4MM}F', b'u*RCcx`LwVjpc)sQ(d1uJ6S_OW8E;z7ui9a-R^1d*&r)Yz(|)%j', b'LC_!Y(8p=?%ZL!(>X`RunD;{mGn1Hr*lDDYPUl8GnUNSt8L<Gs#', b'rKOy2(55?H{a!nO8#OVK+x@1Fl^$1-#?Ie57J@er@N|#V&+~p1H', b')fZeYKt<PCn4|A$+Gfr9bN2ry_JQHKxKt$S>^yqPq=7K@0=B`74', b'J-l$Fn%^&b5Oj;VtqPI<Dar(;y5WDH6(;>arPTHx0Fc6rZ@NxiR', b'28@6y{C;AZ`I~=BWloX|4aWyyptgJ04W7XQ4YJMXjSVf|2kGb?2', b'?oO=AsT*uvz7JVML%8j!OW&9K3PfT$+Zxh!kpB+0c#LiMY~Oc3y', b'37nq5CrEU^6~!d!=m%s$9FK2w(yiNuc_bUxWOsTI-w-Hv~>-vT8', b'Z60e0HDQV8PrJz{%^LQ210F=Rh%VHWZ@$|HFFEvco!#z0O-=c?Q', b'L%=uj%<W;ucJPsh*=qlMDJ({Q+N>0wyJHlT0E&fquuY0?B!E<42', b'Kw_G?iDp=Hh>*90)CGibmkd4$b}@NCzX^jrV5~xr@+HY==vBtE8', b'qP<6w_%w78Ea(N)_$v#VR$`_*o=W(OH6elqE}LXoP7Vk1nj8yTj', b'IDr6;R7asU%H$RByi+SKEH*^D9JvI}j<ZIX%Sm{AwkFpf0`ACrC', b'|M)iT6rCp`B|<PMXJn@7sEGo*%t_LShS&IBp6X{ELv*n%Qazxqd', b'Y?+)RwmFXNDmZTp)&i84DiClmE$+?c5qKy8W<bF~sJM*XY$p~Ay', b'dsEV4g%B+tJ@5BS*x=aDQd?HltuexDmE3@jRca+nEfa-~zR{&SQ', b'SIeTB$lT?YDmqGLG}y~w^uJf{-^l0{)st!@Gd~k5}<bBn+VIX+*', b'SMiQdr$+W#fi*IwUmX^+X^X-R2kTkH0Y!KFn@W-StoqPXpYs$}C', b'^O?Dsrv1Ws9Z!FWq_V^RXnwTaT*cM7L>nxk~nddG7l-yW6m{RiN', b'ZQnf@wrZ94h-s^r<iD?E&36@pFfVGZqq457v3j=GgTyjjgM$`?n', b'^utUh^I!7w*?_+~py$pc2E^%?&L_()3e&Hf?2~$vKrAf)s{2WN3', b'ORHGB~r!R47=<g5`P5&dwln62DK7u0Nkl1|FT|EdgUJ8(ygjPCv', b')od>(2N-;OaQMq>VYN%R_4vjQ3Jzm?zqgPU0j-RJ-xR!l5m$TJ1', b'4D6za3s5F<o!`OOjGraGiVMmxDJ%60r#2?FWHPbso8&@$wAHmb1', b'R%PTgq1xbLMjC_ix7gb5Ut~B}*?s;>KMm{{j9S(i#Y*$}iSOraA', b';t~>NMZnazR48-i)3rb&e=Ik>AhY0ZioR5Fzc|BB3jFfDmcROgq', b'rCJy$h@J_BVfy|?+BOde{1$zQLt)m$L5k<syhe|PDXD}M=jCW?j', b'd=l>FF*I5o)91ZCPuUdF9PyDoE;Lu`OjyWP43rqyeeBse|Oi^bS', b'atwifZRm$WE39$g=@D~``NK<gwBuu49QcjBskis%15LxU``Tgbc', b'Cu#bS?NzCM$CCZlKdI=sRT!1>pS5U2!O1^|fhBCkc-XwG3jNrE#', b'Yy4oaSu0{Vp0Uw23RVQvz%Zp}{5tbbTF^z~Tz&w2BgIyt==FY+r', b'kzSPHn?qm*^<keg7Igxa)#xc5>59tOnv{7%XM5f<Jy9MaZ$sBC6', b'tW2>{S!s_?{SHR6X5lA623fluV*5F~}mfiMgK8xGhs7EQZPgBg-', b'$gZr4xC5pKmUee`)*no7~t@7ltuvy)h%dV*5pLejL;{z_hd2(^2', b'+liA)Bv_i_3>UcVXzKWlaGfuB`2&~IcXK$nX^U0+TSu<mcS7690', b'@s#bGrB-4VoxDVF*lFa~#elSak(Yo!wvUMts`ZO{;2f@=x>`Rr$', b'DTc2&%x0{^os7X?*nqBAM!b!<6A?-gSO+BvaqrDSvzAw`;d$K_l', b'LNe>QNcLV^bXMze&|{tt83w=nlvY{+=llE*X}YviUF{4|TGdb<f', b'<6ZDD5($OPJ(dlSg37f%Dc2L?hwixc?WhQqTPt(cQ!E0m6J*mu-', b'QKTNE^-bu@nxOnZd)1ns|nr@Y$6<HK`v@fuZMl^U0GCp?(juwGj', b'BNVk?pDINl=|nQTUrxz9NtE5N<}(a&vmXS5Oo*fiGePGT@ZH!Gt', b'd9I$PKhH}dL<g)sFoRV{_l$*Dei-9vy-rF!bRY_`DuzrdgKL8P0', b'zoBGUMLC&RaGfK5LTGMw1mjxWdrvj=?Vgl_FCruscM|vYUlI<D-', b'F!rYc;H?P9$eN^s>Tr_^pYQ>#=e<V9zfDl8Yu{Ly5eV_P|YuFl4', b'nn2mor%GESBxSSFcK>-@h#ZpAfDJ0{(1rLU1JxoXHIFXpY-Sca^', b'fw)40C}qvV5@5cJrgiCFtvTj$DS_tSsJOhuT+IQl3s%#mT#uabv', b';TcT?q=+@+`(u$z~oHWTO<WWd;<V`K0B<jg7ndS?123~!dlin9;', b'3a5#m9G@VvYISGTqTFs4f4pZUXGmkzTIv0BPKztMa=KBlH~NI<f', b'KZji+%v`@w)s|4(Ty0Z)ophdyCeMk)z)fSstBW3I6ZDdeTET;A>', b'bTodqCt8^vl(v0?gMUGVRq>g_DEhqNK7EbH(ok;At8)~+G{s7W-', b'xJr4Mbt7IVM&K^V1^6d}5H8QY1oNz$ZOTv7rtYxA6jMw!5;6fpv', b'-vM!oXIz!VxTM2eols~4_IMGBw<N~!dGoQs3ykD!Qz|<;^G1c>p', b'kKOS<AYYb1s3FWEUdF!n$@u@Vkb6qyewVCz3)>^Y8{nvS5j#jQ>', b'A{4>=)owMzGk_MBvNxY;i&E#mm|iRVFL`v)eBAtM=e26nQrg%c$', b'qL@jWU@d(RypGs4l)};R&7Y+9dMK@YuWJqP?des=l3(5|`S}IOf', b'2dl>4J%)jot8eE5U=s*h0Lt^D`Lfk%Jm~k(WVku>m?a8k{Yn^&3', b'puA=suNMIv64Sn7&lj;ft)o!Q92U7w6cw(z@4dQ6RpsY*xxcTf>', b'znT3+-+4?rlRpbMyiKWb^_3;{6S+Tbq?)$!U)D(pjrt!*~Ex)Q+', b'FUcIZ?s!7UZR-q-`Jlo^m@m%(g+>cyNwHp@OWkH9q;{<KyNDY#k', b'f;q)c{3`A=8cEnF_dczL)h)M9HU5-7qVWoy2IZR#A7@<)pBVD0}', b'eKb9S(;bn`ByzwRGlF{>Q_>9#tKh8NbR1H3w35tn%&;L?{lvuIo', b'mO|Hp6dc3BRCoZV1ho?=QpEg33W=mnw#6e6Jo<&b{bntLA2pOg6', b'lQ`3(8H3<0+f+20fR-<&+;6E*!KB`Q0HxI}M8JSZM&n_a^}*ZqW', b'8U^DZUYU4JX5G$re62)ItrgqdAQH@l@NL(|<o3cm+%<K@WzQ%xx', b'maGKp~E=IgJej8%_kV2f=b{qGRK*7hKZM_J6;U=ehIPFwILnbe<', b'rU@8f@)j3hZhS6OM+Q6)nVf$q$Qkx2oOvcLCW$~d^hhP6Ko}UDa', b'CW*))xn5Vg6zC_WzvPgvDIhHUjnNj#0YU@Xx%G@bU4B^f7Qa%ep', b'1fh;#>pcW%X3^iP_<_Z*WHXXLO@a<eOkP(acDf?6W^fS5B|A{XK', b'Z^VCGk<w-htP{1WUprOM#~;{we6I%Bap)L2R@{Ba*X2;|EYef@o', b'i=uSLXwNaR(AzNf%>%w9!TddsWAj^eaSmKL0^e$?&YuYOfc%UpM', b'?*qA?U48tJten}-3%!#;__(^=<f!r3qEa>M<J$0e67EQ^NJ~Apo', b'x;wXK{dgh&EVwMz^LP>7c0%IIkOw<>&SQj2DdjioPF~jSPvid-i', b'c*S3Kf5$jw<SLCnVAy)}RupivtfTs<0B)IJ{Q$)5bI}OL;0NqQG', b'NF9Wl-znoLqtMt@=kn<i&!8sbDpp>nWO@(ANm0^-RfVls5b$19U', b'RN5KT8X6t(>6XRGLK&n=r|NAO^YNLqaz%NF&VMalIwE9~grClmM', b'{pM!#-FAc<Ar5=U${|ifsuUkRDlo9MRstLIb4`ifZE_%Pd3kf3b', b'4Pz)o>~9+7n}_sQpUaikr(_s6u!p+ir|#(T{TV`Fso`@f}g^t^q', b'w?Yk~r0Wtr1m`@n71s^VNkbzyHkPk+CF<gHMvOAv4p1aOQ{&rc^', b'W){^zn<?N4Q%17A&}6x1g3NkGUc=+gzFh44~NOe!Fu{@|B{VgfN', b'J9l|3%nl1^76Z@kCD?EX7HLRrzG@)ek-H%5UlVk9T*8;z<OOpYv', b'OAO$&bk$le$mf};$rjDRV%ComKKdODaoreR5TQH*6tHJdEf`y48', b'!;T#L~ymhptlF|4bg#>TAfa)y8(v6CtWGZlm_qJo3n~dYOO^|n2', b'r};sxRxt#{|F_*m0j&sBmu1rK<TcxE5I4SP<PM>3^k)2Hp1aN)=', b'}~%3M4&A{T?4ca`Bh@c6x^_7;u96I^892zq_^0_B@=%6)mc@avY', b'pjg<ie;*miSpYm<~AwKbZdTgoZI3zuS{u>TPCtfj>`vMS&R87w6', b'TFO^1bA(0-8wIO<gV7a~NQzoM-=Xf_**O!3ymh{%YyES3K4*@-|', b'K|NLW{vU9O})pBN-19}Hvv_EAAK@kL}zI!^?`)K*d+)pb;jsFv4', b'QYvNlLNA&~o3xWfn52O8?0{Can(meqp{Wj>ho5;{~xC;aw-ZJW-', b'6+|FAx`&1u%N6yA5eD2(EdFp}|1e0)~FLK;zlO@czhY}^k1aq{K', b'+HD4vYL<sECzdUnZhQ;8{q{0@eQ6i}mS!4~q&CZ=?D+2Wnlez<~', b'V$ZUr8nJdcGvfx_zvB$@k)8r5ax?rx<?%LZ`9J#*MfrKHFyTnWa', b's!e6^YBw(8tppK?u{Ll#!x`0P8nEJ@nndj!KGb-l#D@nz;!eGIe', b'~+bfE0gHe#*Ov5wf^UewZ20gFFCg5gQ7<lDytqezD)}{IX6vI9x', b'F7sTC1oyT^*YxUpcb<;lr!)Fe?%ZxT?3omLKEHP&fD^YUR=%(l1', b'nRun^lg6KvudUnJ(*fYEoF7WZNtJbZiyPkc*ADs!KgrJSq+&UUX', b'kJVU)KJLLc)*&Tv{>9~Yril??VtJ7->#O)<Ba$Jv85ymkLugXqq', b'rDHTVW9tyR3C}63UHN@TZH~cCo+kWr>syZjmtBqF=a*<WSWCbL5', b'^_~W0TN%GRbO5SkI;|Ur+HBR;c-!vg}vpxk(Wvdj?mikTmhW5Xn', b'3jK4gBFrqh)>s71V0<M;gMP-Kt&M7?<PF6BTg!OkjULU1El#^*a', b'a@Xr$d|JB2DJf9qw1yg{@(7uS!Lpc2y1=X)X$QMd8^D?E?4T=k!', b'ma`on;u1i0s+&1?00o-LBKp`^-a!MLgl@s~MZ_)187$;WEQF~@q', b'h;X2&hq_x4zjlPRq*RQ^`izQ2ZK)2Ia$QN+5_jr)&K_m*YN>1Qo', b'K{FdF8IrL#)Et@2$a6c%`Zc*!;4_O<Kon6uU?StZTNi4rTGikMs', b'qO0Q(zn=R}-_7Zp8IY)P{`M=v#|)agr9EwiPQhfm#*h~mPQqEyV', b')p=)tT8~xP+{8=ceJp>WNjI?&V#beLLYwU)34${Xs;ZRiZ3HS;2', b'O%^ALc)2P0LL@T@Csd<F`~V-5w`V~WKam-D6n?vU_`ZQY7#g!>$', b'+b0g3<Yt%sfA(U0k+cEL+m_NTooLF9Oxpm0#C~QP+^CbW&4sJL#', b'jr|JG+T%`anUtkvTne@E7P+s<67a1^+*1e`@P|uL5BBQQk%Ix@|', b'<V^)$;<248@t{vjj>Sc$ZKXv)<}y)d*q0QC(1Yk^EKdm4fkMpzg', b'c6(QCMXS_+xzU|B|sa_K>2S|VjUDnhOw{u;p#R*U+#uPT{S>HkA', b'=Ys&B3Q+!-$smHJZ1iANJS8NVV-<SR!yx>pBu3$~b__Q+prt2bi', b'uPW+Z8O3DvJoEL>U8=}2~0$@i0`+u)2P9r90-VIi)O*gDF<0{)N', b'G<vOO00A#E=?-TJ*4DiLjA$Kn?>}8gwVp#=YdXwD6LGcUsYIqev', b'z6dY)v<L<pA5xXN_y#qUJG&!g502xzuZ1+N-0Oen;tXO_f5I8*5', b'`$z{rxIt`GTIqR%kluEE22Vs9&smD71-gm9O9N8-C1*H?b-!qDd', b'hQYkF33*&+5TJzcnNhjpyJ8q8$xMz=3S4~^KsAglmv$a%*&ynmP', b'o@4Ny*avrA!>F}F2T)liz8Ivbc0fFD`VkBK!YCP8W~Faz;do93!', b'sj|{W5y?-S5MgPZBbN;uy0R*G3_KXehpn*3H%O9B`eZ-Ke4ESJd', b'Rr&RBjO#3`ZIm(cPK4ps|WozbBNu-Y|k+yIQ<h(14C#0vJ^E<?a', b'Y0pm8@LW2F{m9nF{vbDWj7r*hRBVo0wAcX7xD7>V9AgcQbciA=B', b'Mfe#ULRE7+tc@ZxKIOVGH5m~wqFws82jW#ztFsJD%qwB5Dw?Er8', b'PAyN)InJen0XS};elLZfuTB^*Zm0N7ybZoH`~+C`(Z8ckS9aHF7', b'gW?&fP@G@2oU(C_+G`vafgZ(YK+LW9Q5PIL?%X_47HB9BqmM9gm', b'PP9^vD862Cu5<qj{08(vfc7YfAQ`pO{~3avgJmoD8ZT(&j12y0?', b'1Da#lf$Feb!mJ~K(r-GlW?vU4{kang3zdoZy{3y;w)yA@jMRz!)', b'`4sJknnT8BMJXTDb6E=>hVV?FIlWs2O*%$;6A;U4rzFzvJyF@y7', b'N%ai#YJgLvVuvB<oD#&Gk6FA5uBTDt+CB7c*d>02TTZ9*d2<OPM', b'o`W9CkM0-E<C$TVj`v|JRnwJzuM4=Z-(zY0P*Dph!k*eNLWBjtf', b'vFPbSsGx0~u0)TLaRhe5p*fp>lN1XY!m-#@nT){Kv#75y4rbWL`', b'-a>|Z#B-(chwzfg8A3S`GnJU1j!;#{@CHr!>i=XPM=g!-*K(H%3', b'I=E2w?W!^AeNjI{Z-q=(KyV%vxwM3;D^b#OS}=A9N3+N1TYY?$=', b'DYKAMohJ_<;k&}&hp?(V+j<;#V?Jv4>5>gLB!eEIfjW8=;Uh!gh', b'dNU4s95-@u}HGOB-Up%W$l!8`-UYNa*C&S9zH?UOauz!^VI(cIE', b'}l3VFJ#yr0pM2w)yzI^c<+orD>sICoU`kF4D~e~GfD8EuEnlOud', b'mVC8<nR^XCz<6pbV&Rey!S_^}&vAl<Okoz`Nm)m-!Rc89hJ!T;l', b'<juo%?TK-w@uZi9G4+uAzk6b)cmQ!tS|pDGQV2&o-)<;WDv{Ou`', b'ifFXR>neq`-pgnT-0aVHe8K=-#k3ig>2-=5YT=hd27gpkc$Ib`5', b';5J?>L$T&FO$*AV`K!hJbKJ;Pj)dB=Nm_<<=at3!Ag<Y<M}pqfc', b'Bxi^5!E*-g?1&!~}G+81H7Vh>AyQ?;k>K0Mm8m_5b5&q<;VRts$', b'wLSTI(B1%-xlLm1$p5%>@2JKZEB%tj>VKhCx$4;h+`>~PcoV`IW', b'P8vJ0NYvR12FUA4rIVBA5jw#tK?t|@?deaWLdH8Sid9ZTdK9p4n', b'yU==CW$+Z0m08ZCX^vGwbLGcM5;g=BU@mOX>_DWU`P%&i(yoYIY', b'!H*o>(yIugE*G{kiPmSE`$U)?ZC*9VcB;AujFQZwR-eKV`1pGev', b'>u>ahS;T(5sK#_Wrj49!}wEiy{@1-{iiJg$Gc3nLS=^BX!e7l%>', b'BH>twKLkL--sab7|OT2E?>sP*Jf9|E=8c0w;uaW!8@&-Y>5NhRL', b'Fx_;l=1H?JNShJF!6r)(75;Y7!+5s8c$FQ}vI4>NI4-_6t)bI}W', b'f5JC`@A}91qfh7I}3iX{h`B~BoF>_I<Q3fvKfQ4PB-H@G+tJpA5', b'{(XYtBz%UfxZYXu3puoI^7%1IEOp!1pLXAZ+j_mL0R3<9MF@E%&', b'H`(1CY|nyZ;{WOC{i+sdw&S0gUr5e#GRCgQzmjCHHs@1g^jQFOX', b's13^-)p#g)kQOpoaxf4dD&PO#H6lBQ)y1ktxT}W&HKLb~rpTNGN', b'mDv5-hyk*05qFT0k?J`LgiUK3p86b1!@z>*80A7^Fn_$ppb(4&n', b'hYTPrJJ*}t!XQv2y;pN^P`};Hn+aF91EW8Er+G=^a{KrSEHL~k4', b'(0Mc<gWmBD83Bzh(E`@Jhq_A;H%Zw|l)-{~*XVrSzR^y=-mq6n)', b'xU!!?$Dr%7369ynh$QC^Bz@UM7|z^ae9Fj-8OUc{ULYPE6Qp~Gm', b'5JmNcIPg(X7fQ^Mmc6NgxXvZFfz4;7KFx^%das!%;xKQ>&0MW&o', b'eQX-A-<`JPKJaDYU({Qr`FfkAK@?!UNugsS{S@SN0@^hbdW|xMM', b'kZECk~X+m^N<D2^!1NbN?w^zZ*DGBBB(`~14YYFYAVRrZiOZo^Q', b'-LzCD48=(_Mtf%o;mgB%LkGN%owZ4@>*pD7v_K8#6auF8L|FPaq', b'`V@mfSo51iI$a>ySyQqlOd>X5$B!J0a8%k|4^$IuxD3@zk0hoca', b'H@&yr@MUsZZeJ-aS>Gj)&2VSU000LAEn6hS!U+D9iXpg(@g|#+W', b'O9__*UwMhSyKq^#hYw@t|Ir++0dK*s<8_6Wuk<-sc|dZd8XcmG#', b'v3G2`1=5uJwLzKhy|Ux^ydmmEE`Fdrk({3VsE;h?Yo+DFIss%2|', b'#{o%T9TKWKFIYirqfI39`XNT<Wr17@<*}KXQvm$Ui4z?pVzVeVS', b'S=awE-8db9;V7Z??|1gCz(Nks(V)%I_owaI*&r0*j6VpCJlB^^v', b'W{xd_nRdwP{ImU|WfmonWpC73-xMYaP2A%5@%<117|59qXRm(I%', b'ySf$S@Jb(Yk)#>FT2NpNjbzT`PWR&Stl@T{Kp0myGj(EAG+N8kz', b'Wk&(C~Xwkwp20hmbiW5;C+Q#bOm<%!uJ+(hea3!<tk=SL^ue8mi', b'M>_rnhEl*eo2$%lK2VL){;$p|=@g2JGJ}NqB_fWuuo3n@-);F4e', b'e2v6UrCvjs$%Q+|T8BfC6r@`AuG1^Z5h@a4fDBGhl&z^l#CN;~<', b'zw#_#o*Ru~q@IQt^gSn2Mb0h^&9=JakXcA-P!jS4FgcLh~|8d1@', b'k_wKNVGX>lQA`iNPxZbH4w9r!Ki)nQxWOb*FO@j)8S2qSaQ=U?(', b'teDoZKl`0Jw~HnlK8&lL`*clPc>AHPAH~EAXaiRlCKz)E}*#KJF', b'JN$I+NmC_#7_TY9U``n|NSU2&+0&%4XPxn$}35WdqZnYhBO$9Ku', b'Em--@jw%bgwUn*NpA4oL2yj150HmjV5>u@=42_9>wl<)jc_B4+!', b'}eGO*p-6SbwQegEWKM=A)>k7);KVpV9zy%E^w&OPDz|)7abj`2x', b'-S?nk0)5i?+uRQ27t$(9PDHqDOVDfQ0ggRV%d#(y_T2Li7k^?d6', b'574i5w0!mhXy5_QxjFptw;qOzs4(tqP|RvW@P9Axl&f$1Q;gRy!', b'C=TIA8!n&=6gJ?~|f<zR6KgMY^okR01uDZx0-yd&p|)3SPV&^nF', b'CxvYjx$=R==vQx}6Xd~Q=<gBA;qrW3m@#nS_8kC79jkS}rLx=am', b'>i;J|WfJDBQk^;_kY>A4CXuDCoTqR7CF#$&ZI#p1THTZ<_6dJ$+', b'$d8FWQeIk+c#ozrrGkJU&e;5aX7|NJNk~N70X@-91Ii73bYWun$', b'1xpELVSI+d}VG|PWA&8q?>u^T}52|@d4F)F91nv$~&gmw(jP5iq', b')ls%0=&D$`?G71$I5H7X_MDPIsx`Kav8hUzOrCh{nLUHanpSg$m', b'TpWWk1<{m2cPs3q&YVJFbyhexr&JV%lATx=Lg)lt?u1sUOuT+bF', b'X1uv19wq|xi#WY?LIR%S;K|5(e{;>%wtI*1<yGO`>>?F(AO%c<o', b'g$Mz4#9?;D?0T)&(m#@rj{&4StiVcf8rM9jIHk?TkN=#2;$>q)F', b'RNGBK7q9nRF+Bq*f+iEdBhW+Et9cH4>Y}TFN~zE5si0s4>Lp)wP', b'l~T1^*NMs>M)0)x^paY9{m*({)ZnOx&?tLTA=Ef;r9`&*Fh6X%*', b'ih<!xH@hkfag+)oA;+D#F52;twI)p@N>#ePsG5q%G1z^!NKwDGk', b'*BES>I)<!s7ixEcKNviW--u<d@S9f!iWJ9J&Ihw(IS>>`xJNQn<', b'R=NH?<_nZbd=L{#EPa$o+hdYy-HezZ-iOWcYO@lyrOV)c#>md6Q', b'3{s*_JvbF4xpX$th9Aal7Ud1@KF_)iKSiAQ<hSh#sIFpY1E!?z?', b'-+7^di}whC$%>lJdZg?O0J9CewZLO)tEN8)`#SRd<*@H_3hI>8G', b'nQrav&J{|9bN&;pam#Xs&iT7KBFf`&#@5M0o@&-L>+3>Vk9Mqq2', b'PmP)fjkPk83ZxG2yU<5#m%Baa+HpWVXpe(|=Z8lue4H@8JQKrCM', b'H%z}*$T-JrTNW+tl3sBZXgNGOu*PBz=!w8VS5`?{PT6p_n4z;lK', b'_Y2O22f9AZW&{-*#yQ&RiyYh=pn-<d6slNjeW*px~z$?4VwwJhq', b'@>AEX69`D%EqNQK@C-r`F$f@GsR5_Hx5q(N**)0#m}5Ez=cI+jZ', b'q*n_Pip3v}(DGL|tnw}I}Bk^qIuvI2_==ls5*35qYj16^-h)e~x', b'7#>ECaNF%V~Ii9b|MOq?2ND96NPyvu+EAjcJxq~ChVGU!2A_OQd', b'8J#cEqVy$x?q&nVDZ>I_cygq24xfs>llMfm&OshG2-VlzR7E9dy', b'2VBRQIh5T`|eOoIJd5RtNKlUM(RpHxB5b%*f^F`{i-$emChl)!E', b'K$*VP|Tg=joyVFN+Na0C0S`YW84<6->LOtkfS#+d%UdY89v-uw^', b'lPUCvPYd|Zl);-YcaF)$3X+)cCMOU1CFL`no|;ZoG?iG`NFw|Td', b'?te4!RVYr199@54^3MR8PuWkaWWuXgd`ff#|%<F7w#@8j~wR}aS', b'<51(TcCaG^(p|MDV~(OHH~^|K1%PKhv?$wO0>|rmq;PY#?fkXuW', b'VaNE*gbYYm|m5uCF51>rIP5_RDTzb%+yPbEei4~G^Fop<d)cAN<', b';yf{VJ0!;cQa&tzHPVYf!tz2RFJ%JX{7<O~N<U?NLNXw;6=FYlV', b'4q1Y0JLVc@PwxlRLq{`<GDTg+|i=}vfff}YXGZuYP+7B*}ETvPo', b'l9W*$k&XQ#n*zF!@eA+h7ms(6ZVbmR_Rig>RELUIeNt^&2_eoiy', b'57|@n?OaoC4c6KQzFJ-8BDEPZeZJxnbF`!WquUf763#&$*?w@p)', b'D>v>uD5Gm;%uKVes_iKcA60z{!R8~&vlGSaN2wPRlzD#ZMiC>E|', b'lP==JL2UuNv1zHupEULVUIfaeVsDGu=H%WxTOHO>AevbwyAo0e`', b'BY?L5Go`aZLT-ACJshB6yokK()wTgw`nbq!yUT}oSJzJWtG^M$~', b'@nEZt8tqezcs&57cqmtVR{o-!6!%F*QS9Mjmw`rSbMy*e@LEB-R', b'lekRarPz#F-zr#1b-jB;=!l%~Je3993-WuY@Mz_}QS%<fop~;8U', b'5{dkUwloDPR36dE!_}BII~`u1dkD~34iK@OG@*3Z0oL2>at@=4M', b'Y^gZsN3Y1-v}H$zHKBh;g|yqizKy5r)|+>Obbd0I0JD$O1HEP_`', b'&!QU8tI*=uY87nN;rF68BLaj;?u*(@=Nv~tfHq`iz=vbbdtW(!V', b'&(yT~&KpbbiZrc;Ypycn@veNZ*VbTJ6F4nY}L+2&!S0!{<PI@|G', b'${ok2e(Ucd9{TO=YIe=XMb%=Og9z`vuR5y06RbRPVqjFGM9+gLR', b'o$TqQJg^Hcc)86;rcP=i+lnhrS+wyu-C|PCR_Y4h&w>snjxqAB8', b'pPr<qZO!%Ara0;9K>D^>IJBS&*w@q)?pTg716H&lY@}x}%x`K?v', b'1<gMu6OjTx~LV?8L(ek+c2S7O$>fY@HGpSbPLHJAr<ka0b}NWGF', b'%X**)ngrT=Dzx--#6c6}D*tiv9uv`^KDidIOA!U;kB~vP9Yg&!8', b'VcTD2t8Gs)4Lo#=l|^BbZ9vzMGE2ZU%vJoKyk^FmJk{beEvw<v!', b'!hH3c<&eOT3aw;!m*#nf#9XwU~s?stx;_Vti8an#pCZ^mT)H8zI', b'Di=0J21o+b@aUhc+S&D7|Liob7A-Rs9U60zkOHebGqA`b94COyU', b'iFXWa$n09t<s{D!Ap<nTMWUqAmxY2dF=R5A$+6D<zt3_Jnz9310', b'orNLPA6@{4fZ@^M_uF3}+=$PJKP)uvrt)N0(h*qnytu#m|ffUcA', b'xpj1}89IDoZDzcp#6@zEHXgMQwNAh*cx<Z|cLkf}k43`hDee$Sa', b'IbVo@IGBoo8?8Yr7prI20@6uMMdMP_9>=n;JGB#wyB3p#%!?(*W', b'6H*w)Mm+oqt`!tED99EEU{!n#=w<J)9K|qrn&)<-UGu>N$I2j9|', b'i^c}HI6P*7XP=IG`V&{`&^itZpJbbYni{=RCcD%Vt}mgMa^k`WP', b'@&j$_2$-^(<PrqQM$(9oJ7Dr(Q8r|~}NEyR+Q!9=<q4CIUutQ$E', b'9XnIE%(yMRDa7pDGK23u$|1aw9X+%*sC2aB>1q*q8){6PA}9+K-', b'<xTGxTvprI6@y%CtgX?l=U1@tBYq<r80|+tJA*oesBkGM;U{Io<', b'+@=o9#c~r-()!Jx#LGlm<A9Jlo6LO{urTg*4z5%!K7pDoPZegBx', b'{X<(BT}g$Q-6?9QZj3tZ^1SPDvcJY%UU*#=Hm5p~_q+v1*P5!{y', b'=uRBig911P{;j^VM7fvNd`eqrWn=yv3RFNG=!aT{s?H*k#u}Ju0', b'ZvhA8IKmivGJg+bbb;ipimz<~`<_V#Z`PB(XCh(Be)y`0jX{)KR', b'db%(6`kM=SG=!ywz$|IV%948irc&<z~uc^$bbcXRQ*lBv;!I6uW', b'~zNH$#8ack#m=LQI*4aqXT;K;z1MkprKfYmH%Mu5o20#A3TufG$', b'u_QgJHUSH?w37WSQB2vrp2$NdX@<OxNXcAB$&0d|w7UrlV@9s3C', b'uldA3UP=L8u2OxKDM|7skA|nx_dajY}gOrIi!UB({8Deu>-&8UC', b'6|sS>eQv1Wu7JV}enxO4qkF)7Hn2sU8MyE?m5WA$SSZlGKObV`x', b'4HSr@crj3yM3JZ<W&F}AL85G7V5OZ%}?DT<0$zpzy3Q4v?4B+N5', b'tl0xLy9Dict=va8^LL6g>vAb3Vd;s;t6cJP{T54w32bJ)-|LC*7', b'~mG4@5O;wG09ox82!R4X?S^i<dCI>++vP2tjZ5IWp^pB+3z6F9=', b'{P#WtWE|~O({e9f?>ynrGdJydb+nN2Ey&AE7*IY_jz8d;5!o(sk', b'SWV}DaGl<34bW0L@O>sxX+aD;j1gifS)eC1H$9tD_QKyEM5A~Jl', b'>RSj278@+5<z)lT`tP@L`X#dw;hFe<zT!dX_kA<l3;3rd|;^*x9', b'2Jl3-<U2C@7oht=DQa;KIKWf(dbjUhSw|was<Uz@14|vD&#}+%2', b'fcjx|Usv_pM4mAuY*pje@++OIis*G?|bZ>o$&R#tJwNseHIGt;x', b'EJJk;@k!}GKmRZ>|cqEXyz@g;KJ_$)yy>W&)CnoViz*Hyo{qva3', b'2`W6~rBe;np;FYbIj(+z$p#}y1^x=A`E6cOKG4N()Ab!~g9J{P6', b'@94*<apT?#02B754e54fp}eeLq_<LFljq#gUSb7h~Iyc#wcPJ!|', b'dEg*^4P9`1cQn%K3P?NvM7^3*v+}E>!LfYq_q~8gfQ1%@&ig69t', b'}Uu%&2tVr*am)iPU<woMDS%Wn|ehU(-TbnqD={f*SorPc5TVk&a', b'sn<e2~$QW~Iki_6UnJ^#C1u^y)<_Wy#J%v}%9nT<rJ3~g}0;Fdm', b'v)xQ(j=a8Q`qH;?k1V&&$g_psfeDx#l`K&hO{SEVwdsOge%4i6!', b'Icb92C2AEo29p1${9OOY-%c%SMm{%Tm@Eaq06bC@T3ylO|^aOB2', b'oA65~Tf!&w$DKA~iD_Z_8=!wz9t-GHqb0_t>gA5+^PuG?dp5WDX', b'g$Zhc5xKo3*;NVzc+Pt9<K<)TwK=fzfDTXsJIrlXBxO8ulxT&RF', b'@_S57t9*SOdJ^{=@gHnda@ESu;L;ZqGo--EM8#y!M_eP4R`YSm-', b'^11L6&3WCO{eg!u)RkWiFi9Y6$^EiMPOhcf%8|<P^^qIK*uxylA', b'iPX~$(W1MB#N-@={n5fDcBXJL5aiY%7<|lY~ls4$8W=&cQTY13)', b'L^@>~>;sw}BDcGh<cuIJm)LGcA?aN+hg$_fFRM6g37tr<yzUBeq', b'#}F;t15hnND@3c9M@yHeLB*k9Bs^775si)3azjf!-LcdGU>VBsp', b'?N2R*J{vx}xtaM&JOhNu!L{PJi3+mISiBvrNknO3CpP*TajP`4w', b'+=3{Z0Ab`HB#^iyxN^-QN*TQFgY&Iv=6dV>yw5iT=CoGL%%LEuB', b'kTjqa=^MPjiAd*Gj^VVA){24_OM^d$-+})>^-3Wd8b<q)~c7tz(', b'$w}3YJ*?&ZARG>`tdB8e<`gsSQu(JPD5aNZ<c=r0IriJ9sD>a^-', b'orln8oU+UILxpkPSQDuPK;`_0zfeRLu)w<LsZ1U{n=Utv9u&X7s', b'<XM{unVTdeT^%7JFKEmA>vNzJjoi(c!l(A9ZE1=wowCy&-Vyy>Y', b'F<HDV&j$%=m6BNG#$jgn79VPLOHSLvs_m)3L=q0aCusoSBC>sjg', b'P+g`L><q^=PF#wJV0y@GyZP{%~Eb0FH0IKpyb{I!p#+7+x7x3Tj', b'd0g;JDfKvm?wJ@XPZXwft7n1J#bnR`V-Z<P{WKZ-a%KT4F}mH^>', b'EDVd9@DA6EP1!^Wh}xgx)};YLPPigo{E{K7E5!bN|?m$!R#n!P2', b'b|Gi13wxGT*ZF=t%V1Sj*>Xr+tx?>)Xz8`a$oWQ0G!=l?jPKup>', b'G9k7Ua>Ep{Jcgs7g#l9Xmv^Hk$N?gx)HhcDz|iE9an|ZEl;rQUK', b'H1~Thm3A~AdIRbSd>}zB4gh+`>kwiYGNUhy!H`Iz<*?m3iaKiC|', b'0$tZ!JunVT68TxfNT)5vuKg`I5ceQf8;ZDLqv@_=UMr+$DvBK$x', b'NeAtIY_;D3A7Xij3Ry5<Bu)NZNlFAhLu+N)&>rypsUPURI=cS_=', b'_R4llaNErK3EK$A?RIYiVp;y=Kc3keGC7LGCX-SI3V_T==h!ITY', b'eK*)%OJKLl#+71X<QQJpZay`Ap0OnXEYOc$B}PfFO1erlZ>mSX<', b'mR+H-VJ4~qTQ7pMF0uGQq-SKLJfDw$@Z5@%H_S=#M5kV%ld`&<|', b'b(D^ftK_B=Hc~y&V6cGsU8H?P2rd0a=^2@Hc*Vd{++qxM?+S&Ho', b'QtKL%|R<dn3qXR;Dk0>)l2sQk#Z^n3d4wVc`dIS9>I#JPaP#@da', b'q<Co3bB2|Ikd3IRdI;aV$xJ)2)WzGb_WL7%X#hy?qRuItOS$zF-', b'Z$%tJLr8id$bbmMcYqs83<gi6FE-7-l=e#;<@E*{@DTg}D`o<q=', b'G2Y&s=d=9YD4Jh$uR<)JjfYRlO~9DjJZvGOle}wFHbP@RbH)GY2', b'Z@ucSWqBF)>J%i<`#qPkxS=n1a#_y9d4MRr^15C@HtoF(GigGiS', b')a;?{K_n9M~P`=4{-5*<JQeZ9VUR#Y%<QN`yWTtmDz)v&0aqly$', b'5cCY|YOg+IJ#+>RKpo+g8Ey%+^RzJc%7$D4`=uV8~a))@l>AcSw', b'W*i&>swIWxbGjAN2`z6xw{|*3*@iBR9&q=3!xlYPPy>ZczpQ@4z', b'MAp9`Mo8K?v^Rlch)XC?p66DDpm+|U_26m_2bz>Ke$W2<uIACO%', b'iKDMRGz~0z*~;Kyst^Lkg8ZGD1wEY>XOi!a^cUVxmC;Lj0^kEXZ', b'EMK|;ds3qni+LQFzO(v$(ZLdIdhMi2BtMnZwY!a>5DR04v(Bf7y', b'HLO?P@qC!j}Lh7p6LW)7SLr!7>NFqW=;zCeDzP?R^UH']))
-_p6debe8 = bytes(_c6debe8 ^ 189 for _c6debe8 in _p6debe8)
-exec(compile(_z6debe8.decompress(_p6debe8), '<obf>', 'exec'))
+import argparse,ast,dis,importlib.util,glob,importlib.metadata,json,marshal,math,os,queue,random,re,shutil,struct,subprocess,sys,threading,time,traceback,types,zipfile,zlib,base64,bz2,lzma,binascii,codecs,io,colorsys,tokenize;VERSION='2.1';TITLE='SATAN MAGIC V.%s'%VERSION;LOGO=[]
+try:import msvcrt
+except ImportError:msvcrt=None
+if getattr(sys,'frozen',False):BASE_DIR=os.path.dirname(sys.executable)
+else:BASE_DIR=os.path.dirname(os.path.abspath(__file__))
+PY=sys.executable;OUT_DIR=os.path.join(BASE_DIR,'tool','satanmagic','out');CONFIG_FILE=os.path.join(BASE_DIR,'satanmagic.json');STARS=['                .       ✦       .         *        .        ','        *           .         ·      .         .           '];COLOR=True;_INITIAL_CP=None
+def setup_console():
+	'Force UTF-8 + VT processing. Survives cp1252 / cp850 consoles.';global _INITIAL_CP
+	for E in(sys.stdout,sys.stderr):
+		try:E.reconfigure(encoding='utf-8',errors='replace')
+		except Exception:pass
+	if os.name=='nt':
+		try:import ctypes as B;A=B.windll.kernel32;_INITIAL_CP=A.GetConsoleOutputCP();A.SetConsoleOutputCP(65001);A.SetConsoleCP(65001)
+		except Exception:pass
+		try:
+			import ctypes as B;A=B.windll.kernel32;C=A.GetStdHandle(-11);D=B.c_uint32()
+			if A.GetConsoleMode(C,B.byref(D)):A.SetConsoleMode(C,D.value|1|4)
+		except Exception:pass
+def restore_console():
+	if os.name=='nt'and _INITIAL_CP:
+		try:import ctypes as A;A.windll.kernel32.SetConsoleOutputCP(_INITIAL_CP);A.windll.kernel32.SetConsoleCP(_INITIAL_CP)
+		except Exception:pass
+	try:sys.stdout.write(reset_color()+'\n');sys.stdout.flush()
+	except Exception:pass
+def clear_screen():
+	if os.name=='nt':os.system('cls')
+	else:sys.stdout.write('\x1b[2J\x1b[H');sys.stdout.flush()
+_FONT_RAW='\nA= ▄▄▄      |▒████▄    |▒██  ▀█▄  |░██▄▄▄▄██ | ▓█   ▓██▒| ▒▒   ▓▒█░|  ▒   ▒▒ ░|  ░   ▒   |      ░  ░|\nB= ▄▄▄▄   |▓█████▄ |▒██▒ ▄██|▒██░█▀  |░▓█  ▀█▓|░▒▓███▀▒|▒░▒   ░ | ░    ░ | ░      |      ░ |\nC= ▄████▄  |▒██▀ ▀█  |▒▓█    ▄ |▒▓▓▄ ▄██▒|▒ ▓███▀ ░|░ ░▒ ▒  ░|  ░  ▒   |░        |░ ░      |░        |\nD=▓█████▄ |▒██▀ ██▌|░██   █▌|░▓█▄   ▌|░▒████▓ | ▒▒▓  ▒ | ░ ▒  ▒ | ░ ░  ░ |   ░    | ░      |\nE=▓█████ |▓█   ▀ |▒███   |▒▓█  ▄ |░▒████▒|░░ ▒░ ░| ░ ░  ░|   ░   |   ░  ░|       |\nF=  █████▒|▓██   ▒ |▒████ ░ |░▓█▒  ░ |░▒█░    | ▒ ░    | ░      | ░ ░    |        |        |\nG=  ▄████ | ██▒ ▀█▒|▒██░▄▄▄░|░▓█  ██▓|░▒▓███▀▒| ░▒   ▒ |  ░   ░ |░ ░   ░ |      ░ |        |\nH= ██░ ██ |▓██░ ██▒|▒██▀▀██░|░▓█ ░██ |░▓█▒░██▓| ▒ ░░▒░▒| ▒ ░▒░ ░| ░  ░░ ░| ░  ░  ░|        |\nI= ██▓|▓██▒|▒██▒|░██░|░██░|░▓  | ▒ ░| ▒ ░| ░  |    |\nJ= ▄▄▄██▀▀▀|   ▒██   |   ░██   |▓██▄██▓  | ▓███▒   | ▒▓▒▒░   | ▒ ░▒░   | ░ ░ ░   | ░   ░   |         |\nK= ██ ▄█▀| ██▄█▒ |▓███▄░ |▓██ █▄ |▒██▒ █▄|▒ ▒▒ ▓▒|░ ░▒ ▒░|░ ░░ ░ |░  ░   |       |\nL= ██▓    |▓██▒    |▒██░    |▒██░    |░██████▒|░ ▒░▓  ░|░ ░ ▒  ░|  ░ ░   |    ░  ░|        |\nM= ███▄ ▄███▓|▓██▒▀█▀ ██▒|▓██    ▓██░|▒██    ▒██ |▒██▒   ░██▒|░ ▒░   ░  ░|░  ░      ░|░      ░   |       ░   |           |\nN= ███▄    █ | ██ ▀█   █ |▓██  ▀█ ██▒|▓██▒  ▐▌██▒|▒██░   ▓██░|░ ▒░   ▒ ▒ |░ ░░   ░ ▒░|   ░   ░ ░ |         ░ |           |\nO= ▒█████  |▒██▒  ██▒|▒██░  ██▒|▒██   ██░|░ ████▓▒░|░ ▒░▒░▒░ |  ░ ▒ ▒░ |░ ░ ░ ▒  |    ░ ░  |         |\nP= ██▓███  |▓██░  ██▒|▓██░ ██▓▒|▒██▄█▓▒ ▒|▒██▒ ░  ░|▒▓▒░ ░  ░|░▒ ░     |░░       |         |         |\nQ=  █████  |▒██▓  ██▒|▒██▒  ██░|░██  █▀ ░|░▒███▒█▄ |░░ ▒▒░ ▒ | ░ ▒░  ░ |   ░   ░ |    ░    |         |\nR= ██▀███  |▓██ ▒ ██▒|▓██ ░▄█ ▒|▒██▀▀█▄  |░██▓ ▒██▒|░ ▒▓ ░▒▓░|  ░▒ ░ ▒░|  ░░   ░ |   ░     |         |\nS=  ██████ |▒██    ▒ |░ ▓██▄   |  ▒   ██▒|▒██████▒▒|▒ ▒▓▒ ▒ ░|░ ░▒  ░ ░|░  ░  ░  |      ░  |         |\nT=▄▄▄█████▓|▓  ██▒ ▓▒|▒ ▓██░ ▒░|░ ▓██▓ ░ |  ▒██▒ ░ |  ▒ ░░   |    ░    |  ░      |         |         |\nU= █    ██ | ██  ▓██▒|▓██  ▒██░|▓▓█  ░██░|▒▒█████▓ |░▒▓▒ ▒ ▒ |░░▒░ ░ ░ | ░░░ ░ ░ |   ░     |         |\nV= ██▒   █▓|▓██░   █▒| ▓██  █▒░|  ▒██ █░░|   ▒▀█░  |   ░ ▐░  |   ░ ░░  |     ░░  |      ░  |     ░   |\nW= █     █░|▓█░ █ ░█░|▒█░ █ ░█ |░█░ █ ░█ |░░██▒██▓ |░ ▓░▒ ▒  |  ▒ ░ ░  |  ░   ░  |    ░    |         |\nX=▒██   ██▒|▒▒ █ █ ▒░|░░  █   ░| ░ █ █ ▒ |▒██▒ ▒██▒|▒▒ ░ ░▓ ░|░░   ░▒ ░| ░    ░  | ░    ░  |         |\nY=▓██   ██▓| ▒██  ██▒|  ▒██ ██░|  ░ ▐██▓░|  ░ ██▒▓░|   ██▒▒▒ | ▓██ ░▒░ | ▒ ▒ ░░  | ░ ░     | ░ ░     |\nZ=▒███████▒|▒ ▒ ▒ ▄▀░|░ ▒ ▄▀▒░ |  ▄▀▒   ░|▒███████▒|░▒▒ ▓░▒░▒|░░▒ ▒ ░ ▒|░ ░ ░ ░ ░|  ░ ░    |░        |\n0= ▄▄▄▄  |▓█████▄|▒██  ▀█|░██▄▄▄█| ▓█   ▓| ▒▒   ▓|  ▒   ▒|  ░   ▒|  █████|       |\n1=    ▄▄|  ▄███|    ███|    ███|    ███|    ███|    ███|    ███|  ▄█████|       |\n.=   |   |   |   |██▓|▒▓▒|░▒ |░  | ░ | ░ |\n = | | | | | | | | |\n';ROWS=10;FONT={}
+for _line in _FONT_RAW.strip('\n').split('\n'):
+	if'='not in _line:continue
+	_ch,_data=_line.split('=',1);FONT[_ch]=_data.split('|')[:ROWS]
+_SQ_PRIO={' ':0,'░':1,'▒':2,'▄':3,'▀':3,'▓':4,'█':5}
+def _squeeze_glyph(glyph,factor):
+	A=factor;B=[]
+	for C in glyph:
+		D=[]
+		for E in range(0,len(C),A):F=C[E:E+A];D.append(max(F,key=lambda c:_SQ_PRIO.get(c,0)))
+		B.append(''.join(D).rstrip())
+	return B
+def render_text(text,factor=1):
+	C=factor;D=[]
+	for G in text.upper():
+		A=FONT.get(G,FONT[' ']);B=max(len(A)for A in A);A=[A.ljust(B)for A in A]
+		if C>1:A=_squeeze_glyph(A,C)
+		B=max(len(A)for A in A)if A else 1;D.append([A.ljust(B)for A in A])
+	E=['']*ROWS
+	for A in D:
+		for F in range(ROWS):E[F]+=A[F]+' '
+	return[A.rstrip()for A in E]
+def _make_satanmagic_logo():
+	'Construit le wordmark SATANMAGIC avec la police pixel deja integree.';E=render_text('SATANMAGIC',factor=2);A=max((len(A)for A in E),default=1);B=[' .       *          .       ✦       .        *'.center(A),'       ·        .          ·       .'.center(A),''];B.extend(B.center(A)for B in E);H=(2,2),(8,4),(15,3),(23,5),(31,2),(39,4),(48,3),(54,2)
+	for C in range(1,6):
+		F=[' ']*A
+		for(I,(G,D))in enumerate(H):
+			if C<=D and G<A:F[G]=('▒'if C<D else'░')if I%2 else'▓'if C<D else'▒'
+		B.append(''.join(F).rstrip())
+	return B
+LOGO=_make_satanmagic_logo()
+def build_banner(title,author,max_width):
+	G=max_width;F=author;E=title;D=1;B=render_text(E,1)
+	while max(len(A)for A in B)>G-2 and D<3:D+=1;B=render_text(E,D)
+	A=max(len(A)for A in B)
+	if A>G-2:return None
+	C=[B.center(A)[:A].rstrip()for B in STARS];C.append('');C+=[B.center(A)for B in B]
+	if F:C+=['',F.center(A)]
+	return C
+def compact_banner(title,author,width):A=width;A=max(24,A);return['',title.center(A).rstrip(),author.center(A).rstrip(),'']
+def rgb_escape(r,g,b):
+	if not COLOR:return''
+	return'\x1b[38;2;%d;%d;%dm'%(r,g,b)
+def reset_color():
+	if not COLOR:return''
+	return'\x1b[0m'
+def bold(s):return s if not COLOR else'\x1b[1m'+s+'\x1b[0m'
+def dim(s):return s if not COLOR else'\x1b[38;2;110;110;110m'+s+'\x1b[0m'
+def blend_color(c1,c2,t):A=c1;t=max(.0,min(1.,t));return int(A[0]+(c2[0]-A[0])*t),int(A[1]+(c2[1]-A[1])*t),int(A[2]+(c2[2]-A[2])*t)
+def gradient(start_color,end_color,steps):A=steps;A=max(1,A);return[blend_color(start_color,end_color,B/max(1,A-1))for B in range(A)]
+THEMES={'Néon':{'banner':((135,206,250),(138,43,226)),'box':((255,140,0),(138,43,226)),'accent':(0,255,255)},'Cyber':{'banner':((0,255,200),(255,0,180)),'box':((255,0,120),(0,200,255)),'accent':(255,80,200)},'Matrix':{'banner':((0,255,70),(0,120,30)),'box':((0,220,60),(0,90,20)),'accent':(120,255,120)},'Feu':{'banner':((255,230,0),(255,30,0)),'box':((255,180,0),(200,0,0)),'accent':(255,200,0)},'Glace':{'banner':((200,240,255),(0,90,200)),'box':((120,200,255),(0,40,120)),'accent':(180,230,255)},'Or':{'banner':((255,240,150),(180,120,0)),'box':((255,210,90),(140,90,0)),'accent':(255,220,120)},'Sang':{'banner':((255,120,120),(120,0,0)),'box':((220,40,40),(60,0,0)),'accent':(255,90,90)},'Rainbow':{'banner':((255,0,0),(150,0,255)),'box':((0,255,200),(255,0,150)),'accent':(255,255,255)},'Monochrome':{'banner':((255,255,255),(90,90,90)),'box':((200,200,200),(70,70,70)),'accent':(220,220,220)}};DEFAULT_THEME='Néon'
+def resolve_theme(name):return THEMES.get(name)or THEMES[DEFAULT_THEME]
+def animate_rainbow(steps=360):
+	A=steps;B=0
+	while True:C,D,E=colorsys.hsv_to_rgb(B%A/float(A),.85,1.);yield(int(C*255),int(D*255),int(E*255));B+=1
+def adjust_brightness(color,factor):A=factor;B,C,D=color;return max(0,min(255,int(B*A))),max(0,min(255,int(C*A))),max(0,min(255,int(D*A)))
+GLITCH_CHARS='@#$%&*+=-?/\\|<>[]{}01'
+def glitch_text(line,intensity):
+	A=''
+	for B in line:
+		if B!=' 'and random.random()<intensity:A+=random.choice(GLITCH_CHARS)
+		else:A+=B
+	return A
+def ascii_glitch_intro(ascii_lines,duration=1.2):
+	A=20;C=max(.01,duration/A);sys.stdout.write('\x1b[2J\x1b[H')
+	for D in range(A):
+		B=D/(A-1);E,F,G=blend_color((138,43,226),(0,120,255),B);sys.stdout.write('\x1b[H')
+		for H in ascii_lines:sys.stdout.write('%s%s%s\n'%(rgb_escape(E,F,G),glitch_text(H,1.-B),reset_color()))
+		sys.stdout.write('\x1b[J');sys.stdout.flush();time.sleep(C)
+	time.sleep(.05)
+def animate_color_cycle(c1,c2,steps=100):
+	C=steps;A,B=0,1
+	while True:
+		yield blend_color(c1,c2,A/max(1,C-1));A+=B
+		if A>=C-1:B=-1
+		elif A<=0:B=1
+def animate_float_cycle(a,b,steps=100):
+	C=steps;A,B=0,1
+	while True:
+		yield a+(b-a)*(A/max(1,C-1));A+=B
+		if A>=C-1:B=-1
+		elif A<=0:B=1
+def edge_mask_for(box_width,box_height,step,frac=.7):A=2*(box_width+box_height-2);B=max(1,int(A*frac));return[(C-step)%A<B for C in range(A)]
+def build_box(title,items,box_width,box_height=None,padding=2):
+	B=box_height;C=max(8,box_width-2);A=[title.center(C)[:C],'─'*C]
+	for D in items:A.append((' '*padding+D).ljust(C)[:C])
+	if B is None:B=len(A)
+	B=max(3,B)
+	if len(A)<B:A+=[' '*C]*(B-len(A))
+	else:A=A[:B]
+	return A
+def _shimmer_text(text,base_rgb,phase,spread=10):
+	B=text;C=len(B)
+	if C==0 or not COLOR:return B
+	E=phase%max(1,C);D=[]
+	for(F,G)in enumerate(B):A=abs(F-E);A=min(A,C-A);H=max(.0,1.-A/max(1,spread));I,J,K=adjust_brightness(base_rgb,.65+.95*H);D.append('%s%s'%(rgb_escape(I,J,K),G))
+	D.append(reset_color());return''.join(D)
+def render_frame(ascii_lines,box,color_escape,edge_mask,box_width,box_height,padding,left_margin=2,box_colors=None,selected_box=None,shimmer_phase=0,pulse=1.,ascii_offset_x=0):
+	K=box_height;H=box_colors;G=edge_mask
+	if H is None:H=[None]
+	B=[]
+	for O in ascii_lines or[]:B.append('%s%s%s%s'%(color_escape,' '*max(0,int(ascii_offset_x)),O,reset_color()))
+	B.append('');C=max(1,box_width-2)
+	for D in range(K+2):
+		F=H[0]if H else None
+		if isinstance(F,list):E=F[min(D,len(F)-1)]
+		elif F is not None:E=F
+		else:E=135,206,250
+		if selected_box is not None:E=adjust_brightness(E,1.05+.35*max(.0,min(1.,pulse)))
+		I=rgb_escape(*E)
+		if D==0:J=['─'if A<len(G)and G[A]else' 'for A in range(C)];B.append('%s╭%s╮%s'%(I,''.join(J),reset_color()))
+		elif D==K+1:
+			J=[]
+			for P in range(C):N=C+(K-1)+(C-P);J.append('─'if N<len(G)and G[N]else' ')
+			B.append('%s╰%s╯%s'%(I,''.join(J),reset_color()))
+		else:
+			Q=box[D-1]if 0<=D-1<len(box)else'';A=Q[:C].ljust(C)
+			if D-1==0 or A.lstrip().startswith('▶'):L=len(A)-len(A.lstrip(' '));M=len(A)-len(A.rstrip(' '));R=A[L:len(A)-M]if M>0 else A[L:];S=_shimmer_text(R,E,shimmer_phase,spread=8);B.append('%s│%s%s%s%s│%s'%(I,' '*L,S,' '*M,'',reset_color()))
+			else:B.append('%s│%s│%s'%(I,A,reset_color()))
+	return'\n'.join(' '*left_margin+A if A else A for A in B)
+ANSI_RE=re.compile('\\x1b\\[[0-9;]*m')
+def strip_ansi(text):return ANSI_RE.sub('',text)
+def fit_line(line,width):
+	"Tronque une ligne à 'width' caractères visibles, codes ANSI préservés.";D=width;A=line
+	if D<=0:return''
+	if len(strip_ansi(A))<=D:return A
+	C=[];F=0;B=0
+	while B<len(A):
+		E=ANSI_RE.match(A,B)
+		if E:C.append(E.group(0));B=E.end();continue
+		if F>=D:break
+		C.append(A[B]);F+=1;B+=1
+	C.append('\x1b[0m');return''.join(C)
+def paint(frame,extra='',width=None):
+	"Redessine l'écran sans laisser de résidus ni de retour à la ligne parasite.";C=extra;A=width
+	try:
+		A=A or shutil.get_terminal_size(fallback=(120,44)).columns;A=max(20,A-1);E=frame+('\n'+C if C else'');D=[]
+		for B in E.split('\n'):B=fit_line(B,A);F=A-len(strip_ansi(B));D.append(B+' '*max(0,F))
+		sys.stdout.write('\x1b[H'+'\n'.join(D)+'\n\x1b[J');sys.stdout.flush()
+	except Exception:pass
+STRING_RE=re.compile(b'[\\x20-\\x7e]{5,}');HUNT_RE=re.compile('licen|licence|trial|essai|expir|serial|activat|valid|demo|limit|unlock|regist|enregistr|hwid|machine.?id|check.?key|crack|keygen|premium|subscri',re.I);HINT_RE=re.compile('licen|licence|trial|essai|activat|auth|valid|demo|premium|subscri|check|key|expir|serial|regist',re.I);VENDOR_ROOTS={'requests','urllib3','certifi','charset_normalizer','idna','setuptools','packaging','pkg_resources','_distutils_hack','distutils','cryptography','PIL','cffi','pycparser','mutagen','webview','pythonnet','clr_loader','clr','pip','wheel','six','yaml','lxml','numpy','pandas','dateutil','babel','tkinter','email','http','urllib','xml','importlib','json','logging','unittest','asyncio'};LICENSE_RE=re.compile('licen[cs]e|trial|expir|serial|activat|regist|enregistr|hwid|machine.?id|subscri|premium|unlock|keygen|crack|check.?key|auth|valid|demo|essai',re.I);LIVE_LINES=[]
+def _emit(msg):
+	'Ajoute une ligne au journal live (thread-safe enough sous GIL).'
+	try:
+		LIVE_LINES.append(str(msg))
+		if len(LIVE_LINES)>800:del LIVE_LINES[:-800]
+	except Exception:pass
+class LiveLog(list):
+	'Liste de rapport qui alimente aussi le panneau de logs live.'
+	def append(A,item):list.append(A,str(item));_emit(item)
+def _module_root(name):A=str(name).replace('\\','/');A=A.split('/')[-1].split(':')[0];return A.split('.')[0].strip().lower()
+PYI_MAGIC=b'MEI\x0c\x0b\n\x0b\x0e';COOKIE_LEN=88;PYC_MAGIC=importlib.util.MAGIC_NUMBER;TOC_TYPES=set('sMmzxbdZtoa');SWAPS=[(b'trial',b'valid'),(b'expired',b'valid  '),(b'expire',b'valid '),(b'demo',b'full'),(b'unlicensed',b'licensed  '),(b'Trial',b'Valid'),(b'DEMO',b'FULL')];PYC_MAGICS={270:b'\x03\xf3\r\n',350:b'\x16\r\r\n',360:b'3\r\r\n',370:b'\xf2\r\r\n',371:b'\xf2\r\r\n',372:b'\xf2\r\r\n',373:b'\xf2\r\r\n',380:b'U\r\r\n',390:b'a\r\r\n',3100:b'o\r\r\n',3110:b'\xa7\r\r\n',3120:b'\xcb\r\r\n',3130:b'\xf3\r\r\n',3140:b'+\x0e\r\n'}
+def pyc_magic_for(pyver):
+	"Retourne le magic .pyc connu, sans fabriquer un en-tete d'une autre version.";A=pyver
+	if not A:return None
+	B=A*10 if A<1000 else A;C=PYC_MAGICS.get(B)
+	if C is not None:return C
+	D=sys.version_info.major*100+sys.version_info.minor;return PYC_MAGIC if B==D else None
+def _has_pyc_header(blob):
+	A=blob
+	if not isinstance(A,(bytes,bytearray))or len(A)<8:return False
+	return bytes(A[:4])in set(PYC_MAGICS.values())|{PYC_MAGIC}
+def _safe_name(name):
+	'Normalise un nom extrait pour eviter les chemins absolus et traversants.';B=str(name or'').replace('\\','/').replace('\x00','_');B=re.sub('^[A-Za-z]:','',B).lstrip('/');C=[]
+	for A in B.split('/'):
+		if not A or A=='.':continue
+		if A=='..':A='_up_'
+		A=A.replace(':','_');C.append(A[:180])
+	return os.path.join(*(C or['unnamed']))
+def _safe_archive_write(root,name,data,max_size=256*1024*1024):
+	"Ecrit une entree d'archive sous root apres validation du chemin et de la taille.";A=data
+	if not isinstance(A,(bytes,bytearray))or len(A)>max_size:raise ValueError('entree d archive trop volumineuse ou invalide')
+	B=os.path.abspath(root);D=_safe_name(name);C=os.path.abspath(os.path.join(B,D))
+	try:
+		if os.path.commonpath((B,C))!=B:raise ValueError('chemin d archive hors du dossier de sortie')
+	except ValueError:raise ValueError('chemin d archive hors du dossier de sortie')
+	_write(C,bytes(A));return C
+def _safe_extract_zip(zf,dest,max_total=512*1024*1024,max_entry=128*1024*1024):
+	'Extraction ZIP bornee; ignore les liens symboliques et chemins dangereux.';B=max_entry;C=0;D=0
+	for A in zf.infolist():
+		if A.is_dir():continue
+		F=A.external_attr>>16&61440
+		if F==40960:continue
+		if A.file_size<0 or A.file_size>B:continue
+		C+=A.file_size
+		if C>max_total:raise ValueError('limite totale d extraction ZIP depassee')
+		E=zf.read(A)
+		if len(E)!=A.file_size:raise ValueError('taille ZIP incoherente')
+		_safe_archive_write(dest,A.filename,E,max_size=B);D+=1
+	return D
+class Entry:
+	__slots__='typ','name','offset','csize','usize','flag'
+	def __init__(A,typ,name,offset,csize,usize,flag):A.typ=typ;A.name=name;A.offset=offset;A.csize=csize;A.usize=usize;A.flag=flag
+	def __repr__(A):return'Entry(%s,%r,%d,%d,%d,%d)'%(A.typ,A.name,A.offset,A.csize,A.usize,A.flag)
+def _entry_from(blob,pos,length):
+	D=length;B=blob;A=pos
+	if D<18:return None
+	E=chr(B[A+17])
+	if E not in TOC_TYPES:return None
+	C=B[A+18:A+D].split(b'\x00',1)[0]
+	if not C or any(A<32 or A>126 for A in C):return None
+	return Entry(E,C.decode('ascii','replace'),int.from_bytes(B[A+4:A+8],'big'),int.from_bytes(B[A+8:A+12],'big'),int.from_bytes(B[A+12:A+16],'big'),B[A+16])
+def _entry_at(blob,pos,limit):
+	C=limit;A=pos
+	if A<0 or A+18>C:return None
+	B=int.from_bytes(blob[A:A+4],'big')
+	if B<18 or A+B>C:return None
+	return _entry_from(blob,A,B)
+def _parse_toc(blob,pos,end):
+	'Retourne (entries, position_fin_reelle).';A=pos;C=[]
+	while A+18<=end:
+		B=int.from_bytes(blob[A:A+4],'big')
+		if B<18 or A+B>end:break
+		D=_entry_from(blob,A,B)
+		if D is None:break
+		C.append(D);A+=B
+	return C,A
+def _candidate_keys(raw,limit=64):'Quelques clés XOR plausibles pour les archives obfusquées.';yield from range(1,min(256,limit))
+def _pyi_cookie_at(blob,pos):
+	B=blob;A=pos
+	if A<0 or A+COOKIE_LEN>len(B)or B[A:A+8]!=PYI_MAGIC:return None
+	C=int.from_bytes(B[A+8:A+12],'big');F=int.from_bytes(B[A+12:A+16],'big');D=int.from_bytes(B[A+16:A+20],'big');E=int.from_bytes(B[A+20:A+24],'big');G=B[A+24:A+COOKIE_LEN].split(b'\x00',1)[0]
+	if not COOKIE_LEN<=C<=len(B):return None
+	if not 0<D<=256*1024*1024:return None
+	if not 200<=E<=4000:return None
+	return C,F,D,E,G
+def _is_plain_toc(blob,pos,end,limit):return _parse_toc(blob,pos,end)[1]==end
+def _pyi_archive(blob):
+	"Localise l'archive PyInstaller. Retourne (base, entries, key, pyver, lib).";A=blob
+	if PYI_MAGIC not in A:raise ValueError('aucune signature PyInstaller (MEI)')
+	L=0;B=len(A)
+	while L<32:
+		B=A.rfind(PYI_MAGIC,0,B)
+		if B<0:break
+		L+=1;M=_pyi_cookie_at(A,B)
+		if M is None:continue
+		N,S,F,G,H=M;O=B+COOKIE_LEN;T=[('pkg',O-N),('post',B+COOKIE_LEN),('pre',B-N)]
+		for(U,C)in T:
+			if C<0:continue
+			D=C+S
+			if D<0 or D+F>O:continue
+			E,I=_parse_toc(A,D,D+F)
+			if E and I==D+F:return C,E,None,G,H
+			P=A[D:D+F]
+			for Q in _candidate_keys(P):
+				J=bytes(A^Q for A in P);E,I=_parse_toc(J,0,len(J))
+				if E and I==len(J):return C,E,Q,G,H
+		K=_toc_before_cookie(A,B)
+		if K:
+			C=_base_from_chain(K)
+			if C is not None:return C,K[1],None,G,H
+	R=_pyi_carve(A)
+	if R:return R
+	raise ValueError('archive PyInstaller illisible (cookie invalide)')
+def _toc_before_cookie(blob,cookie_pos):
+	"Fallback : remonte la chaîne d'entrées qui se termine au cookie.";F=cookie_pos;E=blob;B=F;C=[]
+	for M in range(20000):
+		A=None;G=256
+		while G<=16384 and A is None:
+			I=max(0,B-G)
+			for D in range(B-18,I-1,-1):
+				J=_entry_at(E,D,B)
+				if J is None:continue
+				K=int.from_bytes(E[D:D+4],'big')
+				if D+K==B:A=D;break
+			if A is None:G*=2
+		if A is None:break
+		C.append(A);B=A
+	if not C:return None
+	C.reverse();H,L=_parse_toc(E,C[0],F)
+	if H and L==F:return C[0],H
+	return None
+def _base_from_chain(chain):
+	'Déduit le début des données : la TOC suit immédiatement le dernier blob.';B,D=chain;C=[A.offset+A.csize for A in D if A.csize>0]
+	if not C:return None
+	A=B-max(C)
+	if A<0 or A>B:return None
+	return A
+def _pyi_carve(blob):
+	'Dernier recours : repère PYZ.pyz / PYZ-00.pyz et remonte la TOC.';A=blob
+	for D in(b'PYZ-00.pyz',b'PYZ.pyz'):
+		B=A.find(D)
+		while B>=0:
+			E=B-18;F=_entry_at(A,E,len(A))
+			if F and F.name in('PYZ-00.pyz','PYZ.pyz'):
+				C=_toc_before_cookie(A,E)
+				if C:
+					G=_base_from_chain(C)
+					if G is not None:return G,C[1],None,313,b'python3.dll'
+			B=A.find(D,B+1)
+	return None
+def _decode_python_source(blob):
+	"Decode et valide une source Python sans jamais l'executer.";C=blob
+	if isinstance(C,str):A=C
+	else:
+		try:
+			B=bytes(C)
+			if not B or len(B)>64*1024*1024 or b'\x00'in B[:4096]:return None
+			D,E=tokenize.detect_encoding(io.BytesIO(B).readline);A=B.decode(D)
+		except(SyntaxError,UnicodeDecodeError,LookupError,TypeError,ValueError):return None
+	if not A or'\x00'in A[:4096]:return None
+	try:compile(A,'<python-source-check>','exec',dont_inherit=True)
+	except(SyntaxError,ValueError,TypeError):return None
+	return A
+def _is_valid_pyc_blob(blob):
+	"Confirme qu'un fichier possede un en-tete .pyc et un code object lisible.";A=blob
+	if not isinstance(A,(bytes,bytearray))or len(A)<20:return False
+	B=bytes(A);D=set(PYC_MAGICS.values())|{PYC_MAGIC}
+	if B[:4]not in D:return False
+	for C in(16,12,8):
+		if len(B)<=C:continue
+		try:
+			if isinstance(marshal.loads(B[C:]),types.CodeType):return True
+		except Exception:continue
+	return False
+def _detect_blob(blob,path):
+	A=blob;B=str(path).lower()
+	if PYI_MAGIC in A:
+		try:_pyi_archive(A);return'pyinstaller'
+		except Exception:pass
+	if A[:2]==b'MZ':
+		if B.endswith('.pyd'):return'pyd'
+		return'pe'
+	if A[:4]==b'PYZ\x00':return'pyz'
+	C=A[:4]in set(PYC_MAGICS.values())|{PYC_MAGIC}
+	if B.endswith('.pyc')or C:return'pyc'if _has_pyc_header(A)else'unknown'
+	if A[:4]==b'PK\x03\x04':return'zip'
+	if _decode_python_source(A)is not None:return'py'
+	return'unknown'
+_LAUNCHER_SENTINEL='CRACK BY SATAN launcher';_LAUNCHER_CODE='#!/usr/bin/env python3\n# CRACK BY SATAN launcher (auto-generated)\n# Reorganise le dossier cracke puis lance l\'application.\n#   python main.py              -> reorganise + lance l\'entree detectee\n#   python main.py fichier.py   -> reorganise + lance ce fichier\nimport os\nimport sys\nimport glob\nimport runpy\nimport shutil\nimport subprocess\nimport importlib.util\nimport importlib.machinery\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nNAME = os.path.basename(HERE)\nSTDLIB = set(getattr(sys, \'stdlib_module_names\', ()))\nSTDLIB_DIRS = {\'_pyrepl\', \'pydoc_data\', \'site-packages\', \'dist-packages\',\n               \'__pycache__\', \'_distutils_hack\'}\nSPECIAL = {\'_pyc\', \'_data\', \'_strings\', \'asar\', \'__pycache__\'}\nENTRY_STEMS = {\'app\', \'main\', \'__main__\', \'run\', \'start\', \'launcher\',\n               \'launch\', \'gui\', \'ui\', \'index\', \'entry\', \'_app_main\', \'app_main\'}\nMAGIC_VER = {\n    b\'\\xf2\\x0d\\x0d\\x0a\': \'3.7\',\n    b\'\\x55\\x0d\\x0d\\x0a\': \'3.8\',\n    b\'\\x61\\x0d\\x0d\\x0a\': \'3.9\',\n    b\'\\x6f\\x0d\\x0d\\x0a\': \'3.10\',\n    b\'\\xa7\\x0d\\x0d\\x0a\': \'3.11\',\n    b\'\\xcb\\x0d\\x0d\\x0a\': \'3.12\',\n    b\'\\xf3\\x0d\\x0d\\x0a\': \'3.13\',\n    b\'\\x2b\\x0e\\x0d\\x0a\': \'3.14\',\n}\n\ndef _find_python(ver):\n    try:\n        r = subprocess.run([\'py\', \'-%s\' % ver, \'-c\', \'import sys;print(sys.executable)\'],\n                           capture_output=True, text=True, timeout=10)\n        for line in (r.stdout or \'\').strip().splitlines():\n            line = line.strip()\n            if line and os.path.isfile(line):\n                return line\n    except Exception:\n        pass\n    la = os.environ.get(\'LOCALAPPDATA\', \'\')\n    cands = []\n    if la:\n        cands.append(os.path.join(la, \'Programs\', \'Python\', \'Python\' + ver.replace(\'.\', \'\'), \'python.exe\'))\n    cands.append(\'C:\\\\Python\' + ver.replace(\'.\', \'\') + \'\\\\python.exe\')\n    pf = os.environ.get(\'ProgramFiles\', \'\')\n    if pf:\n        cands.append(os.path.join(pf, \'Python\' + ver.replace(\'.\', \'\'), \'python.exe\'))\n    for c in cands:\n        if os.path.isfile(c):\n            return c\n    for name in (\'python\' + ver, \'python\' + ver.replace(\'.\', \'\')):\n        w = shutil.which(name)\n        if w:\n            return w\n    return None\n\ndef _parts(p):\n    return os.path.relpath(p, HERE).replace(\'\\\\\', \'/\').split(\'/\')\n\ndef _reorganize(root):\n    if not os.path.isdir(root):\n        return 0\n    moved = 0\n    for _ in range(3):\n        changed = 0\n        for dirpath, dirs, _files in os.walk(root):\n            for d in list(dirs):\n                if d in SPECIAL:\n                    continue\n                pkgdir = os.path.join(dirpath, d)\n                for ext in (\'.pyc\', \'.py\'):\n                    flat = os.path.join(dirpath, d + ext)\n                    init = os.path.join(pkgdir, \'__init__\' + ext)\n                    if os.path.isfile(flat):\n                        try:\n                            if not os.path.exists(init):\n                                os.replace(flat, init)\n                            else:\n                                os.remove(flat)\n                            changed += 1\n                        except Exception:\n                            pass\n                try:\n                    has_mod = any(fn.endswith((\'.py\', \'.pyc\')) for fn in os.listdir(pkgdir))\n                except Exception:\n                    has_mod = False\n                if has_mod and not any(os.path.isfile(os.path.join(pkgdir, \'__init__\' + ext))\n                                       for ext in (\'.py\', \'.pyc\')):\n                    try:\n                        open(os.path.join(pkgdir, \'__init__.py\'), \'w\').close()\n                        changed += 1\n                    except Exception:\n                        pass\n        moved += changed\n        if not changed:\n            break\n    return moved\n\ndef _merge_native():\n    """Fusionne les extensions natives de _data dans _pyc pour les packages communs."""\n    data = os.path.join(HERE, \'_data\')\n    pyc = os.path.join(HERE, \'_pyc\')\n    if not (os.path.isdir(data) and os.path.isdir(pyc)):\n        return 0\n    copied = 0\n    try:\n        tops = os.listdir(data)\n    except Exception:\n        return 0\n    for top in tops:\n        src_base = os.path.join(data, top)\n        dst_base = os.path.join(pyc, top)\n        flat = os.path.join(pyc, top + \'.pyc\')\n        if not os.path.exists(dst_base) and os.path.isdir(src_base) and os.path.isfile(flat):\n            try:\n                os.makedirs(dst_base)\n                os.replace(flat, os.path.join(dst_base, \'__init__.pyc\'))\n            except Exception:\n                pass\n        if not os.path.exists(dst_base):\n            continue\n        if os.path.isdir(src_base):\n            for dirpath, _dirs, files in os.walk(src_base):\n                rel = os.path.relpath(dirpath, data)\n                dst_dir = os.path.join(pyc, rel)\n                for f in files:\n                    sp = os.path.join(dirpath, f)\n                    dp = os.path.join(dst_dir, f)\n                    if os.path.exists(dp):\n                        continue\n                    try:\n                        if not os.path.isdir(dst_dir):\n                            os.makedirs(dst_dir)\n                        shutil.copy2(sp, dp)\n                        copied += 1\n                    except Exception:\n                        pass\n        elif os.path.isfile(src_base):\n            try:\n                if not os.path.exists(dst_base):\n                    shutil.copy2(src_base, dst_base)\n                    copied += 1\n            except Exception:\n                pass\n    return copied\n\n\n_DLL_HANDLES = []\n\n\ndef _add_dll_dirs():\n    """Ajoute _data/_pyc et chaque dossier contenant un .pyd/.dll a la recherche DLL."""\n    if os.name != \'nt\' or not hasattr(os, \'add_dll_directory\'):\n        return\n    dirs = []\n    seen = set()\n    for base in (os.path.join(HERE, \'_data\'), os.path.join(HERE, \'_pyc\'), HERE):\n        if os.path.isdir(base) and base not in seen:\n            seen.add(base)\n            dirs.append(base)\n    for base in (os.path.join(HERE, \'_pyc\'), os.path.join(HERE, \'_data\')):\n        if not os.path.isdir(base):\n            continue\n        for dirpath, _dirs, files in os.walk(base):\n            if dirpath in seen:\n                continue\n            if any(f.lower().endswith((\'.pyd\', \'.dll\')) for f in files):\n                seen.add(dirpath)\n                dirs.append(dirpath)\n    cur = os.environ.get(\'PATH\', \'\')\n    parts = cur.split(os.pathsep) if cur else []\n    missing = [d for d in dirs if d not in parts]\n    if missing:\n        new_path = os.pathsep.join(missing + parts)\n        if len(new_path) < 30000:\n            os.environ[\'PATH\'] = new_path\n    for d in dirs:\n        try:\n            _DLL_HANDLES.append(os.add_dll_directory(d))\n        except Exception:\n            pass\n\n\n\ndef _app_root():\n    try:\n        root_py = [f for f in os.listdir(HERE)\n                   if f.lower().endswith((\'.py\', \'.pyc\')) and f.lower() != \'main.py\'\n                   and os.path.isfile(os.path.join(HERE, f))]\n    except Exception:\n        root_py = []\n    if root_py:\n        return HERE\n    try:\n        subs = [d for d in os.listdir(HERE)\n                if d not in SPECIAL and os.path.isdir(os.path.join(HERE, d))]\n    except Exception:\n        subs = []\n    if len(subs) == 1:\n        return os.path.join(HERE, subs[0])\n    return HERE\n\ndef _setup():\n    root = _app_root()\n    _merge_native()\n    _reorganize(os.path.join(HERE, \'_pyc\'))\n    _reorganize(root)\n    if root != HERE:\n        _reorganize(HERE)\n    return root\n\ndef _is_junk(p):\n    if os.path.abspath(p) == os.path.abspath(__file__):\n        return True\n    parts = _parts(p)\n    stem = os.path.splitext(parts[-1])[0]\n    if stem.lower().startswith((\'pyi_\', \'pyimod\', \'pyiboot\')):\n        return True\n    idx = 1 if parts and parts[0] in (\'_pyc\', \'_data\', \'asar\') else 0\n    if idx < len(parts):\n        root = os.path.splitext(parts[idx])[0]\n        if root in STDLIB_DIRS or root in STDLIB:\n            return True\n    for d in parts[:-1]:\n        if d in STDLIB_DIRS:\n            return True\n    return False\n\ndef _marker(p):\n    try:\n        if p.lower().endswith(\'.py\'):\n            with open(p, \'r\', encoding=\'utf-8\', errors=\'ignore\') as f:\n                t = f.read()\n            return (\'__main__\' in t, \'__name__\' in t, len(t))\n        with open(p, \'rb\') as f:\n            b = f.read()\n        return (b\'__main__\' in b, b\'__name__\' in b, len(b))\n    except Exception:\n        return (False, False, 0)\n\ndef _score(p):\n    parts = _parts(p)\n    stem = os.path.splitext(parts[-1])[0]\n    has_main, has_name, size = _marker(p)\n    norm = \'\'.join(c for c in NAME.lower() if c.isalnum())\n    st = \'\'.join(c for c in stem.lower() if c.isalnum())\n    low = stem.lower()\n    s = 0.0\n    if low.startswith(\'_app_main\') or low.startswith(\'app_main\'):\n        s += 200\n    if st and norm and (st == norm or st.startswith(norm) or norm.startswith(st)):\n        s += 120\n    if low.startswith(\'patched_\'):\n        s += 70\n    if low in ENTRY_STEMS:\n        s += 60\n    if has_main and has_name:\n        s += 80\n    elif has_main:\n        s += 30\n    s -= 5 * (len(parts) - 1)\n    s += min(30.0, size / 20000.0)\n    if os.path.exists(os.path.splitext(p)[0] + \'.dis.txt\'):\n        s += 25\n    return s\n\ndef _files(root):\n    out = []\n    for base in (root, os.path.join(HERE, \'_pyc\'), HERE):\n        if os.path.isdir(base):\n            for ext in (\'.py\', \'.pyc\'):\n                out += glob.glob(os.path.join(base, \'**\', \'*\' + ext), recursive=True)\n    seen = set()\n    uniq = []\n    for p in out:\n        ap = os.path.abspath(p)\n        if ap not in seen and not _is_junk(p):\n            seen.add(ap)\n            uniq.append(p)\n    return uniq\n\ndef _pick(root):\n    for ext in (\'.py\', \'.pyc\'):\n        keep = os.path.join(root, \'_app_main\' + ext)\n        if os.path.isfile(keep):\n            if keep.lower().endswith(\'.py\'):\n                try:\n                    with open(keep, \'r\', encoding=\'utf-8\', errors=\'ignore\') as f:\n                        t = f.read(8000)\n                    if _is_launcher_text(t):\n                        continue\n                except Exception:\n                    pass\n            return keep\n    files = _files(root)\n    if not files:\n        return None\n    return max(files, key=_score)\n\nSENTINEL = \'CRACK BY SATAN launcher\'\n\n\ndef _is_launcher_text(text):\n    return (SENTINEL in text) or (\'def _setup()\' in text and \'def _pick(root)\' in text)\n\n\ndef _run(root, path):\n    try:\n        if hasattr(sys.stdout, \'reconfigure\'):\n            sys.stdout.reconfigure(encoding=\'utf-8\', errors=\'replace\')\n        if hasattr(sys.stderr, \'reconfigure\'):\n            sys.stderr.reconfigure(encoding=\'utf-8\', errors=\'replace\')\n    except Exception:\n        pass\n    if os.name == \'nt\':\n        try:\n            import ctypes\n            ctypes.windll.kernel32.SetConsoleOutputCP(65001)\n            ctypes.windll.kernel32.SetConsoleCP(65001)\n        except Exception:\n            pass\n    _add_dll_dirs()\n    folder = os.path.dirname(path)\n    for d in reversed((folder, os.path.join(HERE, \'_pyc\'), HERE, root,\n                       os.path.join(HERE, \'_data\'))):\n        if os.path.isdir(d) and d not in sys.path:\n            sys.path.insert(0, d)\n    sys.argv = [path]\n    if path.lower().endswith(\'.py\'):\n        runpy.run_path(path, run_name=\'__main__\')\n    else:\n        try:\n            with open(path, \'rb\') as f:\n                magic = f.read(4)\n        except Exception:\n            magic = importlib.util.MAGIC_NUMBER\n        if magic != importlib.util.MAGIC_NUMBER:\n            ver = MAGIC_VER.get(magic)\n            if ver:\n                if os.environ.get(\'SATANMAGIC_REEXEC\') != ver:\n                    interp = _find_python(ver)\n                    if interp and os.path.abspath(interp) != os.path.abspath(sys.executable):\n                        os.environ[\'SATANMAGIC_REEXEC\'] = ver\n                        os.environ[\'PYTHONUTF8\'] = \'1\'\n                        os.environ[\'PYTHONIOENCODING\'] = \'utf-8:replace\'\n                        os.execv(interp, [interp, os.path.abspath(__file__)] + sys.argv[1:])\n                print(\'[main.py] ce build est compile pour Python %s\' % ver)\n                print(\'[main.py] interpreteur actuel : %d.%d\' % (sys.version_info[0], sys.version_info[1]))\n                print(\'[main.py] installe Python %s ou lance : py -%s "%s"\' % (ver, ver, os.path.abspath(__file__)))\n                sys.exit(2)\n        name = \'__main__\'\n        loader = importlib.machinery.SourcelessFileLoader(name, path)\n        spec = importlib.util.spec_from_loader(name, loader)\n        mod = importlib.util.module_from_spec(spec)\n        sys.modules[name] = mod\n        loader.exec_module(mod)\n\ndef _tree():\n    for root, dirs, files in os.walk(HERE):\n        dirs[:] = [d for d in dirs if not d.startswith(\'__\')]\n        for f in sorted(files):\n            print(\'  \' + os.path.relpath(os.path.join(root, f), HERE))\n\nif __name__ == \'__main__\':\n    print(\'[main.py] CRACK BY SATAN\')\n    root = _setup()\n    if len(sys.argv) > 1 and os.path.exists(sys.argv[1]):\n        target = sys.argv[1]\n    else:\n        target = _pick(root)\n    if not target:\n        print(\'[main.py] aucun point d entree dans\', HERE)\n        print(\'fichiers recuperes :\')\n        _tree()\n        sys.exit(1)\n    print(\'[main.py] entree detectee :\', os.path.relpath(target, HERE))\n    _run(root, target)\n';_LAUNCHER_PATCH="\ndef _score(p):\n    parts = _parts(p)\n    stem = os.path.splitext(parts[-1])[0]\n    has_main, has_name, size = _marker(p)\n    parent = os.path.basename(os.path.dirname(HERE))\n\n    def _norm(x):\n        return ''.join(c for c in str(x).lower() if c.isalnum())\n\n    norm = _norm(NAME)\n    pnorm = _norm(parent)\n    st = _norm(stem)\n    low = stem.lower()\n    s = 0.0\n    if low.startswith('_app_main') or low.startswith('app_main'):\n        s += 500\n    if st and ((pnorm and (st == pnorm or pnorm.startswith(st) or st.startswith(pnorm)))\n               or (norm and (st == norm or norm.startswith(st) or st.startswith(norm)))):\n        s += 300\n    if low.startswith('patched_'):\n        s += 80\n    if low in ENTRY_STEMS:\n        s += 70\n    if has_main and has_name:\n        s += 80\n    elif has_main:\n        s += 30\n    if stem.lower() in VENDOR_STEMS:\n        s -= 400\n    s -= 5 * (len(parts) - 1)\n    s += min(30.0, size / 20000.0)\n    return s\n\n\ndef _pick(root):\n    for ext in ('.py', '.pyc'):\n        keep = os.path.join(root, '_app_main' + ext)\n        if os.path.isfile(keep):\n            try:\n                with open(keep, 'r', encoding='utf-8', errors='ignore') as f:\n                    t = f.read(8000)\n                if _is_launcher_text(t):\n                    continue\n            except Exception:\n                pass\n            return keep\n    files = [p for p in _files(root)\n             if os.path.splitext(os.path.basename(p))[0].lower() not in VENDOR_STEMS]\n    if not files:\n        files = _files(root)\n    if not files:\n        return None\n    return max(files, key=_score)\n\n\nVENDOR_STEMS = {'typing_extensions', 'socks', 'bcrypt', 'certifi',\n                'charset_normalizer', 'requests', 'urllib3', 'cryptography',\n                'setuptools', 'packaging', 'idna', 'pip', 'wheel', 'six',\n                'yaml', 'lxml', 'numpy', 'pandas', 'dateutil', 'babel',\n                'pkg_resources', 'distutils', '_distutils_hack', 'clr_loader',\n                'clr', 'webview', 'pil'}\n";_LAUNCHER_CODE=_LAUNCHER_CODE.replace("if __name__ == '__main__':",_LAUNCHER_PATCH+"\nif __name__ == '__main__':")
+def _is_launcher_text(text):A=text;return _LAUNCHER_SENTINEL in A or'def _setup()'in A and'def _pick(root)'in A
+def write_launcher(dest):
+	'Ecrit un main.py reorganisateur + lanceur. Preserve un vrai main.py en _app_main.py.';A=os.path.join(dest,'main.py');B=os.path.join(dest,'_app_main.py')
+	try:
+		if os.path.isfile(A):
+			D=''
+			try:
+				with open(A,'r',encoding='utf-8',errors='ignore')as C:D=C.read(8000)
+			except Exception:D=''
+			if not _is_launcher_text(D)and not os.path.exists(B):
+				try:os.replace(A,B)
+				except Exception:pass
+		if os.path.isfile(B):
+			try:
+				with open(B,'r',encoding='utf-8',errors='ignore')as C:E=C.read(8000)
+				if _is_launcher_text(E):os.remove(B)
+			except Exception:pass
+		with open(A,'w',encoding='utf-8')as C:C.write(_LAUNCHER_CODE)
+	except Exception:pass
+	return A
+_ORG_GENERATED={'main.py','source.py','rapport.txt','CRACK_BY_SATAN.txt','dossiers.txt','analyse.txt','strings.txt'}
+def _link_file(src,dst):
+	'Hardlink si possible, sinon copie. Retourne True si cree.';A=dst
+	try:
+		if os.path.exists(A):return False
+		B=os.path.dirname(A)
+		if B:os.makedirs(B,exist_ok=True)
+		try:os.link(src,A)
+		except Exception:shutil.copy2(src,A)
+		return True
+	except Exception:return False
+def _mirror_tree(src,dst):
+	A=src;B=0
+	if not os.path.isdir(A):return 0
+	for(C,H,G)in os.walk(A):
+		D=os.path.relpath(C,A);E=dst if D=='.'else os.path.join(dst,D)
+		try:os.makedirs(E,exist_ok=True)
+		except Exception:continue
+		for F in G:
+			if _link_file(os.path.join(C,F),os.path.join(E,F)):B+=1
+	return B
+def _collect_sources(dest,skip_dirs):
+	B=[]
+	for(E,C,F)in os.walk(dest):
+		C[:]=[A for A in C if A not in skip_dirs and A not in('_data','_build','__pycache__')]
+		for A in F:
+			if not A.lower().endswith('.py'):continue
+			if A in _ORG_GENERATED:continue
+			D=os.path.join(E,A)
+			try:
+				if os.path.getsize(D)==0:continue
+			except OSError:continue
+			B.append(D)
+	return B
+def _collect_disasm(dest):
+	A=[];C=os.path.join(dest,'_disasm')
+	for(D,F,E)in os.walk(C):
+		for B in E:
+			if B.lower().endswith('.dis.txt'):A.append(os.path.join(D,B))
+	return A
+def organize_output(dest,stem,kind=None):
+	'Cree crack_<stem>/ (main.py) et source_<stem>/ + source.py.';I=stem;A=dest;I=I or'crack';D=os.path.join(A,'crack_'+I);B=os.path.join(A,'source_'+I);os.makedirs(D,exist_ok=True)
+	for N in('_pyc','_data'):_mirror_tree(os.path.join(A,N),os.path.join(D,N))
+	for J in os.listdir(A):
+		C=os.path.join(A,J)
+		if not os.path.isfile(C):continue
+		if J in _ORG_GENERATED or J.lower().endswith('.txt'):continue
+		_link_file(C,os.path.join(D,J))
+	write_launcher(D)
+	if os.path.isdir(B):shutil.rmtree(B,ignore_errors=True)
+	os.makedirs(B,exist_ok=True);R={os.path.basename(D),os.path.basename(B)};F=[]
+	for C in _collect_sources(A,R):
+		E=os.path.relpath(C,A)
+		try:
+			with open(C,'r',encoding='utf-8',errors='replace')as M:G=M.read()
+		except Exception:continue
+		if not G.strip():continue
+		K=E
+		if K.startswith('_pyc'+os.sep):K=K[len('_pyc'+os.sep):]
+		O=os.path.join(B,K)
+		try:
+			P=os.path.dirname(O)
+			if P:os.makedirs(P,exist_ok=True)
+			shutil.copy2(C,O)
+		except Exception:pass
+		F.append((E,G,'source'))
+	S=set(os.path.splitext(os.path.basename(A))[0].lower()for(A,B,C)in F)
+	for C in _collect_disasm(A):
+		E=os.path.relpath(C,A);T=os.path.basename(E).replace('.dis.txt','').lower()
+		if T in S:continue
+		try:
+			with open(C,'r',encoding='utf-8',errors='replace')as M:G=M.read()
+		except Exception:continue
+		Q='\n'.join(A if A.startswith('#')else'# '+A for A in G.splitlines())
+		try:_write_text(os.path.join(B,os.path.basename(E).replace('.dis.txt','.dis.py')),Q)
+		except Exception:pass
+		F.append((E,Q,'disasm'))
+	H=['"""','SATAN MAGIC - source reconstruite','cible : %s'%I,'fichiers : %d'%len(F),'"""','']
+	for(E,G,V)in sorted(F,key=lambda item:item[0]):
+		H.append('# '+'='*72);H.append('# FILE: '+E.replace('\\','/'));H.append('# '+'='*72);H.append(G)
+		if not G.endswith('\n'):H.append('')
+		H.append('')
+	L=os.path.join(A,'source.py');_write_text(L,'\n'.join(H));_link_file(L,os.path.join(B,'source.py'));U=['SATAN MAGIC - resultat','='*24,'',"Dossier crack (lance l'app) :",'  %s'%D,'  -> python main.py','','Dossier source (modules .py) :','  %s'%B,'','Source complete (un seul fichier) :','  %s'%L,'','Extraction brute : _pyc / _data / _disasm / _strings','Rapport : rapport.txt','','Fichiers source recuperes : %d'%len(F)];_write_text(os.path.join(A,'dossiers.txt'),'\n'.join(U));_emit('  dossier crack : %s'%D);_emit('  dossier source : %s'%B);return{'crack':D,'source':B,'source_py':L,'files':len(F)}
+def prune_stdlib(pyc_dir,report=None):
+	'Supprime les modules stdlib/techniques extraits pour alleger le dossier.';E=report;C=pyc_dir;F=set(getattr(sys,'stdlib_module_names',()));B=0
+	if not os.path.isdir(C):return 0
+	for A in list(os.listdir(C)):
+		D=os.path.join(C,A);G=A[:-4]if A.lower().endswith('.pyc')else os.path.splitext(A)[0]
+		try:
+			if os.path.isdir(D):
+				if A in F or A in('_pyrepl','site-packages','dist-packages'):shutil.rmtree(D,ignore_errors=True);B+=1
+			elif A.lower().endswith(('.pyc','.py')):
+				if G in F or G.startswith(('pyi_','pyimod','pyiboot')):os.remove(D);B+=1
+		except Exception:pass
+	if E is not None and B:E.append('  nettoyage : %d entrees stdlib/techniques supprimees'%B)
+	return B
+def fix_packages(pyc_dir,report=None):
+	'Reorganise : <pkg>.pyc -> <pkg>/__init__.pyc et cree les __init__ manquants.';G=report;F=pyc_dir;A=0
+	if not os.path.isdir(F):return 0
+	L={'_pyc','_data','_strings','asar','__pycache__'}
+	for N in range(3):
+		B=0
+		for(H,M,O)in os.walk(F):
+			for D in list(M):
+				if D in L:continue
+				C=os.path.join(H,D)
+				for I in('.pyc','.py'):
+					E=os.path.join(H,D+I);J=os.path.join(C,'__init__'+I)
+					if os.path.isfile(E):
+						try:
+							if not os.path.exists(J):os.replace(E,J)
+							else:os.remove(E)
+							B+=1
+						except Exception:pass
+				try:K=any(A.endswith(('.py','.pyc'))for A in os.listdir(C))
+				except Exception:K=False
+				if K and not any(os.path.isfile(os.path.join(C,'__init__'+A))for A in('.py','.pyc')):
+					try:open(os.path.join(C,'__init__.py'),'w').close();B+=1
+					except Exception:pass
+		A+=B
+		if not B:break
+	if G is not None and A:G.append('  reorganisation : %d deplacements/init corriges'%A)
+	return A
+def merge_native(folder,report=None):
+	'Copie les extensions natives (.pyd/.dll/data) de _data dans _pyc\n    pour chaque package qui existe des deux cotes (cryptography, PIL, webview...).';I=report;H=folder;D=os.path.join(H,'_data');E=os.path.join(H,'_pyc')
+	if not(os.path.isdir(D)and os.path.isdir(E)):return 0
+	A=0
+	try:N=os.listdir(D)
+	except Exception:return 0
+	for F in N:
+		C=os.path.join(D,F);B=os.path.join(E,F);J=os.path.join(E,F+'.pyc')
+		if not os.path.exists(B)and os.path.isdir(C)and os.path.isfile(J):
+			try:os.makedirs(B);os.replace(J,os.path.join(B,'__init__.pyc'))
+			except Exception:pass
+		if not os.path.exists(B):continue
+		if os.path.isdir(C):
+			for(K,R,O)in os.walk(C):
+				P=os.path.relpath(K,D);G=os.path.join(E,P)
+				for L in O:
+					Q=os.path.join(K,L);M=os.path.join(G,L)
+					if os.path.exists(M):continue
+					try:
+						if not os.path.isdir(G):os.makedirs(G)
+						shutil.copy2(Q,M);A+=1
+					except Exception:pass
+		elif os.path.isfile(C):
+			try:
+				if not os.path.exists(B):shutil.copy2(C,B);A+=1
+			except Exception:pass
+	if A:
+		_emit('  natifs fusionnes : %d fichiers'%A)
+		if I is not None:I.append('  natifs fusionnes : %d fichiers'%A)
+	return A
+def verify_dossier(dest,report=None):
+	'Detecte les .pyc malformes (mauvais magic / vides) et les met en quarantaine.';C=report;E=os.path.join(dest,'_pyc')
+	if not os.path.isdir(E):return 0
+	F=set(PYC_MAGICS.values());F.add(PYC_MAGIC);B=[]
+	for(I,N,J)in os.walk(E):
+		for G in J:
+			if not G.lower().endswith('.pyc'):continue
+			A=os.path.join(I,G)
+			try:
+				if os.path.getsize(A)<17:B.append(A);continue
+				with open(A,'rb')as K:
+					if K.read(4)not in F:B.append(A)
+			except Exception:B.append(A)
+	if not B:
+		_emit('  verification : dossier propre (0 fichier malforme)')
+		if C is not None:C.append('  verification : dossier propre (0 fichier malforme)')
+		return 0
+	L=os.path.join(dest,'_quarantine');D=0
+	for A in B:
+		try:M=os.path.relpath(A,E);H=os.path.join(L,M);os.makedirs(os.path.dirname(H),exist_ok=True);os.replace(A,H);D+=1
+		except Exception:pass
+	if C is not None:C.append('  verification : %d .pyc malforme(s) -> _quarantine'%D)
+	_emit('  verification : %d .pyc malforme(s) -> _quarantine'%D);return D
+def clean_junk(dest):
+	'Range les vieux .dis.txt hors de _pyc (dossier _disasm).';B=os.path.join(dest,'_pyc');F=os.path.join(dest,'_disasm');A=0
+	if not os.path.isdir(B):return 0
+	for(G,J,H)in os.walk(B):
+		for C in H:
+			if not C.lower().endswith('.dis.txt'):continue
+			D=os.path.join(G,C);I=os.path.relpath(D,B);E=os.path.join(F,I)
+			try:os.makedirs(os.path.dirname(E),exist_ok=True);os.replace(D,E);A+=1
+			except Exception:pass
+	if A:_emit('  rangement : %d .dis.txt -> _disasm'%A)
+	return A
+def finalize(dest,path,kind,report=None):
+	'Assure un fichier lancable + main.py + dossiers crack/source.';F=kind;D=report;B=path;A=dest
+	try:
+		if F=='py':C=os.path.basename(B);G=os.path.join(A,'patched_'+C);I=_read(G)if os.path.isfile(G)else _read(B);_write(os.path.join(A,C),I)
+		elif F=='pyc':
+			C=os.path.basename(B);J=os.path.splitext(C)[0]
+			if not os.path.isfile(os.path.join(A,J+'.py')):
+				H=os.path.join(A,C)
+				if not os.path.exists(H):_write(H,_read(B))
+	except Exception:pass
+	try:fix_packages(os.path.join(A,'_pyc'))
+	except Exception:pass
+	try:merge_native(A)
+	except Exception:pass
+	try:clean_junk(A)
+	except Exception:pass
+	try:verify_dossier(A)
+	except Exception:pass
+	_emit('  generation du main.py ...');K=write_launcher(A)
+	try:
+		E=organize_output(A,os.path.splitext(os.path.basename(B))[0],F)
+		if D is not None and E:D.append('  dossier crack : %s'%E['crack']);D.append('  dossier source : %s'%E['source']);D.append('  source complete : %s'%E['source_py'])
+	except Exception as L:_emit('  organisation : %s'%L)
+	return K
+def _prepare(path,out_dir):
+	A=path
+	if not os.path.exists(A):raise FileNotFoundError('introuvable : %s'%A)
+	B=os.path.join(out_dir,os.path.splitext(os.path.basename(A))[0]);os.makedirs(B,exist_ok=True)
+	try:_write_dependencies_inventory(B)
+	except Exception:pass
+	return B
+def _read(path):
+	with open(path,'rb')as A:return A.read()
+def _write(path,data):
+	A=path;os.makedirs(os.path.dirname(os.path.abspath(A))or'.',exist_ok=True)
+	with open(A,'wb')as B:B.write(data)
+	return A
+def _pyz_items(toc):
+	B=toc;C=[]
+	if isinstance(B,dict):
+		for(D,A)in B.items():C.append((str(D),A))
+	elif isinstance(B,(list,tuple)):
+		for E in B:
+			if isinstance(E,(list,tuple))and len(E)==2:
+				D,A=E
+				if isinstance(A,(list,tuple))and len(A)>=3:C.append((str(D),A))
+	return C
+def _extract_pyz(data,pyc_dir,pyver=None,report=None):
+	L=pyver;K=pyc_dir;E=report;B=data
+	if B[:4]!=b'PYZ\x00':return 0
+	try:
+		G=int.from_bytes(B[8:12],'big')
+		if G<12 or G>=len(B):return 0
+		O=marshal.loads(B[G:])
+	except Exception:return 0
+	H=pyc_magic_for(L);M=0;A=0;P=os.path.join(os.path.dirname(K),'_marshal')
+	for(Q,C)in _pyz_items(O):
+		try:
+			if not isinstance(C,(list,tuple))or len(C)<3:A+=1;continue
+			T,F,I=int(C[0]),int(C[1]),int(C[2])
+			if F<12 or I<=0 or F+I>len(B):A+=1;continue
+			R=B[F:F+I];J=zlib.decompressobj();D=J.decompress(R,128*1024*1024+1)
+			if len(D)>128*1024*1024 or J.unconsumed_tail:A+=1;continue
+			D+=J.flush()
+			if len(D)>128*1024*1024:A+=1;continue
+			N=_safe_name(str(Q).replace('.','/')+'.pyc')
+			if H is not None:_safe_archive_write(K,N,H+b'\x00'*12+D)
+			else:S=os.path.splitext(N)[0]+'.marshal';_safe_archive_write(P,S,D)
+			M+=1
+		except Exception:A+=1;continue
+	if E is not None and A:E.append('  PYZ : %d entree(s) ignoree(s) (format, chemin, taille ou compression).'%A)
+	if E is not None and H is None:E.append('  PYZ : magic .pyc inconnu pour Python %s ; blobs marshal conserves sans faux en-tete.'%L)
+	return M
+def extract_pyinstaller(path,out_dir,blob,report=None):
+	J=blob;D=report;K,L,E,F,T=_pyi_archive(J);M=_prepare(path,out_dir);N=os.path.join(M,'_pyc');V=os.path.join(M,'_data');W=os.path.join(M,'_marshal');os.makedirs(N,exist_ok=True);O=0;P=0;Q=0;B=0;R=pyc_magic_for(F)
+	for A in L:
+		if A.typ in('t','o'):continue
+		try:
+			G=K+int(A.offset);H=int(A.csize)
+			if G<0 or H<0 or G+H>len(J):B+=1;continue
+			if H>256*1024*1024:B+=1;continue
+			C=J[G:G+H]
+			if E is not None:C=bytes(A^E for A in C)
+			if A.flag&1:
+				S=zlib.decompressobj();I=S.decompress(C,256*1024*1024+1)
+				if len(I)>256*1024*1024 or S.unconsumed_tail:B+=1;continue
+				I+=S.flush()
+				if len(I)>256*1024*1024:B+=1;continue
+				C=I
+			if A.typ=='z':P+=_extract_pyz(C,N,F,D)
+			elif A.typ in('s','m','M'):
+				U=A.name[:-4]if A.name.lower().endswith('.pyc')else A.name;X=_safe_name(U)+'.pyc'
+				if R is not None:_safe_archive_write(N,X,R+b'\x00'*12+C)
+				else:Y=os.path.splitext(_safe_name(U))[0]+'.marshal';_safe_archive_write(W,Y,C)
+				O+=1
+			elif A.typ in('b','x','d','Z','a'):_safe_archive_write(V,A.name,C);Q+=1
+		except Exception:B+=1;continue
+	if D is not None:
+		D.append('  archive : base=%d  entrées=%d  pyver=%d  lib=%s'%(K,len(L),F,T.decode('ascii','replace')or'?'))
+		if E is not None:D.append('  TOC obfusquée : clé XOR 0x%02x'%E)
+		if R is None:D.append('  Python %s non mappe localement : blobs marshal conserves dans _marshal/.'%F)
+		if B:D.append('  %d entree(s) ignoree(s) pour eviter une extraction invalide ou trop volumineuse.'%B)
+	_emit('  extraction : %d modules, %d fichiers PYZ, %d data'%(O,P,Q));return{'written':O,'pyz':P,'data':Q,'base':K,'entries':L,'key':E,'pyver':F,'lib':T,'skipped':B}
+def _patch_pyz(data,swaps=None,deep=False):
+	"Patch les modules *à l'intérieur* d'une archive PYZ. Retourne (data, touched).";A=data;B=[]
+	if A[:4]!=b'PYZ\x00':return A,B
+	try:R=int.from_bytes(A[8:12],'big');L=marshal.loads(A[R:])
+	except Exception:return A,B
+	F=_pyz_items(L)
+	if not F:return A,B
+	M=[A[1]for(B,A)in F if A[1]>0];G=min(M)if M else 12;G=max(12,G);H=A[:G];D=bytearray();I=[]
+	for(C,J)in F:
+		S,N,T=J[0],J[1],J[2];E=A[N:N+T]
+		if _module_root(C)not in VENDOR_ROOTS and(deep or HINT_RE.search(C)):
+			try:K=zlib.decompress(E)
+			except Exception:K=None
+			if K is not None:
+				U,O=_patch_payload(K,C,swaps,deep)
+				if O:E=zlib.compress(U);B.append((C,O))
+		I.append((C,(S,len(H)+len(D),len(E))));D+=E
+	if not B:return A,B
+	if isinstance(L,dict):P=dict(I)
+	else:P=[(A,B)for(A,B)in I]
+	V=marshal.dumps(P);Q=bytearray(H)+bytes(D)+V;Q[8:12]=struct.pack('!i',len(H)+len(D));return bytes(Q),B
+def _flip_consts(code,names_re=None):
+	D=names_re;A=code;B=list(A.co_consts);C=0;H=D is None or D.search(A.co_name)
+	for(F,E)in enumerate(B):
+		if E is False and H:B[F]=True;C+=1
+		elif isinstance(E,types.CodeType):
+			I,G=_flip_consts(E,D)
+			if G:B[F]=I;C+=G
+	if C:
+		try:return A.replace(co_consts=tuple(B)),C
+		except Exception:return A,0
+	return A,0
+def _text_swap_table(swaps=None,include_default=True):
+	A=[]
+	if include_default:A.extend(SWAPS)
+	A.extend(swaps or[]);D=[]
+	for(B,C)in A:
+		if not B or not C or len(B)!=len(C):continue
+		D.append((B,C))
+	return D
+def _swap_text(value,table):
+	A=value
+	for(C,D)in table:
+		B=C.decode('latin-1','ignore');E=D.decode('latin-1','ignore')
+		if B and B in A:A=A.replace(B,E)
+	return A
+def _code_is_license(code):
+	A=code
+	if LICENSE_RE.search(A.co_name):return True
+	if A.co_name=='<module>':return any(LICENSE_RE.search(A)for A in A.co_names)
+	return False
+def _patch_code_object(code,table,flip_bools=True):
+	'Patch recursif sur : chaines de licence + drapeaux False->True.';G=flip_bools;F=table;B=code;D=[];C=[];H=G and _code_is_license(B)
+	for A in B.co_consts:
+		if isinstance(A,types.CodeType):I,J=_patch_code_object(A,F,G);C.append(I);D.extend(J)
+		elif isinstance(A,str):
+			E=_swap_text(A,F)
+			if E!=A:C.append(E);D.append("'%s' -> '%s'"%(A[:24],E[:24]))
+			else:C.append(A)
+		elif A is False and H:C.append(True);D.append('%s: False -> True'%B.co_name)
+		else:C.append(A)
+	if D:
+		try:return B.replace(co_consts=tuple(C)),D
+		except Exception:return B,[]
+	return B,[]
+def _patch_payload(raw,name,swaps=None,deep=False):
+	B=[];A=raw
+	if _module_root(name)in VENDOR_ROOTS:return A,B
+	E=deep or bool(HINT_RE.search(name));D=_text_swap_table(swaps,include_default=E)
+	if not D:return A,B
+	try:
+		F=marshal.loads(A)
+		if isinstance(F,types.CodeType):
+			I,G=_patch_code_object(F,D,flip_bools=E)
+			if G:return marshal.dumps(I),G
+	except Exception:pass
+	for(C,H)in D:
+		if C in A:J=A.count(C);A=A.replace(C,H);B.append('%s -> %s (x%d)'%(C.decode('latin-1'),H.decode('latin-1'),J))
+	return A,B
+def _rebuild(prefix,items,pyver,pylibname,key):
+	'items = [(typ, name, data, usize, flag)]';E=key;D=pylibname;D=D or b'python3.dll';F=bytearray();G=bytearray()
+	for(J,K,H,L,M)in items:N=len(F);F+=H;I=K.encode('ascii','replace')+b'\x00';G+=struct.pack('!iiii',18+len(I),N,len(H),L);G+=bytes([M&255,ord(J)])+I
+	B=bytes(F);C=bytes(G)
+	if E is not None:B=bytes(A^E for A in B);C=bytes(A^E for A in C)
+	O=COOKIE_LEN+len(B)+len(C);A=bytearray(prefix);A+=B;A+=C;A+=PYI_MAGIC;A+=struct.pack('!iiii',O,len(B),len(C),pyver);A+=D.ljust(64,b'\x00')[:64];return bytes(A)
+def patch_pyinstaller(path,blob,swaps=None,deep=False):
+	J=swaps;G=blob;K,O,H,P,Q=_pyi_archive(G);L,F=[],[]
+	for B in O:
+		M=K+B.offset;C=G[M:M+B.csize]
+		if H is not None:C=bytes(A^H for A in C)
+		I=bool(B.flag&1);A=C
+		if I:
+			try:A=zlib.decompress(C)
+			except Exception:A=None
+		if A is not None and B.typ in('s','m','M'):
+			D,E=_patch_payload(A,B.name,J,deep)
+			if E:F.append((B.name,E))
+			A=D
+			if I:C=zlib.compress(A)
+			else:C=A
+		elif A is not None and B.typ=='z':
+			D,E=_patch_pyz(A,J,deep)
+			if E:F.extend(E);C=zlib.compress(D)if I else D;A=D
+		L.append((B.typ,B.name,C,len(A)if A is not None else B.usize,B.flag))
+	if not F:return None,[]
+	R=_rebuild(G[:K],L,P,Q,H);S,T=os.path.splitext(path);N='%s_patched%s'%(S,T or'.bin');_write(N,R);return N,F
+def _xdis_dump(pyc_path,dst):
+	"Utilise pydisasm (xdis) pour les .pyc d'une autre version Python.";C=pyc_path;B=shutil.which('pydisasm')
+	if not B:return False
+	try:A=subprocess.run([B,C],capture_output=True,timeout=240,check=False)
+	except(OSError,subprocess.SubprocessError):return False
+	E=A.stdout.decode('utf-8','replace')if isinstance(A.stdout,bytes)else str(A.stdout or'');G=A.stderr.decode('utf-8','replace')if isinstance(A.stderr,bytes)else str(A.stderr or'');D=E.strip()
+	if A.returncode!=0 or not D:return False
+	F=['# SATAN MAGIC - RAPPORT XDIS (BYTECODE MULTI-VERSION)','# Fichier : %s'%os.path.abspath(C),'# Outil : %s'%B,'',D];_write_text(dst,'\\n'.join(F));return True
+def _dis_dump(pyc_path,dst):
+	'Produit un rapport bytecode riche, sans executer le code analyse.';B=dst;A=pyc_path
+	try:
+		F=_read(A);D=None;I=[]
+		for J in(16,12,8):
+			try:
+				G=marshal.loads(F[J:])
+				if isinstance(G,types.CodeType):D=G;break
+			except Exception as K:I.append(str(K))
+		if D is None:return _xdis_dump(A,B)
+	except Exception:return _xdis_dump(A,B)
+	C=['# SATAN MAGIC - RAPPORT BYTECODE','# Fichier : %s'%os.path.abspath(A),'# Taille : %d octets'%len(F),'# Python courant : %s'%sys.version.split()[0],'']
+	def E(value,limit=500):
+		B=limit
+		try:A=repr(value)
+		except Exception:A='<repr indisponible>'
+		return A if len(A)<=B else A[:B]+'...'
+	def H(co,depth=0,seen=None):
+		I=depth;F=seen;A=co
+		if F is None:F=set()
+		B='  '*I
+		if id(A)in F:C.append('%s# [code object deja visite]'%B);return
+		F.add(id(A));C.extend(['%s# CODE OBJECT: %s'%(B,A.co_name),'%s# filename: %s'%(B,A.co_filename),'%s# firstlineno: %s'%(B,A.co_firstlineno),'%s# argcount/posonly/kwonly: %s/%s/%s'%(B,A.co_argcount,getattr(A,'co_posonlyargcount',0),A.co_kwonlyargcount),'%s# flags: %s'%(B,A.co_flags),'%s# names: %s'%(B,E(A.co_names)),'%s# varnames: %s'%(B,E(A.co_varnames)),'%s# freevars: %s'%(B,E(A.co_freevars)),'%s# cellvars: %s'%(B,E(A.co_cellvars)),'%s# stacksize: %s'%(B,A.co_stacksize),'%s# constants:'%B])
+		for(J,D)in enumerate(A.co_consts):
+			if isinstance(D,types.CodeType):C.append('%s#   [%d] <code %s>'%(B,J,D.co_name))
+			else:C.append('%s#   [%d] %s'%(B,J,E(D)))
+		C.append('%s# instructions:'%B)
+		try:
+			try:K=dis.get_instructions(A,show_caches=True)
+			except TypeError:K=dis.get_instructions(A)
+			for G in K:
+				L='%s%6d  %-30s %s'%(B,G.offset,G.opname,G.argrepr)
+				if G.starts_line is not None:L+='  [line %s]'%G.starts_line
+				C.append(L)
+			try:C.append('%s# exception table:'%B);C.append(dis.Bytecode(A).exception_entries.__repr__())
+			except Exception:pass
+		except Exception as M:C.append('%s# disassembly error: %s'%(B,M))
+		C.append('')
+		for D in A.co_consts:
+			if isinstance(D,types.CodeType):H(D,I+1,F)
+	H(D);_write_text(B,'\n'.join(C));return True
+def _write_text(path,text):
+	os.makedirs(os.path.dirname(os.path.abspath(path))or'.',exist_ok=True)
+	with open(path,'w',encoding='utf-8',errors='replace',newline='')as A:A.write(text)
+_TOOL_CACHE={}
+def _pycdc_ok():
+	if'pycdc'not in _TOOL_CACHE:
+		A=False
+		try:B=subprocess.run(['pycdc','--help'],capture_output=True,timeout=10);C=(B.stdout+B.stderr).decode('utf-8','replace').lower();A='decompile'in C and'usage: pycdc'in C
+		except Exception:A=False
+		_TOOL_CACHE['pycdc']=A
+	return _TOOL_CACHE['pycdc']
+def _decompiler_modules():
+	'Retourne les decompilateurs Python installes, sans les importer trop tot.'
+	if'mods'not in _TOOL_CACHE:
+		A=[]
+		for B in('decompyle3','uncompyle6'):
+			try:
+				if importlib.util.find_spec(B)is not None:A.append(B)
+			except(ImportError,ValueError,ModuleNotFoundError):continue
+		_TOOL_CACHE['mods']=A
+	return list(_TOOL_CACHE['mods'])
+def _valid_decompiled_source(text):
+	A=text
+	if not isinstance(A,str)or not A.strip():return False
+	try:B=ast.parse(A,filename='<decompiled>');compile(B,'<decompiled>','exec',dont_inherit=True);return True
+	except(SyntaxError,ValueError,TypeError,MemoryError):return False
+def decompile(pyc_path,dst=None):
+	'Essaie les moteurs disponibles, valide la sortie et evite les anciens resultats.';B=pyc_path;A=dst;A=A or(B[:-4]if B.lower().endswith('.pyc')else B)+'.py'
+	try:L=_read(B)
+	except OSError:return None
+	if not _has_pyc_header(L)and not str(B).lower().endswith('.pyc'):return None
+	os.makedirs(os.path.dirname(os.path.abspath(A))or'.',exist_ok=True)
+	try:
+		if os.path.isfile(A):os.remove(A)
+	except OSError:pass
+	if _pycdc_ok():
+		try:
+			D=subprocess.run(['pycdc',B],capture_output=True,timeout=180,check=False);C=D.stdout.decode('utf-8','replace')
+			if D.returncode==0 and _valid_decompiled_source(C):_write_text(A,C);return A
+		except(OSError,subprocess.SubprocessError,UnicodeError):pass
+	for H in _decompiler_modules():
+		M=H+'.main',H
+		for N in M:
+			try:
+				O=importlib.import_module(N);I=getattr(O,'decompile_file',None)
+				if not callable(I):continue
+				with open(A,'w',encoding='utf-8',errors='replace',newline='')as E:I(B,E)
+				with open(A,'r',encoding='utf-8',errors='replace')as E:C=E.read()
+				if _valid_decompiled_source(C):return A
+			except Exception:
+				try:
+					if os.path.isfile(A):os.remove(A)
+				except OSError:pass
+	for J in('decompyle3','uncompyle6'):
+		F=shutil.which(J)
+		if not F:continue
+		G=A+'.'+J+'_'+os.urandom(3).hex();os.makedirs(G,exist_ok=True);P=[F,'-o',G,B],[F,B]
+		for Q in P:
+			try:D=subprocess.run(Q,capture_output=True,timeout=240,check=False)
+			except(OSError,subprocess.SubprocessError):continue
+			K=_collect_generated_python(G,os.path.splitext(os.path.basename(B))[0]+'.py')
+			if D.returncode==0 and K:
+				try:
+					with open(K,'r',encoding='utf-8',errors='replace')as E:C=E.read()
+					if _valid_decompiled_source(C):_write_text(A,C);return A
+				except OSError:pass
+			C=D.stdout.decode('utf-8','replace')
+			if D.returncode==0 and _valid_decompiled_source(C):_write_text(A,C);return A
+	try:
+		if os.path.isfile(A):os.remove(A)
+	except OSError:pass
+	return None
+def _dump_strings(pyc_path,pyc_dir,out_root):A=pyc_path;C=os.path.relpath(A,pyc_dir);B=os.path.join(out_root,os.path.splitext(C)[0]+'.txt');D=_read(A);_write_text(B,'\n'.join(A.decode('latin-1')for A in STRING_RE.findall(D)));return B
+def interesting_pycs(paths,deep=False,limit=60):
+	'Garde les modules qui sentent la licence (nom ou constantes).';D=getattr(sys,'stdlib_module_names',set());A=[]
+	for B in paths:
+		if len(A)>=limit:break
+		C=os.path.basename(B).split('.')[0]
+		if not deep and C in D:continue
+		if HINT_RE.search(C):A.append(B);continue
+		try:E=_read(B)
+		except Exception:continue
+		if any(HINT_RE.search(A.decode('latin-1'))for A in STRING_RE.findall(E)):A.append(B)
+	return A
+def _patch_pyc_file(pyc_path,swaps=None):
+	A=pyc_path;B=_read(A);E,F=B[:16],B[16:];G,C=_patch_payload(F,os.path.basename(A),swaps,deep=True)
+	if not C:return None,[]
+	D=A[:-4]+'_patched.pyc'if A.lower().endswith('.pyc')else A+'_patched';_write(D,E+G);return D,C
+def analyze_py(path,dest,patch=True,swaps=None,report=None):
+	try:
+		E=_decode_python_source(_read(path))
+		if E is None:return["  [!] le fichier n'est pas une source Python valide."]
+	except Exception as D:return['  [!] lecture impossible : %s'%D]
+	A=[]
+	try:C=ast.parse(E)
+	except SyntaxError as D:return['  [!] syntaxe invalide : ligne %s : %s'%(D.lineno,D.msg)]
+	O=sorted({A.names[0].name.split('.')[0]for A in ast.walk(C)if isinstance(A,ast.Import)}|{A.module.split('.')[0]for A in ast.walk(C)if isinstance(A,ast.ImportFrom)and A.module});H=[A.name for A in ast.walk(C)if isinstance(A,(ast.FunctionDef,ast.AsyncFunctionDef))];P=[A.name for A in ast.walk(C)if isinstance(A,ast.ClassDef)];I=[]
+	for B in ast.walk(C):
+		if isinstance(B,ast.Constant)and isinstance(B.value,str):
+			if 3<=len(B.value)<=200:I.append(B.value)
+	J=[A for A in I if HINT_RE.search(A)];K=[A.name for A in ast.walk(C)if isinstance(A,(ast.FunctionDef,ast.AsyncFunctionDef))and HINT_RE.search(A.name)];F=[]
+	for B in ast.walk(C):
+		if isinstance(B,ast.Assign)and isinstance(B.value,ast.Constant):
+			for G in B.targets:
+				if isinstance(G,ast.Name)and isinstance(B.value.value,bool):
+					if HINT_RE.search(G.id):F.append((G.id,B.value.value))
+	A.append('  imports : %s'%(', '.join(O[:20])or'-'));A.append('  classes : %s'%(', '.join(P[:20])or'-'));A.append('  fonctions : %d  (%s)'%(len(H),', '.join(H[:12])or'-'))
+	if K:A.append('  fonctions sensibles : %s'%', '.join(sorted(set(K))[:15]))
+	if J:
+		A.append('  chaînes suspectes :')
+		for Q in sorted(set(J))[:12]:A.append('    %r'%Q[:100])
+	if F:
+		A.append('  drapeaux :')
+		for(R,S)in F[:12]:A.append('    %s = %s'%(R,S))
+	L=os.path.join(dest,'analyse.txt');_write_text(L,'\n'.join(A));A.append('  analyse -> %s'%L)
+	if patch:
+		T,M=_patch_python_source(E)
+		if M:N=os.path.join(dest,'patched_'+os.path.basename(path));_write_text(N,T);A.append('  PATCH : %s'%', '.join(M));A.append('  source patchée -> %s'%N)
+		else:A.append('  PATCH : aucun motif.')
+	return A
+def _patch_python_source(src):
+	C=src;B=[]
+	try:F=ast.parse(C)
+	except SyntaxError:return C,B
+	def G(text):
+		A=text
+		for(C,D)in SWAPS:
+			B,E=C.decode('latin-1'),D.decode('latin-1')
+			if B in A:A=A.replace(B,E)
+		return A
+	for A in ast.walk(F):
+		if isinstance(A,ast.Constant)and isinstance(A.value,str):
+			D=G(A.value)
+			if D!=A.value:A.value=D;B.append('chaine licence : %s'%D[:36])
+		elif isinstance(A,ast.Assign)and isinstance(A.value,ast.Constant)and A.value.value is False:
+			for E in A.targets:
+				if isinstance(E,ast.Name)and LICENSE_RE.search(E.id):A.value.value=True;B.append('%s = False -> True'%E.id)
+	if B:
+		try:C=ast.unparse(F)
+		except Exception:pass
+	return C,B
+def _asar_walk(node,path,blob,base,dest,counter):
+	F=counter;E=base;D=blob
+	for(G,A)in node.get('files',{}).items():
+		if not isinstance(A,dict):continue
+		if'files'in A:_asar_walk(A,path+[G],D,E,dest,F)
+		elif'offset'in A:
+			try:H=int(A['offset']);B=int(A.get('size',0))
+			except Exception:continue
+			C=E+H
+			if C<E or B<0 or B>128*1024*1024 or C+B>len(D):continue
+			I='/'.join(path+[G]);_safe_archive_write(dest,I,D[C:C+B],max_size=128*1024*1024);F[0]+=1
+def extract_asar(blob,dest):
+	B=blob
+	for F in re.finditer(b'\\x04\\x00\\x00\\x00',B):
+		A=F.start()
+		try:
+			C=int.from_bytes(B[A+4:A+8],'little')
+			if not 10<C<50000000 or A+8+C>len(B):continue
+			D=json.loads(B[A+8:A+8+C])
+		except Exception:continue
+		if not isinstance(D,dict)or'files'not in D:continue
+		E=[0];_asar_walk(D,[],B,A+8+C,dest,E)
+		if E[0]:return E[0],A
+	return 0,-1
+def repack_asar(src,out_path):
+	F={};G=[];A=0
+	for(J,O,K)in os.walk(src):
+		for L in K:
+			H=os.path.join(J,L);I=os.path.relpath(H,src).replace('\\','/').split('/');B=F
+			for M in I[:-1]:B=B.setdefault(M,{'files':{}})['files']
+			C=_read(H);B[I[-1]]={'size':len(C),'offset':str(A)};G.append(C);A+=len(C)
+	D=json.dumps({'files':F},separators=(',',':')).encode('utf-8')
+	with open(out_path,'wb')as E:
+		E.write(struct.pack('<III',4,len(D),len(D)));E.write(D)
+		for N in G:E.write(N)
+	return A
+def patch_asar_files(root,swaps=None):
+	B=0
+	for(H,J,I)in os.walk(root):
+		for C in I:
+			if not C.lower().endswith(('.js','.json','.html')):continue
+			D=os.path.join(H,C);E=_read(D);A=E
+			for(F,G)in list(SWAPS)+list(swaps or[]):
+				if len(F)==len(G):A=A.replace(F,G)
+			if A!=E:_write(D,A);B+=1
+	return B
+def carve_pe(blob,dest,report=None):
+	D=dest;A=blob;F=0
+	for I in re.finditer(b'PK\\x03\\x04',A):
+		B=I.start();C=A.find(b'PK\x05\x06',B)
+		if C<0:continue
+		G=C+22+int.from_bytes(A[C+20:C+22],'little')
+		if G>len(A):continue
+		E=os.path.join(D,'archive_%x.zip'%B);_write(E,A[B:G])
+		try:
+			with zipfile.ZipFile(E)as J:H=os.path.join(D,'zip_%x'%B);os.makedirs(H,exist_ok=True);_safe_extract_zip(J,H)
+			F+=1
+		except Exception:
+			try:os.remove(E)
+			except OSError:pass
+	K,L=extract_asar(A,os.path.join(D,'asar'));return F,K,L
+_PE_MACHINES={332:'x86 (32 bits)',34404:'x86-64 (AMD64)',448:'ARM',452:'ARMv7',43620:'ARM64',512:'IA-64'}
+def _pe_read_c_string(blob,offset,limit=260):
+	B=blob;A=offset
+	if A is None or A<0 or A>=len(B):return''
+	D=min(len(B),A+max(1,limit));C=B.find(b'\x00',A,D)
+	if C<0:C=D
+	return B[A:C].decode('ascii','replace').strip()
+def _pe_static_info(blob):
+	'Lit les metadonnees PE sans charger ni executer le binaire.';I=blob
+	if not isinstance(I,(bytes,bytearray))or len(I)<64 or I[:2]!=b'MZ':raise ValueError('signature DOS MZ absente ou fichier trop court')
+	A=bytes(I);E=struct.unpack_from('<I',A,60)[0]
+	if E<64 or E+24>len(A)or A[E:E+4]!=b'PE\x00\x00':raise ValueError('signature PE invalide')
+	F=E+4;M,J=struct.unpack_from('<HH',A,F);g=struct.unpack_from('<I',A,F+4)[0];C=struct.unpack_from('<H',A,F+16)[0];S=struct.unpack_from('<H',A,F+18)[0];B=F+20
+	if C<2 or B+C>len(A):raise ValueError('en-tete optionnel tronque')
+	N=struct.unpack_from('<H',A,B)[0]
+	if N==267:T,O=96,92;U='PE32'
+	elif N==523:T,O=112,108;U='PE32+'
+	else:raise ValueError('format PE optionnel inconnu (0x%04x)'%N)
+	h=struct.unpack_from('<I',A,B+56)[0]if C>=60 else 0;P=struct.unpack_from('<I',A,B+60)[0]if C>=64 else 0;i=struct.unpack_from('<I',A,B+16)[0]if C>=20 else 0;j=struct.unpack_from('<I',A,B+O)[0]if C>=O+4 else 0;V=B+T;Q=[];W=B+C
+	if J>4096 or W+J*40>len(A):raise ValueError('table des sections invalide')
+	for G in range(J):D=W+G*40;K=A[D:D+8].split(b'\x00',1)[0].decode('ascii','replace');k,l,X,m=struct.unpack_from('<IIII',A,D+8);Q.append((K,l,max(k,X),m,X))
+	def H(rva):
+		B=rva
+		if not B:return None
+		if P and B<P and B<len(A):return B
+		for(H,C,F,E,G)in Q:
+			if C<=B<C+F:
+				D=B-C
+				if D>=G or E+D>=len(A):return None
+				return E+D
+		return None
+	def Y(index):
+		D=index
+		if D>=j or V+D*8+8>B+C:return 0,0
+		return struct.unpack_from('<II',A,V+D*8)
+	Z=[];n,o=Y(1);a=H(n)
+	if a is not None:
+		p=min(512,max(1,o//20+1))
+		for G in range(p):
+			D=a+G*20
+			if D+20>len(A):break
+			b=struct.unpack_from('<IIIII',A,D)
+			if not any(b):break
+			R=H(b[3]);c=_pe_read_c_string(A,R,512)
+			if c:Z.append(c)
+	d=[];q,u=Y(0);L=H(q)
+	if L is not None and L+40<=len(A):
+		r=struct.unpack_from('<I',A,L+24)[0];s=struct.unpack_from('<I',A,L+32)[0];e=H(s)
+		if e is not None:
+			for G in range(min(r,4096)):
+				f=e+G*4
+				if f+4>len(A):break
+				t=struct.unpack_from('<I',A,f)[0];R=H(t);K=_pe_read_c_string(A,R,512)
+				if K:d.append(K)
+	return{'machine':M,'architecture':_PE_MACHINES.get(M,'inconnue (0x%04x)'%M),'section_count':J,'timestamp':g,'characteristics':S,'is_dll':bool(S&8192),'format':U,'image_size':h,'headers_size':P,'entrypoint':i,'sections':Q,'imports':sorted(set(Z),key=str.lower),'exports':sorted(set(d),key=str.lower)}
+_OPTIONAL_ANALYSIS_TOOLS=('PE parser','pefile','pefile'),('Multi-format binary parser','lief','lief'),('Native disassembler','capstone','capstone'),('Python bytecode compatibility','xdis','xdis'),('Python bytecode decompiler','decompyle3','decompyle3'),('Python bytecode decompiler','uncompyle6','uncompyle6'),('PyArmor CLI','pyarmor','pyarmor'),('PyArmor core natif','pyarmor.cli.core','pyarmor.cli.core'),('Python Minifier','python_minifier','python-minifier'),('PyInstaller','PyInstaller','pyinstaller')
+def _optional_dependency_lines():
+	"Inventorie les outils facultatifs dans l'environnement courant.";A=['  Outils/dependances facultatifs (environnement de SATAN MAGIC) :'];D=[]
+	for(E,I,C)in _OPTIONAL_ANALYSIS_TOOLS:
+		B=None
+		try:B=importlib.metadata.version(C)
+		except importlib.metadata.PackageNotFoundError:
+			if C=='pyarmor':
+				try:B=importlib.metadata.version('pyarmor.cli')
+				except importlib.metadata.PackageNotFoundError:B=None
+		except Exception:B=None
+		F=False
+		if not B:
+			try:F=importlib.util.find_spec(I)is not None
+			except(ImportError,ValueError,ModuleNotFoundError):F=False
+		if B:A.append('    [OK] %s : %s'%(E,B))
+		elif F:A.append('    [OK] %s : module detecte'%E)
+		else:
+			A.append('    [--] %s : absent'%E)
+			if C=='pyarmor':D.append('pyarmor==9.2.7')
+			elif C=='pyarmor.cli.core':continue
+			else:D.append(C)
+	if shutil.which('pycdc'):A.append('    [OK] pycdc : executable detecte')
+	else:A.append('    [--] pycdc : executable absent (installation separee)')
+	if shutil.which('pydisasm'):A.append('    [OK] pydisasm : commande xdis detectee')
+	else:A.append('    [--] pydisasm : commande xdis absente')
+	if D:
+		G=[]
+		for H in D:
+			if H not in G:G.append(H)
+		A.append('  Installation facultative avec le Python actif :');A.append('    "%s" -m pip install %s'%(sys.executable,' '.join(G)))
+	A.append('  Note : xdis/pydisasm desassemble plusieurs versions ; decompyle3/uncompyle6 ne reconstruisent que les versions qu ils prennent en charge.');A.append('  Note : un .pyd est une extension native ; ces outils Python ne le transforment pas en source C/C++.');return A
+def _write_dependencies_inventory(dest):
+	"Ecrit l'etat des outils facultatifs dans chaque dossier de resultat.";A=os.path.join(dest,'dependencies.txt')
+	try:_write_text(A,'\n'.join(_optional_dependency_lines()));return A
+	except Exception:return None
+def _inventory_native_extensions(root,report=None,max_files=1000):
+	"Inventorie les .pyd extraits d'un bundle, sans charger les extensions.";G=max_files;F=report;E=root;A=[]
+	for(O,I,P)in os.walk(E):
+		I[:]=[A for A in I if A not in('__pycache__','.git')]
+		for J in P:
+			if not J.lower().endswith('.pyd'):continue
+			H=os.path.join(O,J)
+			if len(A)>=G:break
+			try:
+				K=os.path.getsize(H)
+				if K<=0 or K>128*1024*1024:continue
+				L=_read(H);M=_pe_static_info(L)
+			except Exception:continue
+			Q=sorted(set(re.findall(b'PyInit_([A-Za-z0-9_]{1,128})',L)));R=[A.decode('ascii','replace')for A in Q[:50]];A.append({'path':os.path.relpath(H,E),'architecture':M['architecture'],'imports':M['imports'],'modules':R})
+		if len(A)>=G:break
+	if not A:return 0,None
+	B=['SATAN MAGIC - INVENTAIRE DES EXTENSIONS NATIVES (.pyd)','Racine : %s'%os.path.abspath(E),'Extensions valides : %d'%len(A),''];N=set()
+	for C in A:B.append('[%s]'%C['path']);B.append('  Architecture : %s'%C['architecture']);B.append('  Initialisation Python : %s'%(', '.join(C['modules'])or'non reperee'));B.append('  DLL importees : %s'%(', '.join(C['imports'])or'aucune detectee'));N.update(C['imports']);B.append('')
+	B.append('DLL importees uniques : %s'%(', '.join(sorted(N,key=str.lower))or'aucune'));B.append('Limite : rapport statique, aucune extension .pyd n a ete chargee ou executee.');D=os.path.join(E,'native_extensions.txt')
+	try:_write_text(D,'\n'.join(B))
+	except OSError:D=None
+	if F is not None:
+		F.append('  Extensions natives (.pyd) analysees : %d'%len(A))
+		if D:F.append('  Inventaire natif -> %s'%D)
+		if len(A)>=G:F.append('  Limite atteinte : maximum de %d fichiers .pyd.'%G)
+	return len(A),D
+def _inspect_pyd_extension(path,blob):
+	"Rapport statique d'une extension .pyd : en-tetes et DLL importees uniquement.";A=['','  Inspection statique de l extension CPython (.pyd) :']
+	try:B=_pe_static_info(blob)
+	except(ValueError,struct.error,OverflowError)as M:return A+['    PE illisible : %s'%M]
+	A.extend(['    Format : %s'%B['format'],'    Architecture : %s'%B['architecture'],'    DLL native : %s'%('oui'if B['is_dll']else'non confirme'),'    Sections : %d'%B['section_count'],'    Taille image : %s octets'%format(B['image_size'],','),'    Point d entree RVA : 0x%X'%B['entrypoint'],'    Timestamp PE : %s'%(time.strftime('%Y-%m-%d %H:%M:%S',time.gmtime(B['timestamp']))if B['timestamp']else'non renseigne')]);N=os.path.basename(path);J=re.search('(?:\\.cp|cpython-)(3\\d{2})',N,re.I)
+	if J:A.append('    ABI suggeree par le nom : CPython %s'%J.group(1))
+	O=sorted(set(re.findall(b'PyInit_([A-Za-z0-9_]{1,128})',bytes(blob))));P=[A.decode('ascii','replace')for A in O[:100]];Q=[A for A in B['exports']if A.startswith('PyInit_')];K=sorted(set(P+Q));A.append('    Points d initialisation Python : %s'%(', '.join(K[:40])if K else'aucun symbole PyInit_ repere'));C=B['imports'];A.append('    DLL importees (%d) :'%len(C))
+	if C:
+		for D in C[:100]:A.append('      - %s'%D)
+		if len(C)>100:A.append('      ... %d autres'%(len(C)-100))
+	else:A.append('      aucune importation trouvee dans la table PE')
+	F=[A for A in C if re.match('^python(?:\\d+)?\\.dll$',A,re.I)]
+	if F:
+		A.append('    Runtime Python requis : %s'%', '.join(F));G='python%d%d.dll'%(sys.version_info.major,sys.version_info.minor)
+		if any(A.lower()==G.lower()for A in F):A.append('    Compatibilite de version : correspond au Python actif (%s)'%G)
+		elif any(A.lower()=='python3.dll'for A in F):A.append('    Compatibilite de version : ABI stable python3.dll detectee (a confirmer)')
+		else:A.append('    Compatibilite de version : runtime different du Python actif (%s)'%G)
+	R=os.path.dirname(os.path.abspath(path));S={'kernel32.dll','user32.dll','advapi32.dll','ntdll.dll','shell32.dll','ole32.dll','oleaut32.dll','ws2_32.dll','bcrypt.dll','crypt32.dll','gdi32.dll','comdlg32.dll','secur32.dll','rpcrt4.dll','shlwapi.dll','combase.dll','msvcrt.dll','ucrtbase.dll','vcruntime140.dll','vcruntime140_1.dll','api-ms-win-core-file-l1-1-0.dll'};H=[];E=[R,sys.base_prefix,sys.exec_prefix,os.path.dirname(os.path.abspath(sys.executable)),os.path.join(sys.base_prefix,'DLLs'),os.path.join(sys.exec_prefix,'DLLs')]
+	if os.name=='nt':
+		I=os.environ.get('SystemRoot')or os.environ.get('WINDIR')
+		if I:E.extend([os.path.join(I,'System32'),os.path.join(I,'SysWOW64')])
+	E.extend([A for A in os.environ.get('PATH','').split(os.pathsep)if A]);E=list(dict.fromkeys(A for A in E if A and os.path.isdir(A)))
+	for D in C:
+		L=D.lower()
+		if L in S or L.startswith(('api-ms-win-','ext-ms-win-')):continue
+		if not any(os.path.isfile(os.path.join(A,D))for A in E):H.append(D)
+	if H:A.append('    DLL tierces non trouvees a cote du .pyd/PATH : %s'%', '.join(H[:60]))
+	else:A.append('    DLL tierces : aucune dependance locale manquante detectee (verification partielle)')
+	A.append('    Sections PE : %s'%(', '.join(A or'<sans nom>'for(A,*B)in B['sections'][:30])or'aucune'));A.append('    Limite : ceci inspecte les metadonnees/imports natifs, pas le code C/C++ en source.');A.extend(_optional_dependency_lines());return A
+def _pe_diag(blob):
+	A=['','  Analyse du binaire :'];C=[(b'app.asar','app.asar (Electron)'),(b'PYZ-00.pyz','PYZ PyInstaller (ancien)'),(b'PYZ.pyz','PYZ PyInstaller (>= 6)'),(b'mscoree.dll','.NET'),(b'Nuitka','Nuitka'),(b'py2exe','py2exe'),(b'MEIPASS','bootloader PyInstaller'),(b'PK\x03\x04','archives ZIP')]
+	for(D,E)in C:
+		B=blob.count(D)
+		if B:A.append('    %s : %d'%(E,B))
+	return A
+HUNT_SKIP_DIRS={'__pycache__','.git','node_modules','_strings','_disasm','sboms','dist-info','site-packages'}
+def _hunt_skip(rel):
+	B=rel.replace('\\','/').lower();A=B.split('/')
+	if any(A in HUNT_SKIP_DIRS for A in A):return True
+	if'.dist-info'in B or'sbom'in B or'cyclonedx'in B:return True
+	D=A[-1]
+	if D in('rapport.txt','crack_by_satan.txt','main.py','analyse.txt','strings.txt'):return True
+	if A and A[0]in VENDOR_ROOTS:return True
+	if A and A[0]=='_data'and len(A)>1:
+		C=A[1].split('-')[0].split('.')[0]
+		if C in VENDOR_ROOTS:return True
+	if A and A[0]=='_pyc'and len(A)>1:
+		C=A[1].split('.')[0]
+		if C in VENDOR_ROOTS:return True
+	return False
+def hunt(root,max_hits=25,report=None):
+	F=max_hits;D=root;A=[];H='.py','.pyc','.txt','.js','.json','.ts','.html'
+	for(I,Q,J)in os.walk(D):
+		for E in J:
+			if not E.lower().endswith(H):continue
+			B=os.path.join(I,E);K=os.path.relpath(B,D)
+			if _hunt_skip(K):continue
+			try:
+				if os.path.getsize(B)>4000000:continue
+			except OSError:continue
+			if E.lower().endswith('.pyc'):
+				L=E.split('.')[0]
+				if L in getattr(sys,'stdlib_module_names',()):continue
+				try:M=_read(B)
+				except Exception:continue
+				for N in STRING_RE.findall(M):
+					G=N.decode('latin-1')
+					if HUNT_RE.search(G):
+						A.append((os.path.relpath(B,D),0,G[:110]))
+						if len(A)>=F:return A
+				continue
+			try:
+				with open(B,'r',encoding='utf-8',errors='ignore')as O:
+					for(P,C)in enumerate(O,1):
+						C=C.strip()
+						if C and HUNT_RE.search(C):
+							A.append((os.path.relpath(B,D),P,C[:110]))
+							if len(A)>=F:return A
+			except Exception:continue
+	return A
+def scan_dir(root,max_hits=200,report=None):
+	A=root;B=[];C=hunt(A,max_hits)
+	if not C:return['  Aucune piste trouvée dans %s'%A]
+	B.append('  %d piste(s) dans %s'%(len(C),A))
+	for(D,E,F)in C:B.append('    %s:%d  %s'%(D,E,F))
+	return B
+def write_marker(dest):A='CRACK BY SATAN\n'+'='*24+'\n\n'+'SATAN MAGIC V.%s\n'%VERSION+time.strftime('%Y-%m-%d %H:%M:%S')+'\n';_write_text(os.path.join(dest,'CRACK_BY_SATAN.txt'),A);_emit('  marqueur : CRACK BY SATAN')
+def write_report(dest,lines):
+	try:_write_text(os.path.join(dest,'rapport.txt'),'\n'.join(lines))
+	except Exception:pass
+def _has_signature(blob):
+	'True/False si un binaire PE a un certificat Authenticode, None sinon.';A=blob
+	try:
+		if A[:2]!=b'MZ':return None
+		B=int.from_bytes(A[60:64],'little')
+		if A[B:B+4]!=b'PE\x00\x00':return None
+		C=B+24;E=int.from_bytes(A[C:C+2],'little');D=C+(96 if E==267 else 112);F=int.from_bytes(A[D+4*8+4:D+4*8+8],'little');return F>0
+	except Exception:return None
+def _why_crackable(path,blob,kind):
+	'Explique pourquoi la cible est crackable (protections, exposition).';C=blob;B=kind;F=['',"  == POURQUOI C'EST CRACKABLE =="];A=F.append
+	if B=='pyinstaller':A('  . Archive PyInstaller non chiffree : PYZ + .pyc recuperables sans cle.');A('  . Bytecode Python en clair : desassemblable, souvent decompilable.')
+	elif B=='pyc':A('  . .pyc direct : en-tete + bytecode lisibles.')
+	elif B=='py':A('  . Source Python livre tel quel : tout est lisible.')
+	elif B=='zip':A('  . ZIP non chiffre : contenu extrait sans mot de passe.')
+	elif B=='pyd':A("  . Extension native CPython (.pyd) : inspection statique des imports et de l'ABI possible.");A("  . Le contenu natif n'est pas du bytecode .pyc ; aucune reconstruction .py fiable n'est garantie.")
+	else:A('  . Binaire non protege : chaines et ressources lisibles.')
+	J=C.lower();D=[]
+	for(K,L)in((b'pyarmor','PyArmor'),(b'nuitka','Nuitka'),(b'py2exe','py2exe'),(b'themida','Themida'),(b'vmprotect','VMProtect'),(b'enigma','Enigma'),(b'upx!','UPX'),(b'obfuscat','obfuscation')):
+		if K in J:D.append(L)
+	if D:A('  . Protections reperees : %s (contournables, voir pistes).'%', '.join(sorted(set(D))))
+	else:A('  . Aucune protection lourde (pas de PyArmor/Nuitka/Themida/VMProtect).')
+	G=_has_signature(C)
+	if G is False:A('  . Pas de signature Authenticode : binaire modifiable et redistribuable.')
+	elif G is True:A('  . Signature Authenticode presente (a verifier apres patch).')
+	try:E=[A.decode('latin-1')for A in STRING_RE.findall(C[:20000000])]
+	except Exception:E=[]
+	H={A for A in E if re.match('(?i)^https?://',A)};I={A for A in E if re.search('(?i)(pass(word|wd)?|api[_-]?key|secret|token|bearer)',A)}
+	if H:A('  . %d URL/endpoints en clair.'%len(H))
+	if I:A('  . %d chaine(s) sensible(s) en clair (mot de passe / cle / token).'%len(I))
+	return F
+def _why_crackable_detail(pycs,pyc_dir=None):
+	F=pyc_dir;C=pycs;A=[]
+	if not C:return A
+	A.append('  . %d modules .pyc recuperes : desassemblage complet, decompilation selon version.'%len(C));D=set()
+	for B in C:
+		if F:
+			try:E=os.path.relpath(B,F)
+			except Exception:E=os.path.basename(B)
+		else:E=os.path.basename(B)
+		H=E.replace('\\','/').split('/')[0].split('.')[0].lower()
+		if H in VENDOR_ROOTS:continue
+		G=os.path.splitext(os.path.basename(B))[0]
+		if LICENSE_RE.search(G):D.add(G)
+	if D:A.append('  . Verifications de licence/activation cote client : %s'%', '.join(sorted(D)[:8]))
+	return A
+def _crack_impl(path,out_dir=None,patch=True,decompile_mods=True,strings=True,deep=False,max_hits=25,swaps=None,report=None,build=False,onefile=True,windowed=False,build_args=None):
+	o=report;n=decompile_mods;d=max_hits;X=strings;R=patch;J=swaps;F=out_dir;C=path;F=F or OUT_DIR;os.makedirs(F,exist_ok=True);C=normalize_path(C);A=o if o is not None else[];A.append('  CRACK BY SATAN');_emit('  analyse : %s'%os.path.basename(str(C)))
+	if build:
+		e=find_entry(C)
+		if e is None:A.append("  [!] aucun point d'entrée exploitable dans : %s"%C);A.append('      (attendu : main.py / app.py / un seul .py)');return'\n'.join(A)
+		A.append('  Projet : %s'%e);p=build_from_python(e,F,onefile,windowed,build_args,A)
+		if not p:return'\n'.join(A)
+		C=p;A.append('')
+	try:H=_read(C)
+	except Exception as f:A.append('  [!] lecture impossible : %s'%f);return'\n'.join(A)
+	E=_detect_blob(H,C);A.append('  Type : %s'%E);A.extend(_why_crackable(C,H,E));J=J or[]
+	if E=='pyinstaller':
+		B=_prepare(C,F);A.append("  Extraction de l'archive ...");g=extract_pyinstaller(C,F,H,A);A.append('  %d modules + %d fichiers PYZ + %d data -> %s'%(g['written'],g['pyz'],g['data'],B));_inventory_native_extensions(B,A);write_marker(B);G=os.path.join(B,'_pyc');prune_stdlib(G,A);fix_packages(G,A);S=[os.path.join(B,A)for(B,D,C)in os.walk(G)for A in C if A.endswith('.pyc')];A.extend(_why_crackable_detail(S,G));_emit('  modules .pyc : %d'%len(S))
+		if n:
+			q,Y=0,[]
+			for(r,P)in enumerate(S,1):
+				if decompile(P):q+=1
+				else:Y.append(P)
+				if r%25==0:_emit('  decompilation %d/%d'%(r,len(S)))
+			A.append('  %d/%d modules décompilés'%(q,len(S)))
+			if Y:
+				s=interesting_pycs(Y,deep);A.append('  %d modules ciblés (sur %d non décompilés) : disasm + chaînes'%(len(s),len(Y)))
+				for P in s:
+					try:K=os.path.relpath(P,G)
+					except Exception:K=os.path.basename(P)
+					T=os.path.join(B,'_disasm',os.path.splitext(K)[0]+'.dis.txt');os.makedirs(os.path.dirname(T),exist_ok=True);_dis_dump(P,T);_dump_strings(P,G,os.path.join(B,'_strings'))
+		if R:
+			_emit('  patch des modules applicatifs ...')
+			try:U,I=patch_pyinstaller(C,H,J,deep)
+			except Exception as f:U,I=None,[];A.append('  [!] patch : %s'%f)
+			if I:
+				A.append('  PATCH sur %d module(s) :'%len(I))
+				for(A7,Z)in I[:10]:A.append('    %s -> %s'%(A7,', '.join(Z)))
+				A.append('  Exe patché : %s'%U)
+			else:A.append('  PATCH : aucun motif, rien modifié.')
+		L=hunt(B,d)
+		if L:
+			A.append('');A.append('  Pistes :')
+			for(K,V,W)in L[:10]:A.append('    %s:%d  %s'%(K,V,W))
+		finalize(B,C,E,A);write_report(B,A);return'\n'.join(A)
+	if E=='pyz':B=_prepare(C,F);G=os.path.join(B,'_pyc');os.makedirs(G,exist_ok=True);A8=_extract_pyz(H,G,None,A);prune_stdlib(G,A);fix_packages(G,A);A.append('  %d modules extraits -> %s'%(A8,G));finalize(B,C,E,A);return'\n'.join(A)
+	if E=='pyc':
+		B=_prepare(C,F)
+		if n:
+			T=decompile(C,os.path.join(B,os.path.splitext(os.path.basename(C))[0]+'.py'))
+			if T:A.append('  Décompilé : %s'%T)
+			else:
+				t=os.path.join(B,'disasm.txt')
+				if _dis_dump(C,t):A.append('  Décompilation impossible (bytecode récent) -> %s'%t)
+				else:A.append('  [!] bytecode illisible')
+		if X:M=_read(C);N=os.path.join(B,'strings.txt');_write_text(N,'\n'.join(A.decode('latin-1')for A in STRING_RE.findall(M)));A.append('  chaînes -> %s'%N)
+		if R:
+			A9,Z=_patch_pyc_file(C,J)
+			if Z:A.append('  PATCH : %s'%', '.join(Z));A.append('  .pyc patché : %s'%A9)
+			else:A.append('  PATCH : aucun motif.')
+		finalize(B,C,E,A);return'\n'.join(A)
+	if E=='py':
+		B=_prepare(C,F);A.extend(analyze_py(C,B,R,J,A))
+		try:Q=_decode_python_source(_read(C))or'';Q=Q[:2000000]
+		except Exception:Q=''
+		a=_deobf_looks_loader(Q)
+		if not a and Q:
+			try:
+				u=ast.parse(Q);v={}
+				for D in ast.walk(u):
+					if isinstance(D,ast.ImportFrom):
+						for b in D.names:
+							if b.name in{'b64decode','urlsafe_b64decode','b32decode','b16decode','b85decode','a85decode','unhexlify','a2b_hex','decompress'}:v[b.asname or b.name]=b.name
+				h=[];i=[];w=0;x=False;y=False
+				for D in ast.walk(u):
+					if isinstance(D,ast.Call):
+						if isinstance(D.func,ast.Name):h.append(v.get(D.func.id,D.func.id))
+						elif isinstance(D.func,ast.Attribute):h.append(D.func.attr)
+					elif isinstance(D,ast.Constant):
+						if isinstance(D.value,str):
+							j=re.sub('\\s+','',D.value)
+							if len(j)>=24 and re.fullmatch('[A-Za-z0-9_+/=%-]+',j):i.append(len(j))
+						elif type(D.value)is int and 0<=D.value<=255:w+=1
+					elif isinstance(D,ast.BinOp)and isinstance(D.op,ast.BitXor):x=True
+					elif isinstance(D,ast.Name)and D.id=='chr':y=True
+				O=set(h);AA=bool(O&{'exec','eval','compile'});AB=bool(O&{'b64decode','urlsafe_b64decode','standard_b64decode','b32decode','b16decode','b85decode','a85decode','unhexlify','a2b_hex','fromhex','decompress','loads','decode'});AC=max(i,default=0)>=80 or sum(i)>=180;AD=('chr'in O or y)and bool(O&{'join','bytes','bytearray'});AE=x and bool(O&{'bytes','bytearray'});AF='getattr'in O and'__import__'in O;AG=w>=24 and bool(O&{'bytes','bytearray','chr'});a=bool(AA and(AB or AC or AD or AE or AF or AG))
+			except(SyntaxError,ValueError,TypeError,RecursionError,MemoryError):a=False
+		if a:
+			A.append('  source potentiellement obfusquee -> analyse automatique ...')
+			try:k=deobfuscate_file(C,B);A.append(k)
+			except Exception as AH:k='';A.append('  [!] deobfuscation automatique interrompue : %s'%AH)
+			l=os.path.join(B,os.path.splitext(os.path.basename(C))[0]+'_deobf.py')
+			if os.path.isfile(l):
+				try:m=_decode_python_source(_read(l))
+				except Exception:m=None
+				if m and m!=Q:A.append('  analyse de la source deobfusquee :');A.extend(analyze_py(l,B,R,J,A))
+				elif k:A.append("  aucune couche differente de la source originale n'a ete validee.")
+		if X:M=_read(C);N=os.path.join(B,'strings.txt');_write_text(N,'\n'.join(A.decode('latin-1')for A in STRING_RE.findall(M)));A.append('  chaînes -> %s'%N)
+		finalize(B,C,E,A);return'\n'.join(A)
+	if E=='zip':
+		B=_prepare(C,F)
+		with zipfile.ZipFile(C)as AI:AJ=_safe_extract_zip(AI,B);A.append('  %d entrées extraites en sécurité -> %s'%(AJ,B))
+		write_marker(B)
+		if R:
+			I=0
+			for(AK,_,AL)in os.walk(B):
+				for z in AL:
+					if z.lower().endswith(('.py','.js','.json')):
+						A0=os.path.join(AK,z);M=_read(A0);c=M
+						for(A1,A2)in list(SWAPS)+J:
+							if len(A1)==len(A2):c=c.replace(A1,A2)
+						if c!=M:_write(A0,c);I+=1
+			if I:A.append('  PATCH : %d fichier(s).'%I)
+		L=hunt(B,d)
+		if L:
+			A.append('');A.append('  Pistes :')
+			for(K,V,W)in L[:10]:A.append('    %s:%d  %s'%(K,V,W))
+		finalize(B,C,E,A);return'\n'.join(A)
+	if E=='pyd':
+		B=_prepare(C,F);A.extend(_inspect_pyd_extension(C,H))
+		if X:A3=os.path.join(B,'native_strings.txt');_write_text(A3,'\n'.join(A.decode('latin-1')for A in STRING_RE.findall(H)));A.append('  Chaînes natives -> %s'%A3)
+		AM=os.path.join(B,'dependencies.txt');A.append('  Inventaire des outils -> %s'%AM);AR=write_report(B,A);return'\n'.join(A)
+	if E!='pe':A.append('  [!] fichier non reconnu : ni binaire PE, ni archive prise en charge, ni source Python valide.');return'\n'.join(A)
+	B=_prepare(C,F);A.extend(_pe_diag(H));A.append('');A4,A5,AN=carve_pe(H,B)
+	if A4:A.append('  %d ZIP extraite(s) -> zip_*/'%A4)
+	if A5:
+		A.append('  %d fichiers Electron -> asar/'%A5);write_marker(B)
+		if R:
+			I=patch_asar_files(os.path.join(B,'asar'),J)
+			if I:A6=os.path.join(B,'_app.asar');repack_asar(os.path.join(B,'asar'),A6);AO,AP=os.path.splitext(C);U='%s_patched%s'%(AO,AP);AQ=H[:AN]+_read(A6);_write(U,AQ);A.append('  PATCH JS sur %d fichier(s)'%I);A.append('  Exe patché : %s'%U)
+	if X:M=H;N=os.path.join(B,'strings.txt');_write_text(N,'\n'.join(A.decode('latin-1')for A in STRING_RE.findall(M)));A.append('  chaînes -> %s'%N)
+	L=hunt(B,d)
+	if L:
+		A.append('');A.append('  Pistes :')
+		for(K,V,W)in L[:10]:A.append('    %s:%d  %s'%(K,V,W))
+	finalize(B,C,E,A);write_report(B,A);return'\n'.join(A)
+def crack(path,out_dir=None,patch=True,decompile_mods=True,strings=True,deep=False,max_hits=25,swaps=None,report=None,build=False,onefile=True,windowed=False,build_args=None):
+	'Wrapper : garantit un dossier reorganise + un main.py, meme si le crack plante.';L=build;K=report;J=swaps;I=max_hits;H=strings;G=decompile_mods;F=patch;C=path;A=out_dir;A=A or OUT_DIR
+	if not L:
+		try:
+			D=normalize_path(C)
+			if os.path.isfile(D):
+				O=_detect_blob(_read(D),D)
+				if O in('unknown','pyd'):return _crack_impl(C,out_dir=A,patch=F,decompile_mods=G,strings=H,deep=deep,max_hits=I,swaps=J,report=K,build=False)
+			M=os.path.splitext(os.path.basename(D))[0];E=os.path.join(A,M);os.makedirs(E,exist_ok=True);write_launcher(E);organize_output(E,M)
+		except Exception:pass
+	try:return _crack_impl(C,out_dir=A,patch=F,decompile_mods=G,strings=H,deep=deep,max_hits=I,swaps=J,report=K,build=L,onefile=onefile,windowed=windowed,build_args=build_args)
+	finally:
+		try:
+			P=normalize_path(C);B=os.path.join(A,os.path.splitext(os.path.basename(P))[0])
+			if not os.path.isdir(B)and os.path.isdir(A):
+				N=[os.path.join(A,B)for B in os.listdir(A)if os.path.isdir(os.path.join(A,B))and B!='_build']
+				if N:B=max(N,key=os.path.getmtime)
+			if os.path.isdir(B):
+				try:fix_packages(os.path.join(B,'_pyc'))
+				except Exception:pass
+				try:merge_native(B)
+				except Exception:pass
+				try:clean_junk(B);verify_dossier(B)
+				except Exception:pass
+				try:write_launcher(B)
+				except Exception:pass
+				try:organize_output(B,os.path.basename(B))
+				except Exception:pass
+		except Exception:pass
+ENTRY_NAMES='main.py','app.py','__main__.py','run.py','start.py'
+def find_entry(path):
+	'Trouve une vraie source Python sans imposer main.py ou app.py.';A=path;A=normalize_path(A)
+	def C(candidate):
+		A=candidate
+		if not os.path.isfile(A)or not A.lower().endswith('.py'):return False
+		try:return _decode_python_source(_read(A))is not None
+		except OSError:return False
+	if os.path.isfile(A):return A if C(A)else None
+	if not os.path.isdir(A):return None
+	for E in ENTRY_NAMES:
+		B=os.path.join(A,E)
+		if C(B):return B
+	D=sorted(B for B in os.listdir(A)if B.lower().endswith('.py')and not B.startswith('_')and C(os.path.join(A,B)))
+	if len(D)==1:return os.path.join(A,D[0])
+	return None
+def build_from_python(entry,out_dir,onefile=True,windowed=False,extra=None,report=None):
+	"Compile un .py en binaire avec PyInstaller. Retourne le chemin de l'exe.";B=entry;A=report
+	if importlib.util.find_spec('PyInstaller')is None:
+		if A is not None:A.append('  [!] PyInstaller absent : python -m pip install pyinstaller')
+		return None
+	C=os.path.join(out_dir,'_build');os.makedirs(C,exist_ok=True);G=os.path.join(C,'dist');D=[PY,'-m','PyInstaller','--noconfirm','--clean','--log-level','WARN','--distpath',G,'--workpath',os.path.join(C,'build'),'--specpath',C,'--onefile'if onefile else'--onedir','--console'if not windowed else'--windowed'];D+=list(extra or[]);D.append(os.path.abspath(B))
+	if A is not None:A.append('  build : %s'%' '.join(D[:1]+['-m','PyInstaller',B]))
+	try:E=subprocess.run(D,capture_output=True,text=True,errors='replace',cwd=os.path.dirname(os.path.abspath(B))or'.',timeout=1800)
+	except Exception as H:
+		if A is not None:A.append('  [!] build interrompu : %s'%H)
+		return None
+	I=os.path.splitext(os.path.basename(B))[0];F=os.path.join(G,I+('.exe'if os.name=='nt'else''))
+	if not os.path.exists(F):
+		if A is not None:
+			J=(E.stderr or E.stdout or'').strip().splitlines()[-6:];A.append('  [!] build échoué (code %s)'%E.returncode)
+			for K in J:A.append('    %s'%K[:160])
+		return None
+	if A is not None:A.append('  build ok -> %s'%F)
+	return F
+def normalize_path(path):
+	A=path;A=os.path.expandvars(os.path.expanduser(A.strip().strip('"').strip("'")))
+	if not os.path.isabs(A)and not os.path.exists(A):
+		B=os.path.join(BASE_DIR,A)
+		if os.path.exists(B):return B
+	return A
+DEFAULT_CONFIG={'patch':True,'decompile':True,'strings':True,'deep':False,'build':False,'max_hits':25,'last_target':'','history':[],'theme':DEFAULT_THEME,'obfuscator':'internal','obfuscation_layers':2,'obfuscation_target_size':None}
+def load_config():
+	A=dict(DEFAULT_CONFIG)
+	try:
+		with open(CONFIG_FILE,encoding='utf-8')as B:A.update(json.load(B))
+	except Exception:pass
+	return A
+def save_config(cfg):
+	try:
+		with open(CONFIG_FILE,'w',encoding='utf-8')as A:json.dump(cfg,A,indent=2,ensure_ascii=False)
+	except Exception:pass
+def _try_unwrap_all(data):
+	A=data;B=[];C=A.strip()
+	for E in(lambda x:base64.b64decode(x,validate=False),lambda x:base64.urlsafe_b64decode(x),lambda x:base64.b32decode(x),lambda x:base64.b16decode(x)):
+		try:
+			D=E(C)
+			if D and D!=A:B.append(D)
+		except Exception:pass
+	for F in(15,-15,31):
+		try:B.append(zlib.decompress(A,F))
+		except Exception:pass
+	if A[:3]==b'BZh':
+		try:B.append(bz2.decompress(A))
+		except Exception:pass
+	try:B.append(lzma.decompress(A))
+	except Exception:pass
+	try:
+		if re.fullmatch(b'(?:[0-9a-fA-F]{2}){8,}',C):B.append(binascii.unhexlify(C))
+	except Exception:pass
+	return B
+def _normalize_obfuscator_engine(engine):
+	A=str(engine or'internal').strip().lower()
+	if A in('pyminifier','python_minifier','pythonminifier'):return'python-minifier'
+	return A
+def _obfuscator_status(engine):
+	A=engine;A=_normalize_obfuscator_engine(A)
+	if A=='internal':return True,'moteur interne SATAN MAGIC'
+	if A=='pyarmor':
+		B=False
+		for C in('pyarmor','pyarmor.cli'):
+			try:importlib.metadata.version(C);B=True;break
+			except importlib.metadata.PackageNotFoundError:continue
+			except Exception:continue
+		return B,'PyArmor'
+	if A=='python-minifier':
+		try:B=importlib.util.find_spec('python_minifier')is not None
+		except(ImportError,ValueError,ModuleNotFoundError):B=False
+		return B,'Python Minifier'
+	return False,'moteur inconnu'
+def _collect_generated_python(root,preferred_name):
+	'Retourne uniquement le script de sortie attendu, jamais un fichier runtime.';B=preferred_name;A=root;A=os.path.abspath(A);B=os.path.basename(B).lower();F=os.path.join(A,B)
+	if os.path.isfile(F):return F
+	C=[]
+	for(G,D,I)in os.walk(A):
+		D[:]=[A for A in D if A!='__pycache__'and not A.startswith('.pyarmor')]
+		if'pyarmor_runtime'in os.path.basename(G).lower():D[:]=[];continue
+		for E in I:
+			if E.lower()!=B or E.lower()=='__init__.py':continue
+			H=os.path.join(G,E)
+			if os.path.isfile(H):C.append(H)
+	return C[0]if len(C)==1 else None
+def _pyarmor_install_command():return'"%s" -m pip install --upgrade --force-reinstall "pyarmor==9.2.7"'%sys.executable
+def _pyarmor_distribution_version():
+	for A in('pyarmor','pyarmor.cli'):
+		try:return importlib.metadata.version(A)
+		except importlib.metadata.PackageNotFoundError:continue
+		except Exception:continue
+	return None
+def _pyarmor_command_prefixes(interpreter):
+	'Construit les commandes PyArmor du même environnement Python uniquement.';A=[];B=[interpreter]
+	if sys.version_info>=(3,11):B.append('-P')
+	B.extend(['-m','pyarmor.cli']);A.append(B);C=[]
+	try:import sysconfig as H;C.append(H.get_path('scripts'))
+	except Exception:pass
+	try:
+		import site;D=site.getuserbase()
+		if D:C.extend((os.path.join(D,'Scripts'),os.path.join(D,'bin')))
+	except Exception:pass
+	for E in C:
+		if not E:continue
+		for I in('pyarmor.exe','pyarmor')if os.name=='nt'else('pyarmor',):
+			F=os.path.join(E,I)
+			if os.path.isfile(F):
+				G=[F]
+				if G not in A:A.append(G)
+	return A
+def _minify_python_text(source,filename,level=2,rename_locals=None):
+	'Transformation source prudente. Ne retire ni docstrings, ni assertions, ni annotations.';E=filename;C=rename_locals;A=level;import python_minifier as G
+	try:A=max(1,min(6,int(A)))
+	except(TypeError,ValueError):A=2
+	if C is None:C=A>=2
+	F=A>=2;D=A>=4;B=G.minify(source,filename=E,remove_annotations=False,remove_literal_statements=False,remove_pass=D,combine_imports=F,hoist_literals=False,rename_locals=C,rename_globals=False,remove_asserts=False,remove_debug=False,remove_explicit_return_none=D,remove_builtin_exception_brackets=D,constant_folding=False,prefer_single_line=F,remove_dead_branches=False)
+	if not isinstance(B,str)or not B.strip():raise ValueError('Python Minifier a retourne un resultat vide')
+	compile(B,E,'exec',dont_inherit=True);return B
+def _runtime_import_from_pyarmor(source):
+	'Repere le nom du paquet runtime precise attendu par le script genere.';C='^\\s*from\\s+([A-Za-z_]\\w*)\\s+import\\s+__pyarmor__','^\\s*import\\s+([A-Za-z_]\\w*)'
+	for D in C:
+		A=re.search(D,source,re.MULTILINE)
+		if A:
+			B=A.group(1)
+			if'pyarmor_runtime'in B:return B
+	return None
+def _subprocess_text(value):
+	A=value
+	if A is None:return''
+	if isinstance(A,bytes):return A.decode('utf-8','replace')
+	return str(A)
+def _obfuscate_with_pyarmor(path,out_dir):
+	'Lance PyArmor 9.2.7 dans un espace isolé et vérifie script + runtime.';D=os.path.abspath(path);B=os.path.abspath(sys.executable)
+	if not os.path.isfile(B):return None,'','Interpreteur Python introuvable : %s'%B
+	h=os.urandom(4).hex();P=os.path.abspath(os.path.join(out_dir,'pyarmor',os.path.splitext(os.path.basename(path))[0]+'_'+h));J=os.path.join(P,'work');C=os.path.join(P,'dist');os.makedirs(J,exist_ok=False);os.makedirs(C,exist_ok=False);E=_pyarmor_distribution_version()
+	if not E:return None,'','PyArmor est absent de cet environnement Python (%s). Installe-le avec : %s'%(B,_pyarmor_install_command())
+	Q=re.match('^\\s*(\\d+)\\.(\\d+)\\.(\\d+)',E)
+	if not Q:return None,'','Version PyArmor illisible dans les metadonnees : %s'%E
+	R=tuple(int(A)for A in Q.groups())
+	if R!=(9,2,7):return None,'','SATAN MAGIC attend PyArmor 9.2.7, mais %s est installe dans %s.\nInstallation : %s'%(E,B,_pyarmor_install_command())
+	G=os.environ.copy();G['PYTHONUTF8']='1';G['PYTHONIOENCODING']='utf-8:replace';G.pop('PYTHONPATH',None);G.pop('PYTHONHOME',None);i=_pyarmor_command_prefixes(B);S=D;K='Pre-pass Python Minifier : non installe, ignore.'
+	try:
+		T=_decode_python_source(_read(D))
+		if T is None:return None,'','La source Python est invalide avant le lancement de PyArmor.'
+		try:j=_minify_python_text(T,D,level=2,rename_locals=False);U=os.path.join(J,os.path.basename(D));_write_text(U,j);S=U;K='Pre-pass Python Minifier : applique (profil conservateur).'
+		except(ImportError,ModuleNotFoundError):pass
+		except Exception as F:K='Pre-pass Python Minifier ignore : %s: %s'%(type(F).__name__,F)
+	except OSError as F:return None,'','Lecture de la source impossible avant PyArmor : %s'%F
+	def V(command,timeout):
+		D=timeout
+		try:B=subprocess.run(command,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=D,check=False,env=G,cwd=J);C='\n'.join(A for A in((B.stdout or'').strip(),(B.stderr or'').strip())if A).strip();return B.returncode,C,None
+		except subprocess.TimeoutExpired as A:C='\n'.join(A for A in(_subprocess_text(A.stdout),_subprocess_text(A.stderr))if A).strip();return None,C,'delai depasse (%ss)'%D
+		except(OSError,subprocess.SubprocessError)as A:return None,'','%s: %s'%(type(A).__name__,A)
+	L=None;M='';W=[]
+	for N in i:
+		X,Y,Z=V(N+['--version'],45)
+		if not Z and X==0:L=N;M=Y;break
+		W.append('%s -> %s'%(subprocess.list2cmdline(N),(Z or Y or'code retour %s'%X)[-800:]))
+	if L is None:H='\n'.join(W)or'aucune commande PyArmor disponible';return None,H,'Le CLI PyArmor 9.2.7 ne demarre pas avec le Python actif.\nInterpreteur : %s\nTentatives :\n%s\nInstallation : %s'%(B,H[-2400:],_pyarmor_install_command())
+	a=re.search('(?<!\\d)(\\d+)\\.(\\d+)\\.(\\d+)(?!\\d)',M)
+	if a:
+		b=tuple(int(A)for A in a.groups())
+		if b!=R:return None,M,'Version PyArmor incoherente : metadata=%s, CLI=%s. Reinstalle avec : %s'%(E,'.'.join(map(str,b)),_pyarmor_install_command())
+	c=L+['gen','-O',C,S];d,A,e=V(c,900)
+	if e or d!=0:H=e or A or'code retour %s'%d;return None,A,'PyArmor 9.2.7 a echoue.\nInterpreteur : %s\nCommande : %s\n%s'%(B,subprocess.list2cmdline(c),H[-2400:])
+	I=_collect_generated_python(C,os.path.basename(D))
+	if not I:
+		try:f=', '.join(sorted(os.listdir(C))[:80])or'(vide)'
+		except OSError:f='(dossier inaccessible)'
+		return None,A,'PyArmor a termine mais le script de sortie attendu est absent ou ambigu.\nFichier attendu : %s\nDossier dist : %s\nContenu : %s\nLogs : %s'%(os.path.basename(D),C,f,A[-1600:])
+	try:g=_decode_python_source(_read(I))
+	except OSError as F:return None,A,'Lecture du fichier genere impossible : %s'%F
+	if g is None:return None,A,'PyArmor a genere un fichier qui ne passe pas la validation syntaxique Python : %s'%I
+	O=_runtime_import_from_pyarmor(g)
+	if O:
+		k=os.path.join(C,O)
+		if not os.path.isdir(k):return None,A,'Le script obfusque a ete genere, mais son runtime est absent : %s\nDossier de sortie : %s\nLogs : %s'%(O,C,A[-1600:])
+	l='\n'.join(A for A in('PyArmor %s'%E,K,A)if A).strip();return I,l,''
+def _obfuscate_with_python_minifier(path,out_dir):
+	'Minifie le source avec le moteur Python Minifier installé dans cet interpréteur.';A=path;C=os.path.abspath(A);D=os.path.join(out_dir,'python-minifier',os.path.splitext(os.path.basename(A))[0]+'_'+os.urandom(3).hex());os.makedirs(D,exist_ok=True);E=os.path.join(D,os.path.basename(A))
+	try:import python_minifier as I
+	except(ImportError,ModuleNotFoundError)as B:return None,'','Python Minifier n’est pas installe dans cet environnement. Installe-le avec : %s -m pip install --upgrade python-minifier'%sys.executable
+	try:
+		F=_decode_python_source(_read(C))
+		if F is None:return None,'','Le fichier source ne contient pas une source Python valide.'
+		G=_minify_python_text(F,C,level=4)
+		if _decode_python_source(G.encode('utf-8'))is None:return None,'','Le resultat de Python Minifier ne passe pas la validation Python.'
+		_write_text(E,G)
+		try:H=importlib.metadata.version('python-minifier')
+		except Exception:H=getattr(I,'__version__','installe')
+		return E,'Python Minifier %s'%H,''
+	except Exception as B:return None,'','Python Minifier a echoue : %s: %s'%(type(B).__name__,B)
+def _parse_target_size(value):
+	'Convertit 500ko / 5mo / 512000 en octets, sans accepter de valeur illimitee.';A=value
+	if A is None or A=='':return None
+	if isinstance(A,int):B=A
+	else:
+		D=str(A).strip().lower().replace(' ','').replace(',','.');C=re.fullmatch('(\\d+(?:\\.\\d+)?)(b|o|ko|kio|kb|kib|mo|mio|mb|mib)?',D)
+		if not C:raise ValueError('taille invalide : %r (exemples : 500ko, 1mo, 5mo)'%A)
+		E=float(C.group(1));F=C.group(2)or'b';G={'b':1,'o':1,'ko':1024,'kio':1024,'kb':1024,'kib':1024,'mo':1024**2,'mio':1024**2,'mb':1024**2,'mib':1024**2}[F];B=int(E*G)
+	if B<1:raise ValueError('la taille cible doit etre positive')
+	if B>64*1024*1024:raise ValueError('la taille cible est limitee a 64 Mio')
+	return B
+def _format_file_size(size):
+	A=size;A=int(A)
+	if A>=1024*1024:return'%.2f Mio'%(A/float(1024*1024))
+	if A>=1024:return'%.1f Kio'%(A/1024.)
+	return'%d octets'%A
+def _pad_python_file_to_size(file_path,target_size):
+	"Ajuste la taille d'un .py avec des commentaires ASCII inertes; ne tronque jamais.";I=target_size;D=file_path
+	if I is None:return{'size':os.path.getsize(D),'padding':0,'status':'non demande'}
+	G=_parse_target_size(I);H=_read(D)
+	if _decode_python_source(H)is None:raise ValueError('le fichier genere n est pas une source Python valide')
+	B=len(H)
+	if B>=G:return{'size':B,'padding':0,'status':'sortie deja superieure a la cible'}
+	A=G-B
+	if A==1:return{'size':B,'padding':0,'status':'ecart trop petit pour ajouter un commentaire'}
+	C=[]
+	while A>4096:C.append(4096);A-=4096
+	if A==1:
+		if not C:return{'size':B,'padding':0,'status':'ecart trop petit pour ajouter un commentaire'}
+		C[-1]-=1;A=2
+	C.append(A);J=b''.join(b'\n#'+b'X'*(A-2)for A in C);E=H+J
+	if len(E)!=G:raise AssertionError('erreur interne de calcul de padding')
+	if _decode_python_source(E)is None:raise ValueError('le padding a rendu le fichier Python invalide; sortie originale conservee')
+	F=D+'.satanmagic-tmp'
+	try:_write(F,E);os.replace(F,D)
+	finally:
+		try:
+			if os.path.exists(F):os.remove(F)
+		except OSError:pass
+	return{'size':len(E),'padding':len(J),'status':'taille cible atteinte'}
+def _target_size_summary(info):
+	A=info
+	if not A:return''
+	return'  taille finale : %s (padding : %s; %s)'%(_format_file_size(A['size']),_format_file_size(A['padding']),A['status'])
+def _verify_internal_obfuscation_roundtrip(generated_data,expected_data,max_depth=8):
+	"Verifie statiquement que le format interne permet de retrouver la source.\n\n    Aucun loader genere n'est execute. Les candidats sont evalues avec AST et\n    les decodeurs limites du deobfuscateur SATAN MAGIC.\n    ";B=expected_data
+	if len(B)>32*1024*1024:return None,'verification statique ignoree (source > 32 Mio)'
+	try:
+		import hashlib as L;C=[(bytes(generated_data),0)];E=set();F=0
+		while C and F<256:
+			A,G=C.pop(0)
+			if A==B:return True,'source originale retrouvee exactement'
+			if G>=max_depth or not A or len(A)>64*1024*1024:continue
+			H=L.sha256(A).digest()
+			if H in E:continue
+			E.add(H);F+=1;I=_decode_python_source(A)
+			if I is None:continue
+			for D in _deobf_satanmagic_payloads(I)[:32]:
+				J=D.encode('utf-8')if isinstance(D,str)else bytes(D)
+				if J==B:return True,'source originale retrouvee exactement'
+				C.append((J,G+1))
+		return False,'la source originale ne peut pas etre recuperee exactement depuis le wrapper genere'
+	except Exception as K:return False,'verification interne impossible : %s: %s'%(type(K).__name__,K)
+def _obfuscate_internal_source(path,out_dir,layers=2):
+	'Protection source locale sans payload Base64/XOR ni loader exec.';C=path;D=os.path.abspath(C);J=os.path.splitext(os.path.basename(C))[0];G=os.path.join(out_dir,'satanmagic-local',J+'_'+os.urandom(3).hex());os.makedirs(G,exist_ok=True);B=os.path.join(G,os.path.basename(C))
+	try:E=max(1,min(6,int(layers or 2)))
+	except(TypeError,ValueError):E=2
+	try:
+		F=_decode_python_source(_read(D))
+		if F is None:return None,'','La source Python est invalide.'
+		try:A=_minify_python_text(F,D,level=E);H='Python Minifier + validation AST (profil %d/6)'%E
+		except(ImportError,ModuleNotFoundError):
+			K=ast.parse(F,filename=D,type_comments=True);A=ast.unparse(K)
+			if not A.endswith('\n'):A+='\n'
+			H='AST standard-library (Python Minifier absent; noms conserves)'
+		compile(A,B,'exec',dont_inherit=True);ast.parse(A,filename=B,type_comments=True);_write_text(B,A);return B,H,''
+	except Exception as I:return None,'','Obfuscateur local : %s: %s'%(type(I).__name__,I)
+def obfuscate_file(path,out_dir=None,layers=2,engine='internal',target_size=None):
+	F=target_size;E=out_dir;D=engine;B=path;B=normalize_path(B)
+	if not os.path.isfile(B):return'  [!] fichier introuvable : %s'%B
+	try:K=_read(B)
+	except OSError as C:return'  [!] lecture impossible : %s'%C
+	if _decode_python_source(K)is None:return"  [!] le fichier n'est pas une source Python valide : %s"%B
+	try:F=_parse_target_size(F)
+	except ValueError as C:return'  [!] taille cible invalide : %s'%C
+	D=_normalize_obfuscator_engine(D);L,O=_obfuscator_status(D)
+	if not L:
+		if D=='pyarmor':return'  [!] PyArmor absent de %s. Installation : %s'%(sys.executable,_pyarmor_install_command())
+		if D=='python-minifier':return"  [!] Python Minifier n'est pas installe. Installe-le dans cet environnement pour l'utiliser."
+		return"  [!] moteur d'obfuscation inconnu : %s"%D
+	E=E or OUT_DIR;os.makedirs(E,exist_ok=True);P=os.path.splitext(os.path.basename(B))[0]
+	if D=='pyarmor':
+		A,J,I=_obfuscate_with_pyarmor(B,E)
+		if not A:return"  [!] PyArmor n'a pas produit de fichier exploitable.\n  %s"%(I or'Aucun detail fourni.')
+		try:G=_pad_python_file_to_size(A,F)
+		except Exception as C:return'  [!] sortie PyArmor creee mais ajustement de taille impossible : %s\n  sortie : %s'%(C,A)
+		H=(J or'').strip()
+		if len(H)>1600:H=H[-1600:]
+		return'  OBFUSCATION PYARMOR\n  source : %s\n  sortie : %s\n%s\n%s'%(B,A,_target_size_summary(G),H)
+	if D=='python-minifier':
+		A,J,I=_obfuscate_with_python_minifier(B,E)
+		if not A:return"  [!] Python Minifier n'a pas produit de fichier Python valide.\n  %s"%(I or'Aucun detail fourni.')
+		try:G=_pad_python_file_to_size(A,F)
+		except Exception as C:return'  [!] sortie Minifier creee mais ajustement de taille impossible : %s\n  sortie : %s'%(C,A)
+		return'  PYTHON MINIFIER\n  source : %s\n  sortie : %s\n%s'%(B,A,_target_size_summary(G))
+	A,M,N=_obfuscate_internal_source(B,E,layers=layers)
+	if not A:return'  [!] obfuscateur local impossible : %s'%(N or'aucun detail')
+	try:G=_pad_python_file_to_size(A,F)
+	except Exception as C:
+		try:os.remove(A)
+		except OSError:pass
+		return'  [!] impossible d appliquer la taille cible : %s'%C
+	return'  OBFUSCATION SATAN MAGIC LOCALE\n  methode : %s\n  source : %s\n  sortie : %s\n  verification : syntaxe + AST valides\n%s'%(M,B,A,_target_size_summary(G))
+def _deobf_b64_variants(s):
+	A=[]
+	if isinstance(s,str):D=s.encode('latin-1','ignore')
+	elif isinstance(s,(bytes,bytearray)):D=bytes(s)
+	else:return A
+	if not D or len(D)>4000000:return A
+	B=b''.join(D.split())
+	if len(B)<8 or not re.fullmatch(b'[A-Za-z0-9+/=_-]+',B):return A
+	F=b'='*((4-len(B)%4)%4)
+	for E in(base64.b64decode,base64.urlsafe_b64decode):
+		try:
+			C=E(B+F)
+			if C:A.append(C)
+		except Exception:pass
+	for E in(base64.b32decode,base64.b16decode,base64.b85decode,base64.a85decode):
+		try:
+			C=E(B)
+			if C:A.append(C)
+		except Exception:pass
+	return A
+def _deobf_bytes_variants(blob):
+	'Essaie les formats de compression courants avec une limite de sortie.';B=blob;E=[]
+	if not isinstance(B,(bytes,bytearray))or not B:return E
+	B=bytes(B);D=64*1024*1024
+	for F in(15,-15,31,47):
+		try:
+			C=zlib.decompressobj(F);A=C.decompress(B,D+1)
+			if A and len(A)<=D and not C.unconsumed_tail and C.eof:E.append(A)
+		except Exception:pass
+	if B[:3]==b'BZh':
+		try:
+			C=bz2.BZ2Decompressor();A=C.decompress(B,max_length=D+1)
+			if A and len(A)<=D and C.eof:E.append(A)
+		except Exception:pass
+	if B[:6]==b'\xfd7zXZ\x00'or B[:2]==b']\x00':
+		try:
+			C=lzma.LZMADecompressor();A=C.decompress(B,max_length=D+1)
+			if A and len(A)<=D and C.eof:E.append(A)
+		except Exception:pass
+	return E
+def _deobf_is_source(blob):return _decode_python_source(blob)
+def _deobf_looks_loader(text):
+	A=text.lower();C='b64decode','b32decode','b16decode','b85decode','a85decode','fromhex','unhexlify','a2b_hex','decompress','codecs.decode','marshal.loads','rot13','rot_13','zlib.','lzma.','bz2.';B=any(B in A for B in C);D=any(B in A for B in('exec(','eval(','compile('))
+	if B and(D or'marshal'in A):return True
+	return bool(re.search('[\'\\"][A-Za-z0-9_+/=-]{120,}[\'\\"]',text))and B
+def _deobf_is_zlib(head):A=head;return len(A)>=2 and A[0]&15==8 and(A[0]<<8|A[1])%31==0
+def _deobf_xor_variants(blob):
+	A=blob;B=[]
+	if not isinstance(A,(bytes,bytearray))or not A:return B
+	A=bytes(A)
+	if len(A)>3000000:return B
+	F=A[:4096]
+	for E in range(1,256):
+		C=bytes(A^E for A in F);D=C[:8];G=_deobf_is_zlib(D)or D[:2]==b'\x1f\x8b'or D[:3]==b'BZh'or D[:6]==b'\xfd7zXZ\x00'or D[:4]==b'PK\x03\x04'or b'import 'in C[:512]or b'exec('in C[:512]or b'def 'in C[:512]or b'from 'in C[:512]
+		if G:
+			B.append(bytes(A^E for A in A))
+			if len(B)>=8:break
+	return B
+def _deobf_pyc_variants(blob):
+	A=blob;B=[]
+	if not isinstance(A,(bytes,bytearray))or len(A)<17:return B
+	A=bytes(A);C=set(PYC_MAGICS.values());C.add(PYC_MAGIC)
+	if A[:4]not in C:return B
+	try:E=marshal.loads(A[16:])
+	except Exception:return B
+	try:D=io.StringIO();dis.dis(E,file=D);B.append(D.getvalue())
+	except Exception:pass
+	return B
+class _DeobfEval:
+	"Evaluateur AST strictement statique; aucune instruction cible n'est executee.";MAX_ITEMS=200000;MAX_BYTES=32*1024*1024;MAX_DEPTH=80;MODULE_PREFIX='__satanmagic_static_module__:'
+	def __init__(A,env=None):A.env=env if env is not None else{};A.aliases={}
+	@staticmethod
+	def _bounded(value):
+		A=value
+		if isinstance(A,(bytes,bytearray,str)):return len(A)<=_DeobfEval.MAX_BYTES
+		if isinstance(A,(list,tuple,set,dict)):return len(A)<=_DeobfEval.MAX_ITEMS
+		return True
+	@staticmethod
+	def _as_bytes(value):
+		A=value
+		if isinstance(A,str):
+			try:return A.encode('latin-1')
+			except UnicodeEncodeError:return A.encode('utf-8')
+		if isinstance(A,(bytes,bytearray)):return bytes(A)
+		if isinstance(A,(list,tuple))and all(type(A)is int and 0<=A<=255 for A in A):return bytes(A)
+		return None
+	@staticmethod
+	def _as_text(value):
+		A=value
+		if isinstance(A,str):return A
+		if isinstance(A,(bytes,bytearray)):return bytes(A).decode('latin-1','replace')
+		return None
+	def bind_imports(C,tree):
+		for B in ast.walk(tree):
+			if isinstance(B,ast.Import):
+				for A in B.names:D=A.name.split('.')[0];C.aliases[A.asname or D]=A.name if A.asname else D
+			elif isinstance(B,ast.ImportFrom)and B.module:
+				for A in B.names:
+					if A.name!='*':C.aliases[A.asname or A.name]=B.module+'.'+A.name
+	def ev(A,node):
+		try:B=A._ev(node,0);return B if A._bounded(B)else None
+		except Exception:return None
+	def _ev(E,node,depth):
+		F=depth;A=node
+		if A is None or F>E.MAX_DEPTH:return None
+		if isinstance(A,ast.Constant):
+			D=A.value
+			if isinstance(D,(str,bytes,int,bool,float))and not isinstance(D,complex):return D if E._bounded(D)else None
+			return None
+		if isinstance(A,ast.Name):return E.env.get(A.id)
+		if isinstance(A,(ast.List,ast.Tuple,ast.Set)):
+			G=[E._ev(A,F+1)for A in A.elts]
+			if any(A is None for A in G):return None
+			if isinstance(A,ast.Tuple):return tuple(G)
+			if isinstance(A,ast.Set):
+				try:return set(G)
+				except TypeError:return None
+			return G
+		if isinstance(A,ast.Dict):
+			M={}
+			for(W,X)in zip(A.keys,A.values):
+				Q=E._ev(W,F+1);D=E._ev(X,F+1)
+				if Q is None or D is None:return None
+				try:M[Q]=D
+				except TypeError:return None
+				if len(M)>E.MAX_ITEMS:return None
+			return M
+		if isinstance(A,ast.BinOp):
+			C=E._ev(A.left,F+1);B=E._ev(A.right,F+1)
+			if C is None or B is None:return None
+			try:
+				if isinstance(A.op,ast.Add):
+					if type(C)is not type(B)or not isinstance(C,(str,bytes,bytearray,list,tuple)):return None
+					N=E.MAX_BYTES if isinstance(C,(str,bytes,bytearray))else E.MAX_ITEMS
+					if len(C)+len(B)>N:return None
+					D=C+B
+				elif isinstance(A.op,ast.Mult):
+					if isinstance(C,(str,bytes,bytearray,list,tuple))and type(B)is int:K,L=C,B
+					elif isinstance(B,(str,bytes,bytearray,list,tuple))and type(C)is int:K,L=B,C
+					else:return None
+					N=E.MAX_BYTES if isinstance(K,(str,bytes,bytearray))else E.MAX_ITEMS
+					if abs(L)>E.MAX_ITEMS or len(K)*abs(L)>N:return None
+					D=K*L
+				elif isinstance(A.op,ast.BitXor)and type(C)is int and type(B)is int:D=C^B
+				elif isinstance(A.op,ast.BitAnd)and type(C)is int and type(B)is int:D=C&B
+				elif isinstance(A.op,ast.BitOr)and type(C)is int and type(B)is int:D=C|B
+				elif isinstance(A.op,ast.LShift)and type(C)is int and type(B)is int and 0<=B<=4096:D=C<<B
+				elif isinstance(A.op,ast.RShift)and type(C)is int and type(B)is int and 0<=B<=4096:D=C>>B
+				elif isinstance(A.op,ast.FloorDiv)and type(C)in(int,float)and type(B)in(int,float)and B:D=C//B
+				elif isinstance(A.op,ast.Mod)and isinstance(C,(str,bytes))and isinstance(B,(str,bytes,tuple,dict)):D=C%B
+				else:return None
+				return D if E._bounded(D)else None
+			except Exception:return None
+		if isinstance(A,ast.UnaryOp):
+			D=E._ev(A.operand,F+1)
+			try:
+				if isinstance(A.op,ast.USub)and type(D)in(int,float):return-D
+				if isinstance(A.op,ast.UAdd)and type(D)in(int,float):return+D
+				if isinstance(A.op,ast.Invert)and type(D)is int:return~D
+				if isinstance(A.op,ast.Not):return not D
+			except Exception:return None
+			return None
+		if isinstance(A,ast.BoolOp):
+			G=[E._ev(A,F+1)for A in A.values]
+			if any(A is None for A in G):return None
+			if isinstance(A.op,ast.And):return all(G)
+			if isinstance(A.op,ast.Or):return next((A for A in G if A),G[-1]if G else None)
+		if isinstance(A,ast.Compare):
+			C=E._ev(A.left,F+1)
+			if C is None:return None
+			for(H,Y)in zip(A.ops,A.comparators):
+				B=E._ev(Y,F+1)
+				if B is None:return None
+				try:
+					if isinstance(H,ast.Eq):I=C==B
+					elif isinstance(H,ast.NotEq):I=C!=B
+					elif isinstance(H,ast.Lt):I=C<B
+					elif isinstance(H,ast.LtE):I=C<=B
+					elif isinstance(H,ast.Gt):I=C>B
+					elif isinstance(H,ast.GtE):I=C>=B
+					elif isinstance(H,ast.In):I=C in B
+					elif isinstance(H,ast.NotIn):I=C not in B
+					elif isinstance(H,ast.Is):I=C is B
+					elif isinstance(H,ast.IsNot):I=C is not B
+					else:return None
+				except Exception:return None
+				if not I:return False
+				C=B
+			return True
+		if isinstance(A,ast.IfExp):
+			R=E._ev(A.test,F+1)
+			if R is None:return None
+			return E._ev(A.body if R else A.orelse,F+1)
+		if isinstance(A,ast.Subscript):
+			O=E._ev(A.value,F+1)
+			if not isinstance(O,(str,bytes,bytearray,list,tuple)):return None
+			J=A.slice
+			try:
+				if isinstance(J,ast.Slice):Z=E._ev(J.lower,F+1)if J.lower is not None else None;a=E._ev(J.upper,F+1)if J.upper is not None else None;b=E._ev(J.step,F+1)if J.step is not None else None;return O[slice(Z,a,b)]
+				S=E._ev(J,F+1);return O[S]if type(S)is int else None
+			except Exception:return None
+		if isinstance(A,ast.JoinedStr):
+			T=[];U=0
+			for D in A.values:
+				if isinstance(D,ast.Constant):P=str(D.value)
+				elif isinstance(D,ast.FormattedValue):
+					V=E._ev(D.value,F+1)
+					if V is None:return None
+					P=str(V)
+				else:return None
+				U+=len(P)
+				if U>E.MAX_BYTES:return None
+				T.append(P)
+			return''.join(T)
+		if isinstance(A,(ast.GeneratorExp,ast.ListComp,ast.SetComp)):return E._comprehension(A,F)
+		if isinstance(A,ast.Call):return E._call(A,F)
+		return None
+	def _comprehension(A,node,depth):
+		F=depth;B=node
+		if not B.generators or len(B.generators)>3:return None
+		C=[];G=0;D=[False];I={};E={}
+		def M(target,value):
+			C=target
+			if isinstance(C,ast.Name):
+				B=C.id
+				if B not in E:E[B]=B in A.env;I[B]=A.env.get(B)
+				A.env[B]=value;return True
+			return False
+		def K(level):
+			H=level;nonlocal G
+			if D[0]or len(C)>=A.MAX_ITEMS:return
+			if H>=len(B.generators):
+				E=A._ev(B.elt,F+1)
+				if E is None:D[0]=True;return
+				if isinstance(E,(str,bytes,bytearray)):
+					G+=len(E)
+					if G>A.MAX_BYTES:D[0]=True;return
+				C.append(E);return
+			I=B.generators[H];J=A._ev(I.iter,F+1)
+			if not isinstance(J,(str,bytes,bytearray,list,tuple,range)):return
+			if len(J)>A.MAX_ITEMS:return
+			for N in J:
+				if not M(I.target,N):return
+				L=[A._ev(B,F+1)for B in I.ifs]
+				if any(A is None for A in L):D[0]=True;return
+				if all(bool(A)for A in L):K(H+1)
+				if D[0]or len(C)>=A.MAX_ITEMS:return
+		try:K(0)
+		finally:
+			for(H,J)in E.items():
+				if J:A.env[H]=I[H]
+				else:A.env.pop(H,None)
+		if D[0]or len(C)>A.MAX_ITEMS:return None
+		if isinstance(B,ast.SetComp):
+			try:return set(C)
+			except TypeError:return None
+		return C
+	def _module_of(B,node,depth):
+		D=depth;A=node
+		if isinstance(A,ast.Name):
+			E=B.aliases.get(A.id)
+			if E:return E
+			C=B.env.get(A.id)
+			if isinstance(C,str)and C.startswith(B.MODULE_PREFIX):return C[len(B.MODULE_PREFIX):]
+			return A.id
+		if isinstance(A,ast.Attribute):F=B._module_of(A.value,D+1);return F+'.'+A.attr if F else A.attr
+		if isinstance(A,ast.Call)and isinstance(A.func,ast.Name)and A.func.id=='__import__'and A.args:
+			C=B._ev(A.args[0],D+1)
+			if isinstance(C,str):return C
+		return None
+	def _call(B,node,depth):
+		O=node;M=depth;F=O.func;C=None;I=None;H=None
+		if isinstance(F,ast.Name):
+			P=B.aliases.get(F.id,F.id)
+			if'.'in P:I,C=P.rsplit('.',1)
+			else:C=P
+		elif isinstance(F,ast.Attribute):C=F.attr;I=B._module_of(F.value,M+1);H=B._ev(F.value,M+1)
+		elif isinstance(F,ast.Call)and isinstance(F.func,ast.Name)and F.func.id=='getattr'and len(F.args)>=2:
+			S=B._ev(F.args[0],M+1);Z=B._ev(F.args[1],M+1)
+			if isinstance(S,str)and S.startswith(B.MODULE_PREFIX)and isinstance(Z,str):P=S[len(B.MODULE_PREFIX):]+'.'+Z;I,C=P.rsplit('.',1)
+		A=[B._ev(A,M+1)for A in O.args]
+		if any(A is None for A in A):
+			if not(C in('exec','eval','compile')and A):pass
+		a={A.arg:B._ev(A.value,M+1)for A in O.keywords if A.arg}
+		if any(A is None for A in a.values()):a={}
+		def T(value):return B._as_bytes(value)
+		def Q(func,data):
+			try:A=func(data);return A if isinstance(A,(bytes,bytearray,str))and B._bounded(A)else None
+			except Exception:return None
+		U=A[0]if A else None;E=T(U)
+		if C in('b64decode','urlsafe_b64decode','standard_b64decode','a2b_base64'):
+			if E is None:return None
+			E=b''.join(E.split());b=b'='*((4-len(E)%4)%4);g=T(A[1])if len(A)>1 else None
+			try:
+				if C=='urlsafe_b64decode':return Q(base64.urlsafe_b64decode,E+b)
+				return Q(lambda value:base64.b64decode(value,altchars=g),E+b)
+			except Exception:return None
+		if C=='b32decode'and E is not None:c=b''.join(E.split());return Q(base64.b32decode,c+b'='*((8-len(c)%8)%8))
+		if C=='b16decode'and E is not None:return Q(base64.b16decode,E.upper())
+		if C in('b85decode','a85decode')and E is not None:h=base64.b85decode if C=='b85decode'else base64.a85decode;return Q(h,E)
+		if C in('unhexlify','a2b_hex')and E is not None:
+			try:return binascii.unhexlify(re.sub(b'\\s+',b'',E))
+			except Exception:return None
+		if C=='fromhex'and(I in(None,'bytes','bytearray')or isinstance(H,(bytes,bytearray))):
+			V=B._as_text(U if U is not None else H)
+			if V is not None and len(V)<=B.MAX_BYTES*2:
+				try:D=bytes.fromhex(V);return D if B._bounded(D)else None
+				except Exception:return None
+		if C=='decompress'and I in('zlib','bz2','lzma','gzip')and E is not None:
+			try:
+				i=A[1]if len(A)>1 and type(A[1])is int else 31 if I=='gzip'else 15
+				if I in('zlib','gzip'):
+					J=zlib.decompressobj(i);N=J.decompress(E,B.MAX_BYTES+1)
+					if len(N)>B.MAX_BYTES or J.unconsumed_tail or not J.eof:return None
+				elif I=='bz2':
+					J=bz2.BZ2Decompressor();N=J.decompress(E,max_length=B.MAX_BYTES+1)
+					if len(N)>B.MAX_BYTES or not J.eof:return None
+				else:
+					J=lzma.LZMADecompressor();N=J.decompress(E,max_length=B.MAX_BYTES+1)
+					if len(N)>B.MAX_BYTES or not J.eof:return None
+				return N
+			except Exception:return None
+		if C=='decode'and I=='codecs':
+			D=A[0]if A else None;K=A[1]if len(A)>1 else None
+			if isinstance(D,(str,bytes,bytearray))and isinstance(K,str):
+				try:G=codecs.decode(D,K);return G if B._bounded(G)else None
+				except Exception:return None
+		if C=='decode'and isinstance(F,ast.Attribute)and isinstance(H,(bytes,bytearray)):
+			K=A[0]if A and isinstance(A[0],str)else'utf-8';W=A[1]if len(A)>1 and isinstance(A[1],str)else'strict'
+			try:G=bytes(H).decode(K,W);return G if B._bounded(G)else None
+			except Exception:return None
+		if C=='encode'and isinstance(F,ast.Attribute)and isinstance(H,str):
+			K=A[0]if A and isinstance(A[0],str)else'utf-8';W=A[1]if len(A)>1 and isinstance(A[1],str)else'strict'
+			try:G=H.encode(K,W);return G if B._bounded(G)else None
+			except Exception:return None
+		if C in('replace','strip','lstrip','rstrip','split','rsplit')and isinstance(F,ast.Attribute):
+			if isinstance(H,(str,bytes)):
+				try:G=getattr(H,C)(*A);return G if B._bounded(G)else None
+				except Exception:return None
+		if C=='join'and isinstance(F,ast.Attribute):
+			R=A[0]if A else None
+			if isinstance(H,(str,bytes))and isinstance(R,(list,tuple)):
+				try:
+					if len(R)>B.MAX_ITEMS:return None
+					if isinstance(H,str):
+						L=[A if isinstance(A,str)else bytes(A).decode('latin-1')for A in R];X=max(0,len(L)-1)*len(H)+sum(len(A)for A in L)
+						if X>B.MAX_BYTES:return None
+						G=H.join(L)
+					else:
+						L=[A if isinstance(A,bytes)else str(A).encode('latin-1','ignore')for A in R];X=max(0,len(L)-1)*len(H)+sum(len(A)for A in L)
+						if X>B.MAX_BYTES:return None
+						G=H.join(L)
+					return G
+				except Exception:return None
+		if C=='chr'and A and type(A[0])is int:
+			try:return chr(A[0])
+			except Exception:return None
+		if C=='ord'and A:D=B._as_text(A[0]);return ord(D[0])if D else None
+		if C in('bytes','bytearray')and A:
+			D=A[0]
+			if isinstance(D,str):
+				K=A[1]if len(A)>1 and isinstance(A[1],str)else'utf-8'
+				try:return D.encode(K)
+				except Exception:return None
+			if type(D)is int and 0<=D<=B.MAX_BYTES:return bytes(D)if C=='bytes'else bytearray(D)
+			d=T(D);return d if d is not None else None
+		if C=='str'and A:
+			D=A[0]
+			if isinstance(D,(bytes,bytearray)):return bytes(D).decode('latin-1','replace')
+			return str(D)if isinstance(D,(int,float,bool,str))else None
+		if C=='int'and A:
+			try:return int(A[0],A[1])if len(A)>1 and type(A[1])is int else int(A[0])
+			except Exception:return None
+		if C=='range'and A and all(type(A)is int for A in A[:3]):
+			try:Y=range(*A[:3])if len(A)<=3 else None;return list(Y)if Y is not None and len(Y)<=B.MAX_ITEMS else None
+			except Exception:return None
+		if C=='map'and len(A)>=2 and isinstance(O.args[0],ast.Name):
+			e=O.args[0].id;f=A[1]
+			if e in('chr','ord')and isinstance(f,(list,tuple,bytes,bytearray,str)):
+				try:j=chr if e=='chr'else ord;G=[j(A)for A in f];return G if len(G)<=B.MAX_ITEMS else None
+				except Exception:return None
+		if C=='__import__'and A and isinstance(A[0],str):
+			if A[0]in('base64','binascii','codecs','zlib','gzip','bz2','lzma'):return B.MODULE_PREFIX+A[0]
+			return None
+		if C=='getattr'and len(A)>=2 and isinstance(A[0],str)and A[0].startswith(B.MODULE_PREFIX)and isinstance(A[1],str):return A[0][len(B.MODULE_PREFIX):]+'.'+A[1]
+		if C=='loads'and I=='marshal'and E is not None and len(E)<=B.MAX_BYTES:
+			try:D=marshal.loads(E);return D if isinstance(D,types.CodeType)else None
+			except Exception:return None
+		if C in('compile','exec','eval'):return A[0]if A else None
+		return None
+def _deobf_static_payloads(text):
+	'Extrait les charges utiles evaluables par AST sans executer le programme.';E=text;D=[]
+	if not isinstance(E,str)or len(E)>8*1024*1024:return D
+	try:G=ast.parse(E)
+	except Exception:return D
+	F={};C=_DeobfEval(F);C.bind_imports(G)
+	def H(value):
+		A=value
+		if isinstance(A,bytearray):A=bytes(A)
+		if isinstance(A,types.CodeType):
+			try:
+				B=marshal.dumps(A)
+				if 8<=len(B)<=C.MAX_BYTES:D.append(B)
+			except Exception:pass
+		elif isinstance(A,(str,bytes))and 8<=len(A)<=C.MAX_BYTES:D.append(A)
+		elif isinstance(A,(list,tuple))and A and len(A)<=C.MAX_ITEMS:
+			if all(type(A)is int and 0<=A<=255 for A in A):
+				try:D.append(bytes(A))
+				except Exception:pass
+	def L(node):
+		A=node;D=None;G=[]
+		if isinstance(A,ast.Assign):D=A.value;G=A.targets
+		elif isinstance(A,ast.AnnAssign)and A.value is not None:D=A.value;G=[A.target]
+		elif isinstance(A,ast.NamedExpr):D=A.value;G=[A.target]
+		if D is None:return
+		B=C.ev(D)
+		if B is None or not C._bounded(B):return
+		for E in G:
+			if isinstance(E,ast.Name):F[E.id]=B
+			elif isinstance(E,(ast.Tuple,ast.List))and isinstance(B,(tuple,list))and len(E.elts)==len(B):
+				for(H,I)in zip(E.elts,B):
+					if isinstance(H,ast.Name):F[H.id]=I
+	for O in range(6):
+		for B in ast.walk(G):
+			if isinstance(B,(ast.Assign,ast.AnnAssign,ast.NamedExpr)):L(B)
+	for B in ast.walk(G):
+		if isinstance(B,ast.Call):H(C.ev(B))
+		elif isinstance(B,ast.Constant)and isinstance(B.value,(str,bytes)):
+			A=B.value
+			if len(A)>=32:H(A)
+	for A in F.values():H(A)
+	I=[];J=set();import hashlib as M
+	for A in D:
+		N=A.encode('utf-8','replace')if isinstance(A,str)else bytes(A);K=M.sha256(N).digest()
+		if K not in J:J.add(K);I.append(A)
+		if len(I)>=512:break
+	return I
+def _deobf_literal_payloads(text):
+	A=[]
+	for B in re.finditer('(?:b|rb|br)?[\'"]([A-Za-z0-9_+/=%\\-\\r\\n]{20,})[\'"]',text):A.extend(_deobf_b64_variants(B.group(1)))
+	for B in re.finditer('(?i)(?:fromhex|unhexlify|a2b_hex)\\(\\s*(?:b|rb|br)?[\'"]([0-9a-fA-F\\s]{20,})[\'"]',text):
+		try:A.append(binascii.unhexlify(re.sub('\\s+','',B.group(1)).encode('ascii')))
+		except Exception:pass
+	return A
+def _deobf_rot13_payloads(text):
+	A=[];B=text.lower()
+	if'rot13'not in B and'rot_13'not in B:return A
+	for E in re.finditer('[\'"]([^\'"]{8,})[\'"]',text):
+		C=E.group(1)
+		try:D=codecs.decode(C,'rot13')
+		except Exception:continue
+		if D!=C:A.append(D)
+	return A
+def _deobf_satanmagic_payloads(text):
+	'Extrait uniquement les sources recuperees depuis le format interne connu.';A=text
+	if not isinstance(A,str):return[]
+	E='SATANMAGIC-OBF-V2'in A or'SATAN MAGIC protected by @satan'in A or'CRACKMAGIC-OBF-V2'in A or'CRACK MAGIC protected by @satan'in A
+	if not E:return[]
+	B=[]
+	for C in _deobf_static_payloads(A):
+		D=_decode_python_source(C)
+		if D is not None and not _deobf_is_trivial_expression_source(D):
+			B.append(C)
+			if len(B)>=8:break
+	return B
+def _deobf_pyc_constant_payloads(blob):
+	"Recupere les constantes statiques d'un .pyc ou blob marshal compatible."
+	if not isinstance(blob,(bytes,bytearray)):return[]
+	B=bytes(blob);C=[0]
+	if _has_pyc_header(B):C=[16,12,8]
+	A=None
+	for H in C:
+		try:
+			D=marshal.loads(B[H:])
+			if isinstance(D,types.CodeType):A=D;break
+		except Exception:continue
+	if A is None:return[]
+	E=[];F=set()
+	def G(co,depth=0):
+		B=depth
+		if B>80 or id(co)in F:return
+		F.add(id(co))
+		for A in co.co_consts:
+			if isinstance(A,types.CodeType):G(A,B+1)
+			elif isinstance(A,(str,bytes))and 8<=len(A)<=32*1024*1024:E.append(A)
+	G(A);return E[:512]
+def _deobf_marshaled_code(blob):
+	'Indique si un blob brut est un code object marshal du Python courant.';A=blob
+	if not isinstance(A,(bytes,bytearray))or not A or len(A)>32*1024*1024:return False
+	try:return isinstance(marshal.loads(bytes(A)),types.CodeType)
+	except Exception:return False
+def _deobf_is_trivial_expression_source(text):
+	'Reconnaît les faux positifs qui sont seulement un identifiant/constante.\n\n    Une chaîne Base64 sans guillemets peut être syntaxiquement un Name Python.\n    Elle doit rester candidate à un décodage, pas être prise pour le code final.\n    '
+	try:A=ast.parse(text)
+	except Exception:return False
+	if len(A.body)!=1 or not isinstance(A.body[0],ast.Expr):return False
+	return isinstance(A.body[0].value,(ast.Name,ast.Constant))
+def _deobf_source_metrics(text):
+	try:B=ast.parse(text);A=list(ast.walk(B));compile(B,'<satanmagic-recovered>','exec',dont_inherit=True)
+	except Exception:return None
+	C=sum(isinstance(A,(ast.FunctionDef,ast.AsyncFunctionDef,ast.ClassDef,ast.Import,ast.ImportFrom))for A in A);D=sum(isinstance(A,ast.stmt)for A in A);E=sum(bool(A.strip())for A in text.splitlines());F=sum(isinstance(A,ast.Call)and isinstance(A.func,ast.Name)and A.func.id in('exec','eval','compile')for A in A);G=sum(isinstance(A,(ast.Import,ast.ImportFrom))for A in A);H=sum(isinstance(A,(ast.FunctionDef,ast.AsyncFunctionDef))for A in A);I=sum(isinstance(A,ast.ClassDef)for A in A);return{'nodes':len(A),'structure':C,'statements':D,'lines':E,'dynamic_calls':F,'imports':G,'functions':H,'classes':I}
+def deobfuscate_file(path,out_dir=None):
+	"Analyse et extrait des couches Python statiquement; n'execute jamais la cible.";E=out_dir;A=path;A=normalize_path(A)
+	if not os.path.isfile(A):return'  [!] fichier introuvable : %s'%A
+	try:K=_read(A)
+	except Exception as Q:return'  [!] lecture impossible : %s'%Q
+	if len(K)>128*1024*1024:return"  [!] fichier trop volumineux pour l'analyse statique (limite 128 Mio)."
+	E=E or OUT_DIR;os.makedirs(E,exist_ok=True);B=os.path.splitext(os.path.basename(A))[0];d=__import__('hashlib').sha256(K).hexdigest();G=[];Y=[]
+	if _has_pyc_header(K)or A.lower().endswith('.pyc'):
+		e=os.path.join(E,B+'_deobf.py');R=decompile(A,e);S=False
+		if R and os.path.isfile(R):
+			try:T=_read(R);S=_decode_python_source(T)is not None
+			except OSError as Q:G.append('Source decompilee illisible : %s'%Q);T=None
+			if S:K=T;G.append('Bytecode : source reconstruite; analyse multicouche activee.');_emit('  bytecode : source reconstruite; poursuite de l analyse des couches Python')
+			else:G.append('Le decompilateur a produit une source invalide; analyse statique du blob original poursuivie.')
+		else:G.append('Aucun decompilateur n a reconstruit le bytecode; recherche statique des constantes et charges integrees poursuivie.')
+		if not S:
+			Z=os.path.join(E,B+'_disasm.txt')
+			if _dis_dump(A,Z):Y.append(Z)
+	import hashlib as a;L=set();C=[];H=list(Y)
+	for f in glob.glob(os.path.join(E,B+'_layer[0-9][0-9].py')):
+		try:os.remove(f)
+		except OSError:pass
+	M={'items':0,'bytes':0};g=2500;h=24;i=128*1024*1024
+	def U(text,depth):
+		A=text
+		if not isinstance(A,str)or not A.strip():return
+		if len(A)>32*1024*1024:return
+		B=_deobf_source_metrics(A)
+		if B is None:return
+		D=a.sha256(A.encode('utf-8','replace')).digest()
+		if D in L:return
+		L.add(D);E=_deobf_looks_loader(A)or _deobf_is_trivial_expression_source(A);C.append((depth,A,E,B))
+	def F(blob,depth):
+		D=depth;A=blob
+		if M['items']>=g or D>h or A is None:return
+		M['items']+=1
+		if isinstance(A,str):G=A.encode('utf-8','replace');R=b's'
+		elif isinstance(A,(bytes,bytearray)):G=bytes(A);R=b'b'
+		else:return
+		if not G or len(G)>64*1024*1024:return
+		I=a.sha256(R+G).digest()
+		if I in L:return
+		L.add(I);M['bytes']+=len(G)
+		if M['bytes']>i:return
+		if isinstance(A,str):
+			B=_deobf_is_source(A)
+			if B is not None:
+				U(B,D);J=_deobf_satanmagic_payloads(B)
+				if J:
+					for C in J:F(C,D+1)
+					return
+				N=_deobf_static_payloads(B)+_deobf_literal_payloads(B)+_deobf_rot13_payloads(B)
+				for C in N[:128]:F(C,D+1)
+				if not _deobf_is_trivial_expression_source(B):return
+			A=G
+		A=bytes(A);O=_has_pyc_header(A);W=not O and _deobf_marshaled_code(A)
+		if O or W:
+			for C in _deobf_pyc_constant_payloads(A)[:256]:F(C,D+1)
+			K=os.path.join(E,'_satanmagic_candidate_%s.pyc'%I.hex()[:12]);S=os.path.join(E,'_satanmagic_candidate_%s.py'%I.hex()[:12])
+			try:
+				X=A if O else PYC_MAGIC+b'\x00'*12+A;_write(K,X);P=decompile(K,S)
+				if P and os.path.isfile(P):
+					try:
+						Q=_read(P).decode('utf-8','replace')
+						if _valid_decompiled_source(Q):U(Q,D+1);F(Q,D+1)
+					except Exception:pass
+				else:
+					T=os.path.join(E,'_satanmagic_candidate_%s.dis.txt'%I.hex()[:12])
+					if _dis_dump(K,T):H.append(T)
+			except Exception:pass
+			finally:
+				for V in(K,S):
+					try:
+						if os.path.isfile(V):os.remove(V)
+					except OSError:pass
+		B=_deobf_is_source(A)
+		if B is not None:
+			U(B,D);J=_deobf_satanmagic_payloads(B)
+			if J:
+				for C in J:F(C,D+1)
+				return
+			N=_deobf_static_payloads(B)+_deobf_literal_payloads(B)+_deobf_rot13_payloads(B)
+			for C in N[:128]:F(C,D+1)
+			if not _deobf_is_trivial_expression_source(B):return
+		for C in _deobf_bytes_variants(A):F(C,D+1)
+		for C in _deobf_b64_variants(A):F(C,D+1)
+		for C in _deobf_xor_variants(A):F(C,D+1)
+		try:
+			if len(A)<=4000000 and re.fullmatch(b'(?:[0-9a-fA-F\\s]{8,})',A):Y=binascii.unhexlify(re.sub(b'\\s+',b'',A));F(Y,D+1)
+		except Exception:pass
+	_emit('  deobfuscation : analyse statique couche 0');F(K,0)
+	if not C:
+		V='  [!] aucune source Python recuperable. Le fichier peut etre natif, chiffre, incomplet ou utiliser une transformation non prise en charge : %s'%A
+		if G:V+='\n  '+'\n  '.join(G)
+		if H:V+='\n  rapport bytecode : '+', '.join(H[:3])
+		return V
+	def j(item):B,C,D,A=item;return not D,A['structure'],A['statements'],A['nodes'],B,A['lines'],len(C),-A['dynamic_calls']
+	k=sorted(C,key=lambda item:(item[0],len(item[1])));N=0;l=[]
+	for(m,(p,n,q,r))in enumerate(k[:512]):b=os.path.join(E,'%s_layer%02d.py'%(B,m));_write_text(b,n);l.append(b);N+=1
+	I=max(C,key=j);O=os.path.join(E,B+'_deobf.py');_write_text(O,I[1]);J=None
+	try:
+		o=ast.parse(I[1]);W=ast.unparse(o)+'\n'
+		if W!=I[1]and _valid_decompiled_source(W):J=os.path.join(E,B+'_deobf_formatted.py');_write_text(J,W)
+	except Exception:pass
+	X=max(A[0]for A in C)+1;c=os.path.join(E,B+'_deobf_report.txt');D=['SATAN MAGIC - RAPPORT DE DEOBFUSCATION','Source: %s'%os.path.abspath(A),'Taille source: %s octets'%len(_read(A)),'SHA256 source originale: %s'%d,'Python analyseur: %s'%sys.version.split()[0],'Candidats Python valides: %d'%len(C),'Couches explorees: %d'%X,'Candidat retenu: profondeur %d, loader=%s'%(I[0],I[2]),'Mesures: %s'%I[3],'Taille sortie: %s octets'%len(I[1].encode('utf-8','replace')),'Sortie principale: %s'%os.path.abspath(O),'Couches conservees: %d'%N];D.extend('Note: %s'%A for A in G)
+	if J:D.append('Copie reformatee AST: %s'%os.path.abspath(J))
+	if H:D.append('Rapports bytecode:');D.extend('  '+os.path.abspath(A)for A in H[:50])
+	D.append('Moteurs externes detectes: %s'%(', '.join(_decompiler_modules())or'aucun module decompyleur'));D.append('pycdc detecte: %s'%('oui'if _pycdc_ok()else'non'));D.append('Limites: transformations dynamiques arbitraires, code natif et chiffrement sans cle ne sont pas reconstruits.');_write_text(c,'\n'.join(D));_emit('  deobfuscation : %d couche(s), %d candidat(s) valide(s) -> %s'%(X,len(C),os.path.basename(O)));P='  DEOBFUSCATION (%d couche(s), %d candidat(s))\n  source : %s\n  sortie : %s\n  rapport : %s'%(X,len(C),A,O,c)
+	if N>1:P+="\n  couches : %d fichier(s) '%s_layerXX.py'"%(N,B)
+	if J:P+='\n  copie lisible : %s'%J
+	if H:P+='\n  rapports bytecode supplementaires : %d'%len(H)
+	return P
+class TUI:
+	def __init__(A):A.cfg=load_config();A.mode='menu';A.screen_title=TITLE;A.typed='';A.report='';A.ask_list=[];A.answers=[];A.sel=0;A.pending='crack';A.obf_engine=_normalize_obfuscator_engine(A.cfg.get('obfuscator','internal'));A.sel_tool=0;A.scroll=0;A.status='';A.tick=0;A._banner_cols=0;A.cols,A.rows=shutil.get_terminal_size(fallback=(120,44));A.box_w=max(40,A.cols-3);A.screen_title=TITLE;A._banner_title='SATAN MAGIC';A._banner_is_logo=True;B=max(len(A)for A in LOGO)if LOGO else 1;A.banner=list(LOGO)+(['','by @satan'.center(B)]if LOGO else[]);A.theme_name=A.cfg.get('theme')or DEFAULT_THEME;A._apply_theme(A.theme_name);A.bright=animate_float_cycle(.5,1.2,steps=100);A.options=[('Patch automatique','patch'),('Décompilation','decompile'),('Extraction des chaînes','strings'),('Mode profond (tout patcher)','deep'),('Compiler les .py avant crack','build')]
+	def _apply_theme(A,name,save=False):
+		A.theme_name=name if name in THEMES else DEFAULT_THEME;B=resolve_theme(A.theme_name);A.theme_box=B['box'];A.theme_accent=B['accent']
+		if A.theme_name=='Rainbow':A.colors=animate_rainbow()
+		else:A.colors=animate_color_cycle(B['banner'][0],B['banner'][1],steps=100)
+		A.cfg['theme']=A.theme_name;A._banner_cols=0
+		if save:save_config(A.cfg)
+	def obfuscator_items(A):return[('SATAN MAGIC (interne)','internal',True),('PyArmor','pyarmor',_obfuscator_status('pyarmor')[0]),('Python Minifier','python-minifier',_obfuscator_status('python-minifier')[0]),('.. Retour',None,True)]
+	def menu_items(A):return['[01] Cracker un fichier','[02] Dernier fichier','[03] Options','[04] Obfuscateur','[05] Deobfuscateur','[06] Theme / couleurs','[07] Quitter']
+	def draw(A):
+		K=shutil.get_terminal_size(fallback=(A.cols,A.rows));A.cols=max(40,K.columns);A.rows=max(12,K.lines)
+		if A.mode=='done':A._draw_report();return
+		A.cols=max(40,K.columns);A.rows=max(12,K.lines);G='SATAN MAGIC'if A.screen_title==TITLE else A.screen_title
+		if A._banner_cols!=A.cols or A._banner_title!=G:
+			if G=='SATAN MAGIC':b=max(len(A)for A in LOGO)if LOGO else 1;A.banner=list(LOGO)+(['','by @satan'.center(b)]if LOGO else[]);A._banner_is_logo=True
+			else:
+				A.banner=build_banner(G,'by @satan',A.cols)
+				if A.banner is None:A.banner=compact_banner(G,'by @satan',min(A.cols-2,A.box_w+10))
+				A._banner_is_logo=False
+			A._banner_cols=A.cols;A._banner_title=G
+		A.box_w=max(40,A.cols-3);c,d,e=next(A.colors);V=next(A.bright);A.tick+=1
+		if A.mode=='options':
+			E=[]
+			for(O,L)in A.options:E.append(('[x] 'if A.cfg.get(L)else'[ ] ')+O)
+			E.append('.. Retour');H=A.sel_tool
+		elif A.mode=='theme':
+			E=[]
+			for W in THEMES:E.append(('[•] 'if W==A.theme_name else'[ ] ')+W)
+			E.append('.. Retour');H=A.sel_tool
+		elif A.mode=='obf_engine':
+			E=[]
+			for(O,L,f)in A.obfuscator_items():g=''if L is None else' [disponible]'if f else' [non installe]';h=L==A.obf_engine;E.append(('[•] 'if h else'[ ] ')+O+g)
+			H=A.sel_tool
+		else:E=A.menu_items();H=A.sel
+		I=len(E)+2;J=build_box(A.screen_title,E,A.box_w,I)
+		if A.mode in('menu','options','theme','obf_engine')and 0<=H<len(J)-2:
+			P=2+H
+			if P<len(J):J[P]='▶'+J[P][1:]
+		X=A.rows-1;Y=I+3;M=2 if A.mode=='input'else 1;D=list(A.banner or[]);Q=compact_banner(G,'by @satan',min(A.cols-2,A.box_w+10));i=D[3:13]+([D[14]]if len(D)>14 else[])if len(D)>=13 else D;j=D[3:13]if len(D)>=13 else D
+		def F(cand,rsv):return len(cand)+Y+rsv<=X
+		if getattr(A,'_banner_is_logo',False):
+			k=max(len(A)for A in LOGO)if LOGO else 1;Z=list(LOGO)+['by @satan'.center(k)];a=list(LOGO)
+			if F(D,M):B=D
+			elif F(Z,M):B=Z
+			elif F(a,0):B=a
+			elif F(Q,0):B=Q
+			else:B=[]
+		else:
+			B=D
+			if not F(B,M):B=i
+			if not F(B,M):B=j
+			if not F(B,0):B=Q
+			if not F(B,0):B=[]
+		R=max(0,X-(len(B)+Y));l=[True]*(2*(A.box_w+I-2));m=[[adjust_brightness(A,1.7-V)for A in gradient(A.theme_box[0],A.theme_box[1],I+2)]];n=render_frame(B,J,rgb_escape(c,d,e),l,A.box_w,I,2,2,m,0,A.tick,(V-.5)/.7,0);C=[]
+		if A.mode=='busy':
+			o='.'*(1+A.tick%3);p=max(4,R);S=max(24,min(A.cols-8,76));C=['  '+rgb_escape(0,255,255)+A.status+o+reset_color()];C.append('  +-- CRACK LOG '+'-'*max(0,S-16)+'+');q=LIVE_LINES[-max(1,p-4):]
+			for r in q:C.append('  | '+fit_line(r.strip(),S-4))
+			C.append('  +'+'-'*max(0,S-3)+'+')
+		elif A.mode=='input':s=A.ask_list[min(len(A.answers),len(A.ask_list)-1)]if A.ask_list else'';C=['  '+rgb_escape(0,255,255)+s+' :'+reset_color()+' '+A.typed+'█','  Entrée valider   Échap annuler']
+		elif A.mode=='done':
+			N=A.report.split('\n');T=max(1,R-2);A.scroll=max(0,min(A.scroll,max(0,len(N)-T)));U=N[A.scroll:A.scroll+T]
+			if len(N)>T:U.append('  ... %d/%d lignes (↑↓ défiler)'%(A.scroll+len(U),len(N)))
+			C=[fit_line(B,A.cols-2)for B in U];C.append('  [Entrée] retour   [Q] quitter')
+		elif A.mode=='options':C=['  ↑↓ choisir   Entrée basculer   Échap retour']
+		elif A.mode=='theme':C=['  ↑↓ choisir   Entrée appliquer   Échap retour']
+		elif A.mode=='obf_engine':C=['  ↑↓ choisir   Entrée selectionner   Échap retour']
+		else:C=['  ↑↓ naviguer   Entrée valider   Q quitter']
+		C=C[:R];t='\n'+'\n'.join(C)if C else'';paint(n,t,A.cols)
+	def _draw_report(A):
+		"Rapport plein écran : la boîte de menu n'a plus besoin de place.";next(A.colors);next(A.bright);A.tick+=1;C=A.report.split('\n');E=A.rows-2;G=compact_banner(A.screen_title,'by @satan',min(A.cols-2,A.box_w+10));H=G if len(G)+8<=E else[];I=max(1,E-len(H)-2-1);D=I;A.scroll=max(0,min(A.scroll,max(0,len(C)-D)));J=C[A.scroll:A.scroll+D];K=rgb_escape(*A.theme_accent);F='── RAPPORT ';F+='─'*max(0,min(A.cols-len(F)-12,44));B=list(H)
+		if B:B.append('')
+		B.append('  '+K+F+reset_color());B.extend(fit_line(B,A.cols-2)for B in J);L=min(A.scroll+D,len(C));M='%d/%d '%(L,len(C))if len(C)>D else'';B.append('  %s[Entrée] retour   [Q] quitter   ↑↓ défiler%s'%(dim(M),''));B=B[:max(1,E)];paint('\n'.join(B),'',A.cols)
+	def start_crack(A,target):B=target;B=normalize_path(B);C=LiveLog();A.run_job(lambda:crack(B,OUT_DIR,patch=A.cfg.get('patch',True),decompile_mods=A.cfg.get('decompile',True),strings=A.cfg.get('strings',True),deep=A.cfg.get('deep',False),max_hits=A.cfg.get('max_hits',25),build=A.cfg.get('build',False),report=C))
+	def run_job(A,fn):
+		del LIVE_LINES[:];B=queue.Queue()
+		def E():
+			try:B.put(('ok',fn()))
+			except BaseException as A:B.put(('err',A))
+		D=threading.Thread(target=E,daemon=True);A.mode='busy';A.status='Traitement en cours';D.start()
+		while D.is_alive():A.draw();time.sleep(.08)
+		F,C=B.get();A.mode='done';A.scroll=0
+		if F=='ok':A.report=C or'(vide)'
+		else:A.report='  [!] %s : %s'%(type(C).__name__,C)
+	def handle_input(A,ch):
+		B=ch
+		if B=='\x1b':A.mode='menu';A.screen_title=TITLE;A.ask_list=[];A.answers=[];A.typed='';return
+		if B in('\r','\n'):
+			A.answers.append(A.typed.strip().strip('"').strip("'"));A.typed=''
+			if len(A.answers)>=len(A.ask_list):
+				C=A.answers[0];A.cfg['last_target']=C;D=A.cfg.setdefault('history',[]);D.insert(0,C);A.cfg['history']=D[:10];save_config(A.cfg);A.answers=[];A.ask_list=[]
+				if A.pending=='obf':A.cfg['obfuscator']=A.obf_engine;save_config(A.cfg);A.run_job(lambda t=C,e=A.obf_engine,l=A.cfg.get('obfuscation_layers',2),z=A.cfg.get('obfuscation_target_size'):obfuscate_file(t,OUT_DIR,layers=l,engine=e,target_size=z))
+				elif A.pending=='deobf':A.run_job(lambda t=C:deobfuscate_file(t,OUT_DIR))
+				else:A.start_crack(C)
+			return
+		if B in('\x08','\x7f'):A.typed=A.typed[:-1];return
+		if B>=' ':A.typed+=B
+	def run(A):
+		clear_screen();ascii_glitch_intro(A.banner,.9)
+		while True:
+			A.draw()
+			if msvcrt is None:B=sys.stdin.read(1)
+			else:
+				if not msvcrt.kbhit():time.sleep(.05);continue
+				B=msvcrt.getwch()
+			if B=='':time.sleep(.05);continue
+			if B=='\x03':return
+			if A.mode=='busy':continue
+			if A.mode=='input':
+				if B in('\x00','à'):
+					if msvcrt:msvcrt.getwch()
+					continue
+				A.handle_input(B);continue
+			if A.mode=='done':
+				if B in('\r','\n',' '):A.mode='menu';A.screen_title=TITLE
+				elif B in('q','Q'):return
+				elif B in('\x00','à'):
+					C=msvcrt.getwch()if msvcrt else''
+					if C=='H':A.scroll=max(0,A.scroll-1)
+					elif C=='P':A.scroll+=1
+				continue
+			if A.mode in('options','theme','obf_engine'):
+				if A.mode=='options':E=len(A.options)
+				elif A.mode=='theme':E=len(THEMES)
+				else:E=len(A.obfuscator_items())-1
+				if B in('\x00','à'):
+					C=msvcrt.getwch()if msvcrt else''
+					if C=='H':A.sel_tool=(A.sel_tool-1)%max(1,E+1)
+					elif C=='P':A.sel_tool=(A.sel_tool+1)%max(1,E+1)
+				elif B in('\x1b','q','Q'):A.mode='menu';A.screen_title=TITLE
+				elif B in('\r','\n'):
+					if A.mode=='options':
+						if A.sel_tool<len(A.options):M,H=A.options[A.sel_tool];A.cfg[H]=not A.cfg.get(H,False);save_config(A.cfg)
+						else:A.mode='menu';A.screen_title=TITLE
+					elif A.mode=='theme':
+						D=list(THEMES)
+						if A.sel_tool<len(D):A._apply_theme(D[A.sel_tool],save=True)
+						else:A.mode='menu';A.screen_title=TITLE
+					elif A.mode=='obf_engine':
+						I=A.obfuscator_items()
+						if A.sel_tool<len(I)-1:J,K,N=I[A.sel_tool];A.obf_engine=K;A.pending='obf';A.screen_title='OBFUSCATEUR';A.ask_list,A.answers,A.typed,A.mode=['Chemin du fichier .py a obfusquer (%s)'%J],[],'','input'
+						else:A.mode='menu';A.screen_title=TITLE
+				continue
+			if B in('\x00','à'):
+				C=msvcrt.getwch()if msvcrt else''
+				if C=='H':A.sel=(A.sel-1)%len(A.menu_items())
+				elif C=='P':A.sel=(A.sel+1)%len(A.menu_items())
+				continue
+			F=B.lower()
+			if F in('w','k'):A.sel=(A.sel-1)%len(A.menu_items())
+			elif F in('s','j'):A.sel=(A.sel+1)%len(A.menu_items())
+			elif F=='t':D=list(THEMES);L=(D.index(A.theme_name)+1)%len(D)if A.theme_name in D else 0;A._apply_theme(D[L],save=True)
+			elif F=='q':return
+			elif B in('\r','\n'):
+				if A.sel==0:A.screen_title='CRACKER';A.pending='crack';A.ask_list,A.answers,A.typed,A.mode=['Chemin (fichier, .py, dossier)'],[],'','input'
+				elif A.sel==1:
+					A.screen_title='CRACKER';G=A.cfg.get('last_target')or''
+					if G and os.path.exists(normalize_path(G)):A.start_crack(G)
+					else:A.report='  [!] Aucun fichier précédent valide.';A.mode='done'
+				elif A.sel==2:A.screen_title='OPTIONS';A.sel_tool=0;A.mode='options'
+				elif A.sel==3:A.screen_title='CHOISIR OBFUSCATEUR';A.sel_tool=0;A.mode='obf_engine'
+				elif A.sel==4:A.screen_title='DEOBFUSCATEUR';A.pending='deobf';A.ask_list,A.answers,A.typed,A.mode=['Chemin du fichier Python a deobfusquer'],[],'','input'
+				elif A.sel==5:A.screen_title='THEME';A.sel_tool=list(THEMES).index(A.theme_name)if A.theme_name in THEMES else 0;A.mode='theme'
+				else:return
+def run_tui():
+	setup_console();A=TUI()
+	try:A.run()
+	except KeyboardInterrupt:pass
+	finally:restore_console()
+def build_parser():A=argparse.ArgumentParser(prog='message.py',description='SATAN MAGIC v%s — analyse / extraction / patch'%VERSION,epilog='Sans argument : interface animée. Avec une cible : mode CLI.',formatter_class=argparse.RawDescriptionHelpFormatter);A.add_argument('target',nargs='?',help='fichier à analyser (.exe, .py, .pyc, .zip, .pyz)');A.add_argument('-o','--out',default=None,help='dossier de sortie (défaut : tool/satanmagic/out)');A.add_argument('--patch',dest='patch',action='store_true',default=True,help='active le patch (défaut)');A.add_argument('--no-patch',dest='patch',action='store_false',help='désactive le patch');A.add_argument('--no-decompile',dest='decompile',action='store_false',default=True,help='désactive la décompilation');A.add_argument('--no-strings',dest='strings',action='store_false',default=True,help='désactive le dump de chaînes');A.add_argument('--deep',action='store_true',help='mode profond : patche et analyse tous les modules, pas seulement les suspects');A.add_argument('--build',action='store_true',help='compile la cible (.py ou dossier) en exe puis la cracke');A.add_argument('--onedir',action='store_true',help='build en dossier au lieu de onefile');A.add_argument('--windowed',action='store_true',help='build sans console');A.add_argument('--build-arg',action='append',default=[],metavar='ARG',help='argument supplémentaire pour PyInstaller (répétable)');A.add_argument('--max-hits',type=int,default=25,help='nombre max de pistes (défaut 25)');A.add_argument('--swap',action='append',default=[],metavar='OLD=NEW',help='remplacement supplémentaire (même longueur) — répétable');A.add_argument('--scan',metavar='DIR',help='scanne un dossier (chasse aux licences)');A.add_argument('--fixdir',metavar='DIR',help='genere main.py + crack_<nom>/ + source_<nom>/ + source.py');A.add_argument('--deobf',action='store_true',help='force la deobfuscation de la cible (.py)');A.add_argument('--obfuscate',action='store_true',help='obfusque la source Python cible');A.add_argument('--obfuscator',type=_normalize_obfuscator_engine,choices=('internal','pyarmor','python-minifier'),default='internal',help='moteur d obfuscation (defaut: internal)');A.add_argument('--layers',type=int,default=2,help='profil de transformation locale (1 a 6)');A.add_argument('--target-size',default=None,metavar='TAILLE',help='taille finale minimale du .py genere (ex. 500ko, 1mo, 5mo; max 64mo)');A.add_argument('--theme',metavar='NOM',help='choisit le theme de couleurs (voir --themes)');A.add_argument('--themes',action='store_true',help='liste les themes disponibles');A.add_argument('--json',action='store_true',help='sortie JSON');A.add_argument('--no-color',action='store_true',help='désactive les couleurs');A.add_argument('--version',action='version',version='SATAN MAGIC %s'%VERSION);return A
+def parse_swaps(pairs):
+	B=[]
+	for A in pairs:
+		if'='not in A:print('  [!] --swap ignoré (format OLD=NEW) : %s'%A,file=sys.stderr);continue
+		E,F=A.split('=',1);C,D=E.encode('latin-1','replace'),F.encode('latin-1','replace')
+		if len(C)!=len(D):print('  [!] --swap ignoré (longueurs différentes) : %s'%A,file=sys.stderr);continue
+		B.append((C,D))
+	return B
+def cli(argv):
+	global COLOR;A=build_parser().parse_args(argv)
+	if A.no_color:COLOR=False
+	setup_console()
+	if A.themes:
+		for(I,J)in enumerate(THEMES,1):print('  [%02d] %s'%(I,J))
+		return 0
+	if A.theme:D=load_config();D['theme']=A.theme if A.theme in THEMES else DEFAULT_THEME;save_config(D)
+	if A.fixdir:
+		B=normalize_path(A.fixdir)
+		if not os.path.isdir(B):print('  [!] dossier introuvable : %s'%B);return 1
+		K=fix_packages(os.path.join(B,'_pyc'));L=merge_native(B);E=0
+		try:clean_junk(B);E=verify_dossier(B)
+		except Exception:pass
+		write_launcher(B)
+		try:C=organize_output(B,os.path.basename(B))
+		except Exception:C=None
+		print('  reorganise (%d) + natifs (%d) + malformes (%d) + main.py -> %s'%(K,L,E,B))
+		if C:print('  crack    : %s'%C['crack']);print('  source   : %s'%C['source']);print('  source.py: %s'%C['source_py'])
+		return 0
+	if A.scan:
+		for F in scan_dir(A.scan,A.max_hits):print(F if COLOR else F)
+		return 0
+	if not A.target:run_tui();return 0
+	if A.deobf and A.obfuscate:print('  [!] --deobf et --obfuscate ne peuvent pas etre utilises ensemble.');return 2
+	if A.deobf:print(deobfuscate_file(A.target,A.out));return 0
+	if A.obfuscate:print(obfuscate_file(A.target,A.out,layers=A.layers,engine=A.obfuscator,target_size=A.target_size));return 0
+	M=parse_swaps(A.swap);N=[];O=time.time();G=crack(A.target,A.out,patch=A.patch,decompile_mods=A.decompile,strings=A.strings,deep=A.deep,max_hits=A.max_hits,swaps=M,report=N,build=A.build,onefile=not A.onedir,windowed=A.windowed,build_args=A.build_arg);H=time.time()-O
+	if A.json:P={'target':A.target,'out':A.out or OUT_DIR,'elapsed':round(H,2),'lines':G.split('\n')};print(json.dumps(P,indent=2,ensure_ascii=False))
+	else:print(G);print('  terminé en %.2fs'%H)
+	return 0
+def main():
+	setup_console()
+	try:return cli(sys.argv[1:])
+	except KeyboardInterrupt:return 130
+	except Exception:traceback.print_exc();return 1
+	finally:restore_console()
+if __name__=='__main__':sys.exit(main())
