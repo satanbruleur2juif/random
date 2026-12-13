@@ -1,4 +1,5 @@
 # SATAN PACKED SCRIPT • original source is not stored as readable Python text
+# Try to reverse engenering or deobfuscate is not allowed
 import base64 as __satan_a218d38870_b64, marshal as __satan_a218d38870_mar, zlib as __satan_a218d38870_z, sys as __satan_a218d38870_sys
 if __satan_a218d38870_sys.version_info[:2] != (3, 14): raise RuntimeError('This packed file requires CPython 3.14')
 __satan_a218d38870_data = __satan_a218d38870_b64.b85decode((
