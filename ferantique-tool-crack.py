@@ -1,3 +1,4 @@
+# 100% tool fait avec ia tout dans un seul fichier dit merci deepseek trdbl
 import os
 import sys
 import ctypes
